@@ -1,0 +1,57 @@
+---
+layout: layout.njk
+permalink: /
+---
+<section class="intro">
+  <p class="label">{{ site.role | bi | safe }}</p>
+  <h1>{{ site.title | bi | safe }}</h1>
+  <p class="lead">{{ site.lead | bi | safe }}</p>
+  <p class="links-row">
+    <a href="{{ site.contact.github }}">{{ site.strings.github }}</a>
+    {%- if site.contact.linkedin %}<a href="{{ site.contact.linkedin }}">{{ site.strings.linkedin }}</a>{% endif %}
+    {%- if site.contact.email %}<a href="mailto:{{ site.contact.email }}">{{ site.strings.email }}</a>{% endif %}
+    <a href="{{ site.publications[0].url }}">{{ site.strings.paperLink | bi | safe }}</a>
+  </p>
+  <p class="figures">{% for h in site.highlights %}<span><b>{{ h.value }}</b> {{ h.label | bi | safe }}</span>{% endfor %}</p>
+  <p class="note">{{ site.strings.highlightsNote | bi | safe }}</p>
+</section>
+
+<section class="block">
+  <h2 class="label">{{ site.strings.nowTitle | bi | safe }}</h2>
+  <ul class="plain">
+    {%- for n in site.now %}
+    <li>{{ n | bi | safe }}</li>
+    {%- endfor %}
+  </ul>
+</section>
+
+<section class="block">
+  <h2 class="label">{{ site.strings.publicationsTitle | bi | safe }}</h2>
+  <div class="index">
+    {%- for pub in site.publications %}
+    <a class="entry link" href="{{ pub.url }}">
+      <div class="entry-head"><h3>{{ pub.title }} <span class="arrow" aria-hidden="true">→</span></h3><span class="stage">{{ pub.kind | bi | safe }}</span></div>
+      <p>{{ pub.note | bi | safe }}</p>
+    </a>
+    {%- endfor %}
+  </div>
+</section>
+
+<section class="block">
+  <h2 class="label">{{ site.strings.featuredTitle | bi | safe }}</h2>
+  <div class="index">
+    {%- for p in site.projects %}{% if loop.index0 in [0, 3, 4] %}
+    {% include "project-card.njk" %}
+    {%- endif %}{% endfor %}
+  </div>
+  <p class="more-link"><a href="{{ '/projects/' | url }}">{{ site.strings.allProjects | bi | safe }}</a></p>
+</section>
+
+<section class="block">
+  <h2 class="label">{{ site.strings.notesTitle | bi | safe }}</h2>
+  <div class="index">
+    {%- for n in site.notes %}
+    {% include "note-card.njk" %}
+    {%- endfor %}
+  </div>
+</section>

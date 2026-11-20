@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="vi" data-lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {%- set pt = site.strings[titleKey] if titleKey else null %}
+  <title data-vi="{% if pt %}{{ pt | pick('vi') }} · {% endif %}{{ site.name | pick('vi') }}" data-en="{% if pt %}{{ pt | pick('en') }} · {% endif %}{{ site.name | pick('en') }}">{% if pt %}{{ pt | pick('vi') }} · {% endif %}{{ site.name | pick('vi') }}</title>
+  <meta name="description" content="{{ site.description | pick('en') }}">
+  <meta property="og:title" content="{{ site.name | pick('en') }} · {{ site.role | pick('en') }}">
+  <meta property="og:description" content="{{ site.description | pick('en') }}">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#f6f1e7">
+  <link rel="icon" href="{{ '/favicon.svg' | url }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ '/style.css' | url }}">
+  <script src="{{ '/lang.js' | url }}"></script>
+</head>
+<body>
+  <a class="skip" href="#main">{{ site.strings.skip | bi | safe }}</a>
+  <header class="wrap top">
+    <a class="name" href="{{ '/' | url }}">{{ site.name | bi | safe }}</a>
+    <nav aria-label="Main">
+      <a href="{{ '/projects/' | url }}"{% if page.url == '/projects/' %} aria-current="page"{% endif %}>{{ site.strings.nav.projects | bi | safe }}</a>
+      <a href="{{ '/notes/' | url }}"{% if page.url == '/notes/' %} aria-current="page"{% endif %}>{{ site.strings.nav.notes | bi | safe }}</a>
+      <a href="{{ '/journey/' | url }}"{% if page.url == '/journey/' %} aria-current="page"{% endif %}>{{ site.strings.nav.journey | bi | safe }}</a>
+      <a href="{{ '/contact/' | url }}"{% if page.url == '/contact/' %} aria-current="page"{% endif %}>{{ site.strings.nav.contact | bi | safe }}</a>
+    </nav>
+    <div class="langsw" role="group" aria-label="Language">
+      <button type="button" data-set-lang="vi" aria-pressed="true">vi</button><span aria-hidden="true">/</span><button type="button" data-set-lang="en" aria-pressed="false">en</button>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    {{ content | safe }}
+  </main>
+  <footer class="wrap foot">
+    <span>© {{ build.year }} {{ site.name | bi | safe }}</span>
+    <span>{{ site.strings.footer | bi | safe }}</span>
+  </footer>
+</body>
+</html>

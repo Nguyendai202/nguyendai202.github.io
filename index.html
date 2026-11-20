@@ -1,219 +1,124 @@
-<!DOCTYPE html>
-<html lang="vi">
-	<head>
-		<meta charset="UTF-8" />
-		<meta http-equiv="X-UA-Compatible" content="IE=edge" />
-		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-		<link
-			href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta3/dist/css/bootstrap.min.css"
-			rel="stylesheet"
-			integrity="sha384-eOJMYsd53ii+scO/bJGFsiCZc+5NDVN2yr8+0RDqr0Ql0h+rP48ckxlpbzKgwra6"
-			crossorigin="anonymous"
-		/>
-		<link rel="stylesheet" href="./css/creator.css" />
-		<title>Thiệp Mời Online — Tạo thiệp mời miễn phí</title>
-	</head>
+<!doctype html>
+<html lang="vi" data-lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-vi="Nguyễn Đài" data-en="Dai Nguyen">Nguyễn Đài</title>
+  <meta name="description" content="Personal site of Dai Nguyen, AI engineer: computer vision projects, multimodal AI products and learning blogs.">
+  <meta property="og:title" content="Dai Nguyen · AI Engineer · Hanoi, Vietnam">
+  <meta property="og:description" content="Personal site of Dai Nguyen, AI engineer: computer vision projects, multimodal AI products and learning blogs.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#f6f1e7">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/lang.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main"><span lang="vi">Bỏ qua điều hướng</span><span lang="en">Skip to content</span></a>
+  <header class="wrap top">
+    <a class="name" href="/"><span lang="vi">Nguyễn Đài</span><span lang="en">Dai Nguyen</span></a>
+    <nav aria-label="Main">
+      <a href="/projects/"><span lang="vi">Dự án</span><span lang="en">Projects</span></a>
+      <a href="/notes/"><span lang="vi">Sổ tay</span><span lang="en">Notes</span></a>
+      <a href="/journey/"><span lang="vi">Hành trình</span><span lang="en">Journey</span></a>
+      <a href="/contact/"><span lang="vi">Liên hệ</span><span lang="en">Contact</span></a>
+    </nav>
+    <div class="langsw" role="group" aria-label="Language">
+      <button type="button" data-set-lang="vi" aria-pressed="true">vi</button><span aria-hidden="true">/</span><button type="button" data-set-lang="en" aria-pressed="false">en</button>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <section class="intro">
+  <p class="label"><span lang="vi">AI Engineer · Hà Nội</span><span lang="en">AI Engineer · Hanoi, Vietnam</span></p>
+  <h1><span lang="vi">AI engineer ở giao điểm của thị giác máy tính và mô hình ngôn ngữ.</span><span lang="en">AI engineer at the intersection of computer vision and language models.</span></h1>
+  <p class="lead"><span lang="vi">Mình đưa mô hình ra chạy thật trên camera và thiết bị edge, và đang ghép chúng với LLM để làm các sản phẩm đa phương thức cho thú y.</span><span lang="en">I take models out of notebooks and run them on real cameras and edge devices, and I'm now pairing them with LLMs to build multimodal products for veterinary care.</span></p>
+  <p class="links-row">
+    <a href="https://github.com/nguyendai202">GitHub</a><a href="mailto:nguyendai53100@gmail.com">Email</a>
+    <a href="https://www.researchgate.net/publication/394747573_NHAN_DANG_HINH_ANH_VOI_DU_LIEU_MAT_CAN_BANG_DUA_TREN_HOC_SAU"><span lang="vi">Bài báo</span><span lang="en">Paper</span></a>
+  </p>
+  <p class="figures"><span><b>0.98</b> <span lang="vi">điểm F1 trong đánh giá của mình</span><span lang="en">F1 score in my evaluation</span></span><span><b>99%</b> <span lang="vi">độ chính xác đếm người trên thiết bị edge</span><span lang="en">people-counting accuracy on edge devices</span></span><span><b>30–45</b> <span lang="vi">FPS sau khi tối ưu trên Jetson Nano</span><span lang="en">FPS after optimizing on Jetson Nano</span></span><span><b>+9%</b> <span lang="vi">recall tăng nhờ cải tiến mô hình</span><span lang="en">recall improvement from model changes</span></span></p>
+  <p class="note"><span lang="vi">Các số liệu lấy từ đánh giá trong công việc của mình, chi tiết ở trang Dự án.</span><span lang="en">Figures come from my own evaluations at work; details on the Projects page.</span></p>
+</section>
 
-	<body>
+<section class="block">
+  <h2 class="label"><span lang="vi">Đang làm gì</span><span lang="en">What I'm doing now</span></h2>
+  <ul class="plain">
+    <li><span lang="vi">Làm việc tại PIXTA với vai trò AI Engineer, tập trung vào hiểu và phân loại ảnh bằng mô hình đa phương thức.</span><span lang="en">Working as an AI Engineer at PIXTA, focused on image understanding and classification with multimodal models.</span></li>
+    <li><span lang="vi">Phát triển chatbot cho thú y cùng hai bác sĩ thú y; bước tiếp theo là cho phép gửi ảnh.</span><span lang="en">Building a veterinary chatbot with two vets; sending photos is the next step.</span></li>
+    <li><span lang="vi">Viết blog học tập công khai: AI Product Manager và dropshipping Shopify.</span><span lang="en">Writing learning blogs in public: AI Product Management and Shopify dropshipping.</span></li>
+  </ul>
+</section>
 
-        <nav class="navbar navbar-dark">
-            <a class="navbar-brand container" href="#">🎓 Thiệp Mời Online</a>
-        </nav>
+<section class="block">
+  <h2 class="label"><span lang="vi">Công bố</span><span lang="en">Publications</span></h2>
+  <div class="index">
+    <a class="entry link" href="https://www.researchgate.net/publication/394747573_NHAN_DANG_HINH_ANH_VOI_DU_LIEU_MAT_CAN_BANG_DUA_TREN_HOC_SAU">
+      <div class="entry-head"><h3>Nhận dạng hình ảnh với dữ liệu mất cân bằng dựa trên học sâu <span class="arrow" aria-hidden="true">→</span></h3><span class="stage"><span lang="vi">Bài báo tạp chí</span><span lang="en">Journal paper</span></span></div>
+      <p><span lang="vi">Bài báo tiếng Việt về nhận dạng ảnh khi các lớp dữ liệu mất cân bằng, dựa trên học sâu. Xem trên ResearchGate.</span><span lang="en">Vietnamese-language paper on image recognition with class-imbalanced data using deep learning. On ResearchGate.</span></p>
+    </a>
+  </div>
+</section>
 
-        <div class="hero">
-            <h1>Tạo thiệp mời tốt nghiệp trong 1 phút</h1>
-            <p>Miễn phí • Có QR code • Xác nhận tham dự trực tuyến</p>
-        </div>
+<section class="block">
+  <h2 class="label"><span lang="vi">Dự án nổi bật</span><span lang="en">Selected work</span></h2>
+  <div class="index">
+    <article class="entry">
+  <div class="entry-head">
+    <h3><span lang="vi">Đếm người ra/vào trên thiết bị edge</span><span lang="en">People counting on edge devices</span></h3>
+    <span class="stage stage-work"><span lang="vi">Dự án công việc</span><span lang="en">Work project</span></span>
+  </div>
+  <p><span lang="vi">Chạy mô hình phát hiện và theo dõi người trên camera thật. Tối ưu bằng ONNX và TensorRT để đạt 30–45 FPS trên Jetson Nano, xử lý luồng RTSP bằng đa luồng kèm hàng đợi để không rơi khung hình. Độ chính xác đếm đạt 99% trong đánh giá của mình.</span><span lang="en">Detection and tracking running on live cameras. Optimized with ONNX and TensorRT to reach 30–45 FPS on a Jetson Nano, with multi-threaded RTSP ingestion and queues so frames aren't dropped. Counting accuracy reached 99% in my evaluation.</span></p>
+  <p class="tagline">Jetson Nano · ONNX · TensorRT · RTSP · Python</p>
+</article>
 
-        <div class="container mt-3 mb-5">
-            <div class="card form-shell form-card m-auto">
-                <div class="card-body p-4">
-                    <div id="myform">
+    <article class="entry">
+  <div class="entry-head">
+    <h3><span lang="vi">Chatbot cho phòng khám thú y</span><span lang="en">Chatbot for veterinary clinics</span></h3>
+    <span class="stage stage-building"><span lang="vi">Đang làm</span><span lang="en">In progress</span></span>
+  </div>
+  <p><span lang="vi">Đang phát triển cùng hai bác sĩ thú y. Chatbot hỗ trợ thông tin và quy trình phòng khám, không thay thế chẩn đoán hay tư vấn y khoa. Bước tiếp theo là cho phép tải ảnh lên để phân loại mức độ khẩn (đa phương thức).</span><span lang="en">In development with two veterinarians. The chatbot supports clinic information and workflows; it does not replace diagnosis or medical advice. Next step: photo upload for urgency triage (multimodal).</span></p>
+  <p class="tagline">LLM · Multimodal · Veterinary</p>
+</article>
 
-                        <!-- NAME -->
+    <article class="entry">
+  <div class="entry-head">
+    <h3><span lang="vi">Tự động cắt highlight bóng đá sân phủi</span><span lang="en">Auto-highlights for amateur football</span></h3>
+    <span class="stage stage-planning"><span lang="vi">Đang lên kế hoạch</span><span lang="en">Planning</span></span>
+  </div>
+  <p><span lang="vi">Ý tưởng sản phẩm cho các đội bóng phủi: một điện thoại quay trận đấu, hệ thống phát hiện bóng và cầu thủ rồi cắt các bàn thắng. Đang ở giai đoạn thiết kế MVP và kiểm chứng nhu cầu bằng cách cắt tay thử cho vài đội, chưa có sản phẩm chạy.</span><span lang="en">A product idea for amateur teams: one phone films the match, the system detects ball and players and cuts the goals. Currently at MVP design and demand validation with hand-cut demos for a few teams; no running product yet.</span></p>
+  <p class="tagline">YOLO · Tracking · FFmpeg</p>
+</article>
 
-                        <div class="section-title"><span class="step-num">1</span> Thông tin thiệp</div>
+  </div>
+  <p class="more-link"><a href="/projects/"><span lang="vi">Tất cả dự án →</span><span lang="en">All projects →</span></a></p>
+</section>
 
-                        <div class="form-group">
-                            <label for="cname">Tên của bạn</label>
-                            <input placeholder="VD: Nguyễn Văn A" type="text" class="form-control" id="cname">
-                        </div>
-                        <br>
+<section class="block">
+  <h2 class="label"><span lang="vi">Hai blog học tập</span><span lang="en">Two learning blogs</span></h2>
+  <div class="index">
+    <a class="entry link" href="https://nguyendai202.github.io/ai-product-manager/">
+  <div class="entry-head">
+    <h3><span lang="vi">Ghi chú AI Product Manager</span><span lang="en">AI Product Manager Notes</span> <span class="arrow" aria-hidden="true">→</span></h3>
+    <span class="stage"><span lang="vi">10 khoá · hơn 100 bài</span><span lang="en">10 courses · 100+ lessons</span></span>
+  </div>
+  <p><span lang="vi">Nhật ký học chương trình AI Product Manager gồm 10 khoá: ý chính, ví dụ và câu hỏi tự kiểm tra cho từng bài. Sau khi học xong, ghi chú được đóng gói thành skill cho Claude dùng trong dự án thật.</span><span lang="en">A study log of a 10-course AI Product Manager program: key ideas, examples and self-check questions for every lesson. The notes were then packaged into skills for Claude to use on real projects.</span></p>
+</a>
 
-                        <!-- TEXT -->
+    <a class="entry link" href="https://nguyendai202.github.io/dropship-shopify/">
+  <div class="entry-head">
+    <h3><span lang="vi">Sổ tay Dropship</span><span lang="en">Dropship Notebook</span> <span class="arrow" aria-hidden="true">→</span></h3>
+    <span class="stage"><span lang="vi">8 buổi · có sơ đồ và thuật ngữ</span><span lang="en">8 sessions · diagrams and glossary</span></span>
+  </div>
+  <p><span lang="vi">Ghi chú tự diễn đạt lại từ một loạt bài về dropshipping Shopify: quảng cáo Facebook, pixel, ABO và CBO, funnel, upsell. Mỗi buổi có sơ đồ và bảng thuật ngữ ở cuối.</span><span lang="en">Notes in my own words from a Shopify dropshipping series: Facebook ads, pixel, ABO vs CBO, funnels and upsells. Every session ends with diagrams and a glossary.</span></p>
+</a>
 
-                        <div class="form-group">
-                            <label for="ctext">Lời mời / lời chúc</label>
-                            <textarea required rows="4" placeholder="Bạn muốn viết gì trên thiệp?" class="form-control" id="ctext"></textarea>
-                            <div id="wish-suggestions" class="mt-2"></div>
-                        </div>
-                        <br>
+  </div>
+</section>
 
-                        <!-- EVENT DETAILS -->
-
-                        <div class="section-title"><span class="step-num">2</span> Thời gian &amp; địa điểm</div>
-
-                        <div class="row">
-                            <div class="form-group col-md-4">
-                                <label for="cdate">Ngày tổ chức (tuỳ chọn)</label>
-                                <input type="date" class="form-control" id="cdate">
-                            </div>
-                            <div class="form-group col-md-4">
-                                <label for="ctime">Từ giờ (tuỳ chọn)</label>
-                                <input type="time" class="form-control" id="ctime">
-                            </div>
-                            <div class="form-group col-md-4">
-                                <label for="ctimeend">Đến giờ (tuỳ chọn)</label>
-                                <input type="time" class="form-control" id="ctimeend">
-                            </div>
-                        </div>
-                        <br>
-                        <div class="form-group">
-                            <label for="clocation">Địa điểm (tuỳ chọn)</label>
-                            <input type="text" class="form-control" id="clocation" placeholder="Ví dụ: Nhà hàng ABC, 123 Đường XYZ, Quận 1, TP.HCM">
-                        </div>
-                        <br>
-                        <div class="form-group">
-                            <label for="cnotes">Lưu ý cho khách mời (tuỳ chọn)</label>
-                            <textarea rows="2" class="form-control" id="cnotes" placeholder="VD: Khu vực hay kẹt xe giờ cao điểm, nên gửi xe tại bãi ABC, đến sớm 15 phút để check-in..."></textarea>
-                        </div>
-                        <br>
-                        <div class="form-group">
-                            <div class="form-check">
-                                <input type="checkbox" class="form-check-input" id="cafterparty-toggle">
-                                <label class="form-check-label" for="cafterparty-toggle">Có rủ đi ăn / tụ tập sau đó không?</label>
-                            </div>
-                            <div class="afterparty-box" id="cafterparty-box" style="display:none">
-                                <input type="text" class="form-control" id="cafterparty-note" placeholder="VD: Ăn tối tại quán ABC sau lễ, ai rảnh thì đi cùng nhé">
-                                <p class="form-text-hint mb-0 mt-1">Khách sẽ tự tick riêng mục này, không gộp vào việc xác nhận tham dự chính.</p>
-                            </div>
-                        </div>
-                        <br>
-
-                        <!-- PERSONALIZE -->
-
-                        <div class="section-title"><span class="step-num">3</span> Cá nhân hoá</div>
-
-                        <div class="form-group">
-                            <label for="cphoto">Ảnh cá nhân (tuỳ chọn, tối đa 5MB)</label>
-                            <input type="file" class="form-control" id="cphoto" accept="image/png,image/jpeg,image/webp,image/gif">
-                            <img id="cphoto-preview" style="display:none;max-width:150px;margin-top:8px;border-radius:8px">
-                        </div>
-                        <br>
-                        <div class="form-group">
-                            <label>Nhạc nền (tuỳ chọn) — chọn 1 trong 2 cách</label>
-
-                            <div class="music-source-box">
-                                <p class="form-text-hint mb-1"><strong>Cách 1:</strong> Dán link YouTube</p>
-                                <input type="text" class="form-control" id="cyoutube" placeholder="https://www.youtube.com/watch?v=... hoặc https://youtu.be/...">
-                                <div id="youtube-trim-ui" style="display:none;margin-top:10px">
-                                    <div id="youtube-preview" style="max-width:360px;margin:0 auto"></div>
-                                    <div class="d-flex align-items-center gap-2 mt-2">
-                                        <label class="mb-0" style="white-space:nowrap">Bắt đầu (giây)</label>
-                                        <input type="number" min="0" class="form-control" id="yt-start" value="0" style="max-width:100px">
-                                        <label class="mb-0" style="white-space:nowrap">Kết thúc (giây)</label>
-                                        <input type="number" min="1" class="form-control" id="yt-end" value="60" style="max-width:100px">
-                                    </div>
-                                    <a onclick="previewYoutubeTrim()" class="btn btn-sm btn-outline-primary mt-1">▶ Xem thử đoạn đã chọn</a>
-                                </div>
-                                <p class="form-text-hint mb-0 mt-1">Dùng trình phát YouTube chính thức (nhúng trực tiếp), không tải/rip nhạc — tuân thủ điều khoản của YouTube.</p>
-                            </div>
-
-                            <div class="music-source-box mt-2">
-                                <p class="form-text-hint mb-1"><strong>Cách 2:</strong> Tải file mp3/mp4 lên (tối đa 20MB)</p>
-                                <input type="file" class="form-control" id="cmusicfile" accept="audio/mpeg,audio/mp4,video/mp4">
-                                <div id="music-trim-ui" style="display:none;margin-top:10px">
-                                    <audio id="music-preview" controls style="width:100%"></audio>
-                                    <div class="d-flex align-items-center gap-2 mt-2">
-                                        <label class="mb-0" style="white-space:nowrap">Bắt đầu</label>
-                                        <input type="range" id="trim-start" min="0" max="0" value="0" step="0.1" style="flex:1">
-                                        <span id="trim-start-label">0:00</span>
-                                    </div>
-                                    <div class="d-flex align-items-center gap-2">
-                                        <label class="mb-0" style="white-space:nowrap">Kết thúc</label>
-                                        <input type="range" id="trim-end" min="0" max="0" value="0" step="0.1" style="flex:1">
-                                        <span id="trim-end-label">0:00</span>
-                                    </div>
-                                    <a onclick="previewTrim()" class="btn btn-sm btn-outline-primary mt-1">▶ Nghe thử đoạn đã chọn</a>
-                                    <p class="form-text-hint mb-0">Đoạn cắt tối đa 60 giây, sẽ tự động cắt khi bạn tạo thiệp.</p>
-                                </div>
-                            </div>
-                        </div>
-                        <br>
-
-                        <!-- GUESTS -->
-
-                        <div class="section-title"><span class="step-num">4</span> Khách mời</div>
-
-                        <div class="form-group">
-                            <label for="cguests">Danh sách khách mời (tuỳ chọn, mỗi khách 1 dòng)</label>
-                            <textarea rows="3" class="form-control" id="cguests" placeholder="Để trống nếu muốn dùng 1 link chung cho tất cả khách.&#10;Nếu điền: Tên | Mối quan hệ (tuỳ chọn) — mỗi khách 1 dòng.&#10;VD:&#10;Nguyễn Văn B | bạn thân&#10;Cô Lan | thầy cô&#10;Chị Hoa"></textarea>
-                            <p class="form-text-hint mb-0">Ghi mối quan hệ (bạn thân/thầy cô/gia đình/người yêu...) để lời chào trên thiệp của từng khách phù hợp hơn — không bắt buộc.</p>
-                        </div>
-                        <br>
-
-                        <!-- TYPE -->
-
-                        <div class="section-title"><span class="step-num">5</span> Chọn loại &amp; mẫu thiệp</div>
-
-                        <div class="form-group">
-                            <label for="ctype">Bạn muốn tạo loại thiệp nào?</label>
-                            <select id="ctype" class="form-control">
-
-                            </select>
-                            <br>
-                            <a onclick="genCards()" class="btn-brand">Xem mẫu thiệp</a>
-                        </div>
-                        <hr>
-
-                        <!-- CARDS -->
-
-                        <div class="form-group">
-                            <div class="row row-cols-1 row-cols-md-3 g-4 gen-card"></div>
-                        </div>
-
-                    </div>
-                    <br>
-                    <p id="msg"></p>
-                </div>
-                <div class="card-footer text-muted">
-                    <div id="single-link-block">
-                        <div class="input-group mb-3">
-                            <input id="resultlink" type="text" class="form-control">
-                            <div class="input-group-append">
-                              <button id="copybtn" class="btn btn-outline-secondary" type="button">Sao chép link</button>
-                            </div>
-                        </div>
-                        <canvas id="qr"></canvas>
-                    </div>
-                    <div id="guest-link-list"></div>
-                    <hr>
-                    <div id="dashboard-link-block"></div>
-                </div>
-            </div>
-        </div>
-
-        <div class="site-footer text-center py-3" style="color:#fff">
-            <small>Bản quyền &copy; 2026 — Thiệp Mời Online</small>
-        </div>
-
-		<script
-			src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta3/dist/js/bootstrap.bundle.min.js"
-			integrity="sha384-JEW9xMcG8R+pH31jmWH6WWP0WintQrMb4s7ZOdauHnUtxwoG2vI5DkLtS3qm9Ekf"
-			crossorigin="anonymous"
-		></script>
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/qrious/4.0.2/qrious.min.js"></script>
-        <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-        <script src="https://www.youtube.com/iframe_api"></script>
-        <script src="./path.js"></script>
-        <script src="./js/wishSuggestions.js"></script>
-        <script src="./js/config.js"></script>
-        <script src="./js/supabase-client.js"></script>
-        <script src="./js/creator.js"></script>
-        <script>
-            document.getElementById("cafterparty-toggle").addEventListener("change", function(){
-                document.getElementById("cafterparty-box").style.display = this.checked ? "" : "none"
-            })
-        </script>
-	</body>
+  </main>
+  <footer class="wrap foot">
+    <span>© 2026 <span lang="vi">Nguyễn Đài</span><span lang="en">Dai Nguyen</span></span>
+    <span><span lang="vi">Trang cá nhân · xây bằng Eleventy trên GitHub Pages</span><span lang="en">Personal site · built with Eleventy on GitHub Pages</span></span>
+  </footer>
+</body>
 </html>

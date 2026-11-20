@@ -1,0 +1,7 @@
+<a class="entry link" href="{{ n.url }}">
+  <div class="entry-head">
+    <h3>{{ n.name | bi | safe }} <span class="arrow" aria-hidden="true">→</span></h3>
+    <span class="stage">{{ n.meta | bi | safe }}</span>
+  </div>
+  <p>{{ n.desc | bi | safe }}</p>
+</a>

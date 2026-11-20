@@ -1,0 +1,12 @@
+---
+layout: layout.njk
+permalink: /notes/
+titleKey: notesPageTitle
+---
+<h1 class="page">{{ site.strings.notesPageTitle | bi | safe }}</h1>
+<p class="lead">{{ site.strings.notesIntro | bi | safe }}</p>
+<div class="index">
+  {%- for n in site.notes %}
+  {% include "note-card.njk" %}
+  {%- endfor %}
+</div>

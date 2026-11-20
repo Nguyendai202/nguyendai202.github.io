@@ -1,0 +1,21 @@
+---
+layout: layout.njk
+permalink: /projects/
+titleKey: projectsTitle
+---
+<h1 class="page">{{ site.strings.projectsTitle | bi | safe }}</h1>
+<p class="lead">{{ site.strings.projectsIntro | bi | safe }}</p>
+
+<h2 class="label">{{ site.strings.workGroup | bi | safe }}</h2>
+<div class="index">
+  {%- for p in site.projects %}{% if p.type == "work" %}
+  {% include "project-card.njk" %}
+  {%- endif %}{% endfor %}
+</div>
+
+<h2 class="label">{{ site.strings.personalGroup | bi | safe }}</h2>
+<div class="index">
+  {%- for p in site.projects %}{% if p.type == "personal" %}
+  {% include "project-card.njk" %}
+  {%- endif %}{% endfor %}
+</div>

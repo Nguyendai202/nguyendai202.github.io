@@ -1,0 +1,8 @@
+<article class="entry">
+  <div class="entry-head">
+    <h3>{{ p.name | bi | safe }}</h3>
+    <span class="stage stage-{{ p.stage }}">{{ site.stages[p.stage] | bi | safe }}</span>
+  </div>
+  <p>{{ p.desc | bi | safe }}</p>
+  <p class="tagline">{{ p.tags | join(" · ") }}</p>
+</article>
