@@ -3,10 +3,20 @@ layout: layout.njk
 permalink: /contact/
 titleKey: contactTitle
 ---
-<h1 class="page">{{ site.strings.contactTitle | bi | safe }}</h1>
-<p class="lead">{{ site.strings.contactIntro | bi | safe }}</p>
-<ul class="links">
-  {%- if site.contact.email %}<li><span>{{ site.strings.email }}</span><a href="mailto:{{ site.contact.email }}">{{ site.contact.email }}</a></li>{% endif %}
-  <li><span>{{ site.strings.github }}</span><a href="{{ site.contact.github }}">github.com/{{ site.handle }}</a></li>
-  {%- if site.contact.linkedin %}<li><span>{{ site.strings.linkedin }}</span><a href="{{ site.contact.linkedin }}">{{ site.contact.linkedin }}</a></li>{% endif %}
-</ul>
+<section class="page-head wrap">
+  <p class="eyebrow">{{ site.strings.nav.contact | bi | safe }}</p>
+  <h1 class="display display-sm">{{ site.strings.contactTitle | bi | safe }}</h1>
+  <p class="lead">{{ site.strings.contactIntro | bi | safe }}</p>
+</section>
+
+<section class="sec wrap">
+  <div class="rows">
+    {%- if site.contact.email %}
+    <a class="row" href="mailto:{{ site.contact.email }}"><span class="row-kind">{{ site.strings.email }}</span><span class="row-main"><b>{{ site.contact.email }}</b></span><span class="row-go" aria-hidden="true">→</span></a>
+    {%- endif %}
+    <a class="row" href="{{ site.contact.github }}"><span class="row-kind">{{ site.strings.github }}</span><span class="row-main"><b>github.com/{{ site.handle }}</b></span><span class="row-go" aria-hidden="true">↗</span></a>
+    {%- if site.contact.linkedin %}
+    <a class="row" href="{{ site.contact.linkedin }}"><span class="row-kind">{{ site.strings.linkedin }}</span><span class="row-main"><b>{{ site.contact.linkedin }}</b></span><span class="row-go" aria-hidden="true">↗</span></a>
+    {%- endif %}
+  </div>
+</section>

@@ -1,0 +1,23 @@
+---
+layout: layout.njk
+permalink: /blog/
+titleKey: blogTitle
+eleventyExcludeFromCollections: true
+---
+<section class="page-head wrap">
+  <p class="eyebrow">{{ site.strings.nav.blog | bi | safe }}</p>
+  <h1 class="display display-sm">{{ site.strings.blogTitle | bi | safe }}</h1>
+  <p class="lead">{{ site.strings.blogIntro | bi | safe }}</p>
+</section>
+
+<section class="sec wrap">
+  {%- set posts = collections.posts | reverse %}
+  {%- if posts.length %}
+  <div class="rows">
+    {%- for post in posts %}{% include "post-row.njk" %}{% endfor %}
+  </div>
+  {%- else %}
+  <p class="empty">{{ site.strings.blogEmpty | bi | safe }}</p>
+  {%- endif %}
+  <p class="note"><a href="{{ '/feed.xml' | url }}">RSS</a></p>
+</section>

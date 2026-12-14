@@ -4,36 +4,63 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   {%- set pt = site.strings[titleKey] if titleKey else null %}
-  <title data-vi="{% if pt %}{{ pt | pick('vi') }} · {% endif %}{{ site.name | pick('vi') }}" data-en="{% if pt %}{{ pt | pick('en') }} · {% endif %}{{ site.name | pick('en') }}">{% if pt %}{{ pt | pick('vi') }} · {% endif %}{{ site.name | pick('vi') }}</title>
+  <title data-vi="{% if pt %}{{ pt | pick('vi') }} · {% endif %}{{ site.name | pick('vi') }} · {{ site.role | pick('vi') }}" data-en="{% if pt %}{{ pt | pick('en') }} · {% endif %}{{ site.name | pick('en') }} · {{ site.role | pick('en') }}">{% if pt %}{{ pt | pick('vi') }} · {% endif %}{{ site.name | pick('vi') }} · {{ site.role | pick('vi') }}</title>
   <meta name="description" content="{{ site.description | pick('en') }}">
   <meta property="og:title" content="{{ site.name | pick('en') }} · {{ site.role | pick('en') }}">
   <meta property="og:description" content="{{ site.description | pick('en') }}">
   <meta property="og:type" content="website">
-  <meta name="theme-color" content="#f6f1e7">
+  <meta property="og:url" content="{{ site.url }}{{ page.url }}">
+  <meta name="theme-color" content="#fafaf9" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0c0c0b" media="(prefers-color-scheme: dark)">
   <link rel="icon" href="{{ '/favicon.svg' | url }}" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500&display=swap">
   <link rel="stylesheet" href="{{ '/style.css' | url }}">
+  <link rel="alternate" type="application/atom+xml" title="Blog" href="{{ '/feed.xml' | url }}">
   <script src="{{ '/lang.js' | url }}"></script>
 </head>
 <body>
   <a class="skip" href="#main">{{ site.strings.skip | bi | safe }}</a>
-  <header class="wrap top">
-    <a class="name" href="{{ '/' | url }}">{{ site.name | bi | safe }}</a>
-    <nav aria-label="Main">
-      <a href="{{ '/projects/' | url }}"{% if page.url == '/projects/' %} aria-current="page"{% endif %}>{{ site.strings.nav.projects | bi | safe }}</a>
-      <a href="{{ '/notes/' | url }}"{% if page.url == '/notes/' %} aria-current="page"{% endif %}>{{ site.strings.nav.notes | bi | safe }}</a>
-      <a href="{{ '/journey/' | url }}"{% if page.url == '/journey/' %} aria-current="page"{% endif %}>{{ site.strings.nav.journey | bi | safe }}</a>
-      <a href="{{ '/contact/' | url }}"{% if page.url == '/contact/' %} aria-current="page"{% endif %}>{{ site.strings.nav.contact | bi | safe }}</a>
-    </nav>
-    <div class="langsw" role="group" aria-label="Language">
-      <button type="button" data-set-lang="vi" aria-pressed="true">vi</button><span aria-hidden="true">/</span><button type="button" data-set-lang="en" aria-pressed="false">en</button>
+  <header class="top">
+    <div class="wrap top-in">
+      <a class="brand" href="{{ '/' | url }}">
+        <span class="mark" aria-hidden="true">NĐ</span>
+        <span class="brand-text"><b>{{ site.name | bi | safe }}</b><small>{{ site.role | bi | safe }}</small></span>
+      </a>
+      <nav aria-label="Main">
+        <a href="{{ '/projects/' | url }}"{% if page.url == '/projects/' %} aria-current="page"{% endif %}>{{ site.strings.nav.projects | bi | safe }}</a>
+        <a href="{{ '/blog/' | url }}"{% if page.url and page.url.startsWith('/blog/') %} aria-current="page"{% endif %}>{{ site.strings.nav.blog | bi | safe }}</a>
+        <a href="{{ '/notes/' | url }}"{% if page.url == '/notes/' %} aria-current="page"{% endif %}>{{ site.strings.nav.notes | bi | safe }}</a>
+        <a href="{{ '/journey/' | url }}"{% if page.url == '/journey/' %} aria-current="page"{% endif %}>{{ site.strings.nav.journey | bi | safe }}</a>
+        <a href="{{ '/contact/' | url }}"{% if page.url == '/contact/' %} aria-current="page"{% endif %}>{{ site.strings.nav.contact | bi | safe }}</a>
+      </nav>
+      <div class="langsw" role="group" aria-label="Language">
+        <button type="button" data-set-lang="vi" aria-pressed="true">VI</button><button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+      </div>
     </div>
   </header>
-  <main id="main" class="wrap">
+
+  <main id="main">
     {{ content | safe }}
   </main>
-  <footer class="wrap foot">
-    <span>© {{ build.year }} {{ site.name | bi | safe }}</span>
-    <span>{{ site.strings.footer | bi | safe }}</span>
+
+  <footer class="foot">
+    <div class="wrap">
+      <div class="cta">
+        <p class="eyebrow">{{ site.strings.ctaEyebrow | bi | safe }}</p>
+        <p class="cta-title">{{ site.strings.ctaTitle | bi | safe }}</p>
+        <div class="cta-links">
+          {%- if site.contact.email %}<a class="btn btn-solid" href="mailto:{{ site.contact.email }}">{{ site.contact.email }}</a>{% endif %}
+          <a class="btn" href="{{ site.contact.github }}">GitHub ↗</a>
+          {%- if site.contact.linkedin %}<a class="btn" href="{{ site.contact.linkedin }}">LinkedIn ↗</a>{% endif %}
+        </div>
+      </div>
+      <div class="foot-bar">
+        <span>© {{ build.year }} {{ site.name | bi | safe }} · {{ site.strings.basedIn | bi | safe }}</span>
+        <span>{{ site.strings.footer | bi | safe }}</span>
+      </div>
+    </div>
   </footer>
 </body>
 </html>

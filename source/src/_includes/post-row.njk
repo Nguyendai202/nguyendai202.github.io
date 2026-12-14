@@ -1,0 +1,6 @@
+<a class="row" href="{{ post.url | url }}">
+  <span class="row-kind"><time datetime="{{ post.date | isoDate }}">{{ post.date | shortDate }}</time></span>
+  <span class="row-main"><b>{{ post.data.title }}</b>{% if post.data.description %}<span>{{ post.data.description }}</span>{% endif %}
+    <span class="post-meta">{{ post.data.lang | upper }}{% if post.data.draft %} · DRAFT{% endif %}{% for t in post.data.tags %}{% if t != "posts" %} · {{ t }}{% endif %}{% endfor %}</span></span>
+  <span class="row-go" aria-hidden="true">→</span>
+</a>

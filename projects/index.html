@@ -3,118 +3,150 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title data-vi="Dự án · Nguyễn Đài" data-en="Projects · Dai Nguyen">Dự án · Nguyễn Đài</title>
+  <title data-vi="Dự án · Nguyễn Đài · AI Engineer · Hà Nội" data-en="Projects · Dai Nguyen · AI Engineer · Hanoi, Vietnam">Dự án · Nguyễn Đài · AI Engineer · Hà Nội</title>
   <meta name="description" content="Personal site of Dai Nguyen, AI engineer: computer vision projects, multimodal AI products and learning blogs.">
   <meta property="og:title" content="Dai Nguyen · AI Engineer · Hanoi, Vietnam">
   <meta property="og:description" content="Personal site of Dai Nguyen, AI engineer: computer vision projects, multimodal AI products and learning blogs.">
   <meta property="og:type" content="website">
-  <meta name="theme-color" content="#f6f1e7">
+  <meta property="og:url" content="https://nguyendai202.github.io/projects/">
+  <meta name="theme-color" content="#fafaf9" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0c0c0b" media="(prefers-color-scheme: dark)">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500&display=swap">
   <link rel="stylesheet" href="/style.css">
+  <link rel="alternate" type="application/atom+xml" title="Blog" href="/feed.xml">
   <script src="/lang.js"></script>
 </head>
 <body>
   <a class="skip" href="#main"><span lang="vi">Bỏ qua điều hướng</span><span lang="en">Skip to content</span></a>
-  <header class="wrap top">
-    <a class="name" href="/"><span lang="vi">Nguyễn Đài</span><span lang="en">Dai Nguyen</span></a>
-    <nav aria-label="Main">
-      <a href="/projects/" aria-current="page"><span lang="vi">Dự án</span><span lang="en">Projects</span></a>
-      <a href="/notes/"><span lang="vi">Sổ tay</span><span lang="en">Notes</span></a>
-      <a href="/journey/"><span lang="vi">Hành trình</span><span lang="en">Journey</span></a>
-      <a href="/contact/"><span lang="vi">Liên hệ</span><span lang="en">Contact</span></a>
-    </nav>
-    <div class="langsw" role="group" aria-label="Language">
-      <button type="button" data-set-lang="vi" aria-pressed="true">vi</button><span aria-hidden="true">/</span><button type="button" data-set-lang="en" aria-pressed="false">en</button>
+  <header class="top">
+    <div class="wrap top-in">
+      <a class="brand" href="/">
+        <span class="mark" aria-hidden="true">NĐ</span>
+        <span class="brand-text"><b><span lang="vi">Nguyễn Đài</span><span lang="en">Dai Nguyen</span></b><small><span lang="vi">AI Engineer · Hà Nội</span><span lang="en">AI Engineer · Hanoi, Vietnam</span></small></span>
+      </a>
+      <nav aria-label="Main">
+        <a href="/projects/" aria-current="page"><span lang="vi">Dự án</span><span lang="en">Projects</span></a>
+        <a href="/blog/"><span lang="vi">Blog</span><span lang="en">Blog</span></a>
+        <a href="/notes/"><span lang="vi">Sổ tay</span><span lang="en">Notes</span></a>
+        <a href="/journey/"><span lang="vi">Hành trình</span><span lang="en">Journey</span></a>
+        <a href="/contact/"><span lang="vi">Liên hệ</span><span lang="en">Contact</span></a>
+      </nav>
+      <div class="langsw" role="group" aria-label="Language">
+        <button type="button" data-set-lang="vi" aria-pressed="true">VI</button><button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+      </div>
     </div>
   </header>
-  <main id="main" class="wrap">
-    <h1 class="page"><span lang="vi">Dự án</span><span lang="en">Projects</span></h1>
-<p class="lead"><span lang="vi">Mỗi dự án ghi rõ giai đoạn thật của nó. Với phần dùng mô hình có sẵn, mình nói rõ phần việc là tích hợp, thiết kế prompt và đánh giá.</span><span lang="en">Every project is labeled with its real stage. Where I use pretrained models, I say so: my work is integration, prompt design and evaluation.</span></p>
 
-<h2 class="label"><span lang="vi">Công việc</span><span lang="en">Work</span></h2>
-<div class="index">
-  <article class="entry">
-  <div class="entry-head">
-    <h3><span lang="vi">Đếm người ra/vào trên thiết bị edge</span><span lang="en">People counting on edge devices</span></h3>
-    <span class="stage stage-work"><span lang="vi">Dự án công việc</span><span lang="en">Work project</span></span>
+  <main id="main">
+    <section class="page-head wrap">
+  <p class="eyebrow"><span lang="vi">Dự án</span><span lang="en">Projects</span></p>
+  <h1 class="display display-sm"><span lang="vi">Dự án</span><span lang="en">Projects</span></h1>
+  <p class="lead"><span lang="vi">Mỗi dự án ghi rõ giai đoạn thật của nó. Với phần dùng mô hình có sẵn, mình nói rõ phần việc là tích hợp, thiết kế prompt và đánh giá.</span><span lang="en">Every project is labeled with its real stage. Where I use pretrained models, I say so: my work is integration, prompt design and evaluation.</span></p>
+</section>
+
+<section class="sec wrap">
+  <header class="sec-head"><span class="num">01</span><h2><span lang="vi">Công việc</span><span lang="en">Work</span></h2></header>
+  <div class="grid">
+    <article class="card">
+  <div class="card-top">
+    <span class="badge stage-work"><span lang="vi">Dự án công việc</span><span lang="en">Work project</span></span>
   </div>
+  <h3><span lang="vi">Đếm người ra/vào trên thiết bị edge</span><span lang="en">People counting on edge devices</span></h3>
   <p><span lang="vi">Chạy mô hình phát hiện và theo dõi người trên camera thật. Tối ưu bằng ONNX và TensorRT để đạt 30–45 FPS trên Jetson Nano, xử lý luồng RTSP bằng đa luồng kèm hàng đợi để không rơi khung hình. Độ chính xác đếm đạt 99% trong đánh giá của mình.</span><span lang="en">Detection and tracking running on live cameras. Optimized with ONNX and TensorRT to reach 30–45 FPS on a Jetson Nano, with multi-threaded RTSP ingestion and queues so frames aren't dropped. Counting accuracy reached 99% in my evaluation.</span></p>
-  <p class="tagline">Jetson Nano · ONNX · TensorRT · RTSP · Python</p>
+  <ul class="tags"><li>Jetson Nano</li><li>ONNX</li><li>TensorRT</li><li>RTSP</li><li>Python</li></ul>
 </article>
 
-  <article class="entry">
-  <div class="entry-head">
-    <h3><span lang="vi">Tìm kiếm người và đối tượng trong ảnh</span><span lang="en">Person and object search in images</span></h3>
-    <span class="stage stage-work"><span lang="vi">Dự án công việc</span><span lang="en">Work project</span></span>
+    <article class="card">
+  <div class="card-top">
+    <span class="badge stage-work"><span lang="vi">Dự án công việc</span><span lang="en">Work project</span></span>
   </div>
+  <h3><span lang="vi">Tìm kiếm người và đối tượng trong ảnh</span><span lang="en">Person and object search in images</span></h3>
   <p><span lang="vi">Ghép CLIP để tìm người theo mô tả bằng lời, GroundingDINO với cửa sổ trượt để bắt vật thể nhỏ, và face embedding (ArcFace, Inception ResNetV1) để so khớp khuôn mặt. Phần mình làm là tích hợp, thiết kế pipeline và đánh giá, dùng mô hình đã huấn luyện sẵn.</span><span lang="en">CLIP for finding people from text descriptions, GroundingDINO with a sliding window to catch small objects, and face embeddings (ArcFace, Inception ResNetV1) for matching. My part is integration, pipeline design and evaluation on top of pretrained models.</span></p>
-  <p class="tagline">CLIP · GroundingDINO · ArcFace · Retrieval</p>
+  <ul class="tags"><li>CLIP</li><li>GroundingDINO</li><li>ArcFace</li><li>Retrieval</li></ul>
 </article>
 
-  <article class="entry">
-  <div class="entry-head">
-    <h3><span lang="vi">Phân loại ảnh bằng prompt với Gemini</span><span lang="en">Prompt-based image classification with Gemini</span></h3>
-    <span class="stage stage-work"><span lang="vi">Dự án công việc</span><span lang="en">Work project</span></span>
+    <article class="card">
+  <div class="card-top">
+    <span class="badge stage-work"><span lang="vi">Dự án công việc</span><span lang="en">Work project</span></span>
   </div>
+  <h3><span lang="vi">Phân loại ảnh bằng prompt với Gemini</span><span lang="en">Prompt-based image classification with Gemini</span></h3>
   <p><span lang="vi">Dùng Gemini với prompt được thiết kế và đo kiểm để phát hiện logo và ảnh do AI tạo. Vòng lặp chỉnh prompt dựa trên lỗi thực tế giúp recall nhóm NG tăng 11%. Đây là prompt engineering và đánh giá, không phải huấn luyện lại mô hình.</span><span lang="en">Gemini with prompts that are designed and measured to detect logos and AI-generated images. Iterating prompts against real errors lifted recall on the NG class by 11%. This is prompt engineering and evaluation, not model retraining.</span></p>
-  <p class="tagline">Gemini · Prompt design · Evaluation</p>
+  <ul class="tags"><li>Gemini</li><li>Prompt design</li><li>Evaluation</li></ul>
 </article>
 
-</div>
-
-<h2 class="label"><span lang="vi">Dự án riêng</span><span lang="en">Side projects</span></h2>
-<div class="index">
-  <article class="entry">
-  <div class="entry-head">
-    <h3><span lang="vi">Chatbot cho phòng khám thú y</span><span lang="en">Chatbot for veterinary clinics</span></h3>
-    <span class="stage stage-building"><span lang="vi">Đang làm</span><span lang="en">In progress</span></span>
   </div>
+</section>
+
+<section class="sec wrap">
+  <header class="sec-head"><span class="num">02</span><h2><span lang="vi">Dự án riêng</span><span lang="en">Side projects</span></h2></header>
+  <div class="grid">
+    <article class="card">
+  <div class="card-top">
+    <span class="badge stage-building"><span lang="vi">Đang làm</span><span lang="en">In progress</span></span>
+  </div>
+  <h3><span lang="vi">Chatbot cho phòng khám thú y</span><span lang="en">Chatbot for veterinary clinics</span></h3>
   <p><span lang="vi">Đang phát triển cùng hai bác sĩ thú y. Chatbot hỗ trợ thông tin và quy trình phòng khám, không thay thế chẩn đoán hay tư vấn y khoa. Bước tiếp theo là cho phép tải ảnh lên để phân loại mức độ khẩn (đa phương thức).</span><span lang="en">In development with two veterinarians. The chatbot supports clinic information and workflows; it does not replace diagnosis or medical advice. Next step: photo upload for urgency triage (multimodal).</span></p>
-  <p class="tagline">LLM · Multimodal · Veterinary</p>
+  <ul class="tags"><li>LLM</li><li>Multimodal</li><li>Veterinary</li></ul>
 </article>
 
-  <article class="entry">
-  <div class="entry-head">
-    <h3><span lang="vi">Tự động cắt highlight bóng đá sân phủi</span><span lang="en">Auto-highlights for amateur football</span></h3>
-    <span class="stage stage-planning"><span lang="vi">Đang lên kế hoạch</span><span lang="en">Planning</span></span>
+    <article class="card">
+  <div class="card-top">
+    <span class="badge stage-planning"><span lang="vi">Đang lên kế hoạch</span><span lang="en">Planning</span></span>
   </div>
+  <h3><span lang="vi">Tự động cắt highlight bóng đá sân phủi</span><span lang="en">Auto-highlights for amateur football</span></h3>
   <p><span lang="vi">Ý tưởng sản phẩm cho các đội bóng phủi: một điện thoại quay trận đấu, hệ thống phát hiện bóng và cầu thủ rồi cắt các bàn thắng. Đang ở giai đoạn thiết kế MVP và kiểm chứng nhu cầu bằng cách cắt tay thử cho vài đội, chưa có sản phẩm chạy.</span><span lang="en">A product idea for amateur teams: one phone films the match, the system detects ball and players and cuts the goals. Currently at MVP design and demand validation with hand-cut demos for a few teams; no running product yet.</span></p>
-  <p class="tagline">YOLO · Tracking · FFmpeg</p>
+  <ul class="tags"><li>YOLO</li><li>Tracking</li><li>FFmpeg</li></ul>
 </article>
 
-  <article class="entry">
-  <div class="entry-head">
-    <h3><span lang="vi">Công cụ hỗ trợ viết blog và CV</span><span lang="en">Blog and CV writing assistant</span></h3>
-    <span class="stage stage-parked"><span lang="vi">Tạm dừng</span><span lang="en">Parked</span></span>
+    <article class="card">
+  <div class="card-top">
+    <span class="badge stage-parked"><span lang="vi">Tạm dừng</span><span lang="en">Parked</span></span>
   </div>
+  <h3><span lang="vi">Công cụ hỗ trợ viết blog và CV</span><span lang="en">Blog and CV writing assistant</span></h3>
   <p><span lang="vi">Công cụ cá nhân trích thành tựu từ công việc thành nội dung CV và bài viết, rồi chia sẻ lên Viblo, Hashnode, dev.to, LinkedIn. Hiện tạm dừng để ưu tiên các việc khác.</span><span lang="en">A personal tool that extracts achievements into CV bullets and posts, then shares them to Viblo, Hashnode, dev.to and LinkedIn. Currently parked while I focus on other things.</span></p>
-  <p class="tagline">LLM · Automation</p>
+  <ul class="tags"><li>LLM</li><li>Automation</li></ul>
 </article>
 
-  <article class="entry">
-  <div class="entry-head">
-    <h3><span lang="vi">Bài giảng AI cho ảnh y khoa</span><span lang="en">AI for medical imaging lectures</span></h3>
-    <span class="stage stage-learning"><span lang="vi">Giảng dạy</span><span lang="en">Teaching</span></span>
+    <article class="card">
+  <div class="card-top">
+    <span class="badge stage-learning"><span lang="vi">Giảng dạy</span><span lang="en">Teaching</span></span>
   </div>
+  <h3><span lang="vi">Bài giảng AI cho ảnh y khoa</span><span lang="en">AI for medical imaging lectures</span></h3>
   <p><span lang="vi">Soạn bài giảng cho sinh viên về phát hiện trên ảnh DICOM, phân đoạn phổi trên CT bằng foundation model và bài toán chấm điểm vôi hóa mạch vành.</span><span lang="en">Lecture material for students on detection on DICOM images, lung segmentation on CT with foundation models, and coronary calcium scoring.</span></p>
-  <p class="tagline">Medical imaging · Teaching</p>
+  <ul class="tags"><li>Medical imaging</li><li>Teaching</li></ul>
 </article>
 
-  <article class="entry">
-  <div class="entry-head">
-    <h3><span lang="vi">Tidy Wag, cửa hàng đồ dùng cho thú cưng</span><span lang="en">Tidy Wag, a pet-products store</span></h3>
-    <span class="stage stage-building"><span lang="vi">Đang làm</span><span lang="en">In progress</span></span>
+    <article class="card">
+  <div class="card-top">
+    <span class="badge stage-building"><span lang="vi">Đang làm</span><span lang="en">In progress</span></span>
   </div>
+  <h3><span lang="vi">Tidy Wag, cửa hàng đồ dùng cho thú cưng</span><span lang="en">Tidy Wag, a pet-products store</span></h3>
   <p><span lang="vi">Cửa hàng dropshipping trên Shopify, thử nghiệm bán hàng bằng nội dung video ngắn và fanpage. Những gì mình học được được ghi lại trong blog Sổ tay Dropship.</span><span lang="en">A Shopify dropshipping store, testing sales through short-form video and a Facebook page. What I learn goes into the Dropship Notebook blog.</span></p>
-  <p class="tagline">Shopify · Content · Dropshipping</p>
+  <ul class="tags"><li>Shopify</li><li>Content</li><li>Dropshipping</li></ul>
 </article>
 
-</div>
+  </div>
+</section>
 
   </main>
-  <footer class="wrap foot">
-    <span>© 2026 <span lang="vi">Nguyễn Đài</span><span lang="en">Dai Nguyen</span></span>
-    <span><span lang="vi">Trang cá nhân · xây bằng Eleventy trên GitHub Pages</span><span lang="en">Personal site · built with Eleventy on GitHub Pages</span></span>
+
+  <footer class="foot">
+    <div class="wrap">
+      <div class="cta">
+        <p class="eyebrow"><span lang="vi">Liên hệ</span><span lang="en">Get in touch</span></p>
+        <p class="cta-title"><span lang="vi">Cùng làm một sản phẩm AI chạy thật nhé.</span><span lang="en">Let's build an AI product that actually ships.</span></p>
+        <div class="cta-links"><a class="btn btn-solid" href="mailto:nguyendai53100@gmail.com">nguyendai53100@gmail.com</a>
+          <a class="btn" href="https://github.com/nguyendai202">GitHub ↗</a>
+        </div>
+      </div>
+      <div class="foot-bar">
+        <span>© 2026 <span lang="vi">Nguyễn Đài</span><span lang="en">Dai Nguyen</span> · <span lang="vi">Hà Nội, Việt Nam</span><span lang="en">Hanoi, Vietnam</span></span>
+        <span><span lang="vi">Trang cá nhân · xây bằng Eleventy trên GitHub Pages</span><span lang="en">Personal site · built with Eleventy on GitHub Pages</span></span>
+      </div>
+    </div>
   </footer>
 </body>
 </html>

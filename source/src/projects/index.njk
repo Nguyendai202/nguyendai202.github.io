@@ -3,19 +3,26 @@ layout: layout.njk
 permalink: /projects/
 titleKey: projectsTitle
 ---
-<h1 class="page">{{ site.strings.projectsTitle | bi | safe }}</h1>
-<p class="lead">{{ site.strings.projectsIntro | bi | safe }}</p>
+<section class="page-head wrap">
+  <p class="eyebrow">{{ site.strings.nav.projects | bi | safe }}</p>
+  <h1 class="display display-sm">{{ site.strings.projectsTitle | bi | safe }}</h1>
+  <p class="lead">{{ site.strings.projectsIntro | bi | safe }}</p>
+</section>
 
-<h2 class="label">{{ site.strings.workGroup | bi | safe }}</h2>
-<div class="index">
-  {%- for p in site.projects %}{% if p.type == "work" %}
-  {% include "project-card.njk" %}
-  {%- endif %}{% endfor %}
-</div>
+<section class="sec wrap">
+  <header class="sec-head"><span class="num">01</span><h2>{{ site.strings.workGroup | bi | safe }}</h2></header>
+  <div class="grid">
+    {%- for p in site.projects %}{% if p.type == "work" %}
+    {% include "project-card.njk" %}
+    {%- endif %}{% endfor %}
+  </div>
+</section>
 
-<h2 class="label">{{ site.strings.personalGroup | bi | safe }}</h2>
-<div class="index">
-  {%- for p in site.projects %}{% if p.type == "personal" %}
-  {% include "project-card.njk" %}
-  {%- endif %}{% endfor %}
-</div>
+<section class="sec wrap">
+  <header class="sec-head"><span class="num">02</span><h2>{{ site.strings.personalGroup | bi | safe }}</h2></header>
+  <div class="grid">
+    {%- for p in site.projects %}{% if p.type == "personal" %}
+    {% include "project-card.njk" %}
+    {%- endif %}{% endfor %}
+  </div>
+</section>

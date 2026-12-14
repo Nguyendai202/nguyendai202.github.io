@@ -1,7 +1,9 @@
-<a class="entry link" href="{{ n.url }}">
-  <div class="entry-head">
-    <h3>{{ n.name | bi | safe }} <span class="arrow" aria-hidden="true">→</span></h3>
-    <span class="stage">{{ n.meta | bi | safe }}</span>
+<a class="card card-link" href="{{ n.url }}">
+  <div class="card-top">
+    <span class="badge">{{ n.meta | bi | safe }}</span>
+    <span class="go" aria-hidden="true">↗</span>
   </div>
+  <h3>{{ n.name | bi | safe }}</h3>
   <p>{{ n.desc | bi | safe }}</p>
+  <span class="card-cta">{{ site.strings.open | bi | safe }}</span>
 </a>

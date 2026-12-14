@@ -3,10 +3,16 @@ layout: layout.njk
 permalink: /notes/
 titleKey: notesPageTitle
 ---
-<h1 class="page">{{ site.strings.notesPageTitle | bi | safe }}</h1>
-<p class="lead">{{ site.strings.notesIntro | bi | safe }}</p>
-<div class="index">
-  {%- for n in site.notes %}
-  {% include "note-card.njk" %}
-  {%- endfor %}
-</div>
+<section class="page-head wrap">
+  <p class="eyebrow">{{ site.strings.nav.notes | bi | safe }}</p>
+  <h1 class="display display-sm">{{ site.strings.notesPageTitle | bi | safe }}</h1>
+  <p class="lead">{{ site.strings.notesIntro | bi | safe }}</p>
+</section>
+
+<section class="sec wrap">
+  <div class="grid grid-2">
+    {%- for n in site.notes %}
+    {% include "note-card.njk" %}
+    {%- endfor %}
+  </div>
+</section>

@@ -1,0 +1,14 @@
+---
+layout: layout.njk
+---
+<article class="post wrap" lang="{{ lang }}">
+  <header class="post-head">
+    <a class="sec-link back" href="{{ '/blog/' | url }}">← {{ site.strings.nav.blog | bi | safe }}</a>
+    <h1 class="display display-sm">{{ title }}</h1>
+    {%- if description %}<p class="lead">{{ description }}</p>{% endif %}
+    <p class="post-meta"><time datetime="{{ page.date | isoDate }}">{{ page.date | longDate(lang) }}</time> · {{ readingTime }}{% if draft %} · DRAFT{% endif %}</p>
+  </header>
+  <div class="prose">
+    {{ content | safe }}
+  </div>
+</article>

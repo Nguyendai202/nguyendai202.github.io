@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Nguyễn Đài · Blog</title>
+  <link href="https://nguyendai202.github.io/feed.xml" rel="self"/>
+  <link href="https://nguyendai202.github.io/blog/"/>
+  <id>https://nguyendai202.github.io/blog/</id>
+  <updated>2026-12-14T10:57:09.107Z</updated>
+  <author><name>Nguyễn Đài</name></author>
+</feed>

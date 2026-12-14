@@ -3,20 +3,28 @@ layout: layout.njk
 permalink: /journey/
 titleKey: journeyTitle
 ---
-<h1 class="page">{{ site.strings.journeyTitle | bi | safe }}</h1>
-<ol class="timeline">
-  {%- for j in site.journey %}
-  <li>
-    <span class="kind">{{ j.kind | bi | safe }}</span>
-    <h3>{{ j.title | bi | safe }}</h3>
-    <p>{{ j.body | bi | safe }}</p>
-    {%- if j.paper and j.paper.title %}
-    <p class="ref"><strong>{{ site.strings.paperLabel | bi | safe }}:</strong>
-      {% if j.paper.url %}<a href="{{ j.paper.url }}">{{ j.paper.title }}</a>{% else %}{{ j.paper.title }}{% endif %}</p>
-    {%- endif %}
-    {%- if j.award and j.award.title %}
-    <p class="ref"><strong>{{ site.strings.awardLabel | bi | safe }}:</strong> {{ j.award.title }}</p>
-    {%- endif %}
-  </li>
-  {%- endfor %}
-</ol>
+<section class="page-head wrap">
+  <p class="eyebrow">{{ site.strings.nav.journey | bi | safe }}</p>
+  <h1 class="display display-sm">{{ site.strings.journeyTitle | bi | safe }}</h1>
+</section>
+
+<section class="sec wrap">
+  <ol class="timeline">
+    {%- for j in site.journey %}
+    <li>
+      <span class="kind">{{ j.kind | bi | safe }}</span>
+      <div class="tl-body">
+        <h3>{{ j.title | bi | safe }}</h3>
+        <p>{{ j.body | bi | safe }}</p>
+        {%- if j.paper and j.paper.title %}
+        <p class="ref"><span>{{ site.strings.paperLabel | bi | safe }}</span>
+          {% if j.paper.url %}<a href="{{ j.paper.url }}">{{ j.paper.title }} ↗</a>{% else %}{{ j.paper.title }}{% endif %}</p>
+        {%- endif %}
+        {%- if j.award and j.award.title %}
+        <p class="ref"><span>{{ site.strings.awardLabel | bi | safe }}</span> {{ j.award.title }}</p>
+        {%- endif %}
+      </div>
+    </li>
+    {%- endfor %}
+  </ol>
+</section>

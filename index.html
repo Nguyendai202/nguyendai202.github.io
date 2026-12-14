@@ -3,122 +3,162 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title data-vi="Nguyễn Đài" data-en="Dai Nguyen">Nguyễn Đài</title>
+  <title data-vi="Nguyễn Đài · AI Engineer · Hà Nội" data-en="Dai Nguyen · AI Engineer · Hanoi, Vietnam">Nguyễn Đài · AI Engineer · Hà Nội</title>
   <meta name="description" content="Personal site of Dai Nguyen, AI engineer: computer vision projects, multimodal AI products and learning blogs.">
   <meta property="og:title" content="Dai Nguyen · AI Engineer · Hanoi, Vietnam">
   <meta property="og:description" content="Personal site of Dai Nguyen, AI engineer: computer vision projects, multimodal AI products and learning blogs.">
   <meta property="og:type" content="website">
-  <meta name="theme-color" content="#f6f1e7">
+  <meta property="og:url" content="https://nguyendai202.github.io/">
+  <meta name="theme-color" content="#fafaf9" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0c0c0b" media="(prefers-color-scheme: dark)">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500&display=swap">
   <link rel="stylesheet" href="/style.css">
+  <link rel="alternate" type="application/atom+xml" title="Blog" href="/feed.xml">
   <script src="/lang.js"></script>
 </head>
 <body>
   <a class="skip" href="#main"><span lang="vi">Bỏ qua điều hướng</span><span lang="en">Skip to content</span></a>
-  <header class="wrap top">
-    <a class="name" href="/"><span lang="vi">Nguyễn Đài</span><span lang="en">Dai Nguyen</span></a>
-    <nav aria-label="Main">
-      <a href="/projects/"><span lang="vi">Dự án</span><span lang="en">Projects</span></a>
-      <a href="/notes/"><span lang="vi">Sổ tay</span><span lang="en">Notes</span></a>
-      <a href="/journey/"><span lang="vi">Hành trình</span><span lang="en">Journey</span></a>
-      <a href="/contact/"><span lang="vi">Liên hệ</span><span lang="en">Contact</span></a>
-    </nav>
-    <div class="langsw" role="group" aria-label="Language">
-      <button type="button" data-set-lang="vi" aria-pressed="true">vi</button><span aria-hidden="true">/</span><button type="button" data-set-lang="en" aria-pressed="false">en</button>
+  <header class="top">
+    <div class="wrap top-in">
+      <a class="brand" href="/">
+        <span class="mark" aria-hidden="true">NĐ</span>
+        <span class="brand-text"><b><span lang="vi">Nguyễn Đài</span><span lang="en">Dai Nguyen</span></b><small><span lang="vi">AI Engineer · Hà Nội</span><span lang="en">AI Engineer · Hanoi, Vietnam</span></small></span>
+      </a>
+      <nav aria-label="Main">
+        <a href="/projects/"><span lang="vi">Dự án</span><span lang="en">Projects</span></a>
+        <a href="/blog/"><span lang="vi">Blog</span><span lang="en">Blog</span></a>
+        <a href="/notes/"><span lang="vi">Sổ tay</span><span lang="en">Notes</span></a>
+        <a href="/journey/"><span lang="vi">Hành trình</span><span lang="en">Journey</span></a>
+        <a href="/contact/"><span lang="vi">Liên hệ</span><span lang="en">Contact</span></a>
+      </nav>
+      <div class="langsw" role="group" aria-label="Language">
+        <button type="button" data-set-lang="vi" aria-pressed="true">VI</button><button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+      </div>
     </div>
   </header>
-  <main id="main" class="wrap">
-    <section class="intro">
-  <p class="label"><span lang="vi">AI Engineer · Hà Nội</span><span lang="en">AI Engineer · Hanoi, Vietnam</span></p>
-  <h1><span lang="vi">AI engineer ở giao điểm của thị giác máy tính và mô hình ngôn ngữ.</span><span lang="en">AI engineer at the intersection of computer vision and language models.</span></h1>
-  <p class="lead"><span lang="vi">Mình đưa mô hình ra chạy thật trên camera và thiết bị edge, và đang ghép chúng với LLM để làm các sản phẩm đa phương thức cho thú y.</span><span lang="en">I take models out of notebooks and run them on real cameras and edge devices, and I'm now pairing them with LLMs to build multimodal products for veterinary care.</span></p>
-  <p class="links-row">
-    <a href="https://github.com/nguyendai202">GitHub</a><a href="mailto:nguyendai53100@gmail.com">Email</a>
-    <a href="https://www.researchgate.net/publication/394747573_NHAN_DANG_HINH_ANH_VOI_DU_LIEU_MAT_CAN_BANG_DUA_TREN_HOC_SAU"><span lang="vi">Bài báo</span><span lang="en">Paper</span></a>
-  </p>
-  <p class="figures"><span><b>0.98</b> <span lang="vi">điểm F1 trong đánh giá của mình</span><span lang="en">F1 score in my evaluation</span></span><span><b>99%</b> <span lang="vi">độ chính xác đếm người trên thiết bị edge</span><span lang="en">people-counting accuracy on edge devices</span></span><span><b>30–45</b> <span lang="vi">FPS sau khi tối ưu trên Jetson Nano</span><span lang="en">FPS after optimizing on Jetson Nano</span></span><span><b>+9%</b> <span lang="vi">recall tăng nhờ cải tiến mô hình</span><span lang="en">recall improvement from model changes</span></span></p>
+
+  <main id="main">
+    <section class="hero wrap">
+  <p class="eyebrow"><span class="dot" aria-hidden="true"></span><span lang="vi">AI Engineer tại PIXTA · Hà Nội</span><span lang="en">AI Engineer at PIXTA · Hanoi</span></p>
+  <h1 class="display"><span lang="vi">AI engineer ở giao điểm của thị giác máy tính và mô hình ngôn ngữ.</span><span lang="en">AI engineer at the intersection of computer vision and language models.</span></h1>
+  <div class="hero-foot">
+    <p class="lead"><span lang="vi">Mình đưa mô hình ra chạy thật trên camera và thiết bị edge, và đang ghép chúng với LLM để làm các sản phẩm đa phương thức cho thú y.</span><span lang="en">I take models out of notebooks and run them on real cameras and edge devices, and I'm now pairing them with LLMs to build multimodal products for veterinary care.</span></p>
+    <div class="hero-actions">
+      <a class="btn btn-solid" href="/projects/"><span lang="vi">Xem dự án</span><span lang="en">See projects</span> →</a><a class="btn" href="mailto:nguyendai53100@gmail.com">Email</a>
+      <a class="btn btn-ghost" href="https://www.researchgate.net/publication/394747573_NHAN_DANG_HINH_ANH_VOI_DU_LIEU_MAT_CAN_BANG_DUA_TREN_HOC_SAU"><span lang="vi">Bài báo</span><span lang="en">Paper</span> ↗</a>
+    </div>
+  </div>
+</section>
+
+<section class="wrap">
+  <dl class="stats">
+    <div><dt>0.98</dt><dd><span lang="vi">điểm F1 trong đánh giá của mình</span><span lang="en">F1 score in my evaluation</span></dd></div>
+    <div><dt>99%</dt><dd><span lang="vi">độ chính xác đếm người trên thiết bị edge</span><span lang="en">people-counting accuracy on edge devices</span></dd></div>
+    <div><dt>30–45</dt><dd><span lang="vi">FPS sau khi tối ưu trên Jetson Nano</span><span lang="en">FPS after optimizing on Jetson Nano</span></dd></div>
+    <div><dt>+9%</dt><dd><span lang="vi">recall tăng nhờ cải tiến mô hình</span><span lang="en">recall improvement from model changes</span></dd></div>
+  </dl>
   <p class="note"><span lang="vi">Các số liệu lấy từ đánh giá trong công việc của mình, chi tiết ở trang Dự án.</span><span lang="en">Figures come from my own evaluations at work; details on the Projects page.</span></p>
 </section>
 
-<section class="block">
-  <h2 class="label"><span lang="vi">Đang làm gì</span><span lang="en">What I'm doing now</span></h2>
-  <ul class="plain">
+<section class="sec wrap">
+  <header class="sec-head"><span class="num">01</span><h2><span lang="vi">Đang làm gì</span><span lang="en">What I'm doing now</span></h2></header>
+  <ol class="now">
     <li><span lang="vi">Làm việc tại PIXTA với vai trò AI Engineer, tập trung vào hiểu và phân loại ảnh bằng mô hình đa phương thức.</span><span lang="en">Working as an AI Engineer at PIXTA, focused on image understanding and classification with multimodal models.</span></li>
     <li><span lang="vi">Phát triển chatbot cho thú y cùng hai bác sĩ thú y; bước tiếp theo là cho phép gửi ảnh.</span><span lang="en">Building a veterinary chatbot with two vets; sending photos is the next step.</span></li>
     <li><span lang="vi">Viết blog học tập công khai: AI Product Manager và dropshipping Shopify.</span><span lang="en">Writing learning blogs in public: AI Product Management and Shopify dropshipping.</span></li>
-  </ul>
+  </ol>
 </section>
 
-<section class="block">
-  <h2 class="label"><span lang="vi">Công bố</span><span lang="en">Publications</span></h2>
-  <div class="index">
-    <a class="entry link" href="https://www.researchgate.net/publication/394747573_NHAN_DANG_HINH_ANH_VOI_DU_LIEU_MAT_CAN_BANG_DUA_TREN_HOC_SAU">
-      <div class="entry-head"><h3>Nhận dạng hình ảnh với dữ liệu mất cân bằng dựa trên học sâu <span class="arrow" aria-hidden="true">→</span></h3><span class="stage"><span lang="vi">Bài báo tạp chí</span><span lang="en">Journal paper</span></span></div>
-      <p><span lang="vi">Bài báo tiếng Việt về nhận dạng ảnh khi các lớp dữ liệu mất cân bằng, dựa trên học sâu. Xem trên ResearchGate.</span><span lang="en">Vietnamese-language paper on image recognition with class-imbalanced data using deep learning. On ResearchGate.</span></p>
+<section class="sec wrap">
+  <header class="sec-head"><span class="num">02</span><h2><span lang="vi">Dự án nổi bật</span><span lang="en">Selected work</span></h2>
+    <a class="sec-link" href="/projects/"><span lang="vi">Tất cả dự án →</span><span lang="en">All projects →</span></a></header>
+  <div class="grid">
+    <article class="card">
+  <div class="card-top">
+    <span class="badge stage-work"><span lang="vi">Dự án công việc</span><span lang="en">Work project</span></span>
+  </div>
+  <h3><span lang="vi">Đếm người ra/vào trên thiết bị edge</span><span lang="en">People counting on edge devices</span></h3>
+  <p><span lang="vi">Chạy mô hình phát hiện và theo dõi người trên camera thật. Tối ưu bằng ONNX và TensorRT để đạt 30–45 FPS trên Jetson Nano, xử lý luồng RTSP bằng đa luồng kèm hàng đợi để không rơi khung hình. Độ chính xác đếm đạt 99% trong đánh giá của mình.</span><span lang="en">Detection and tracking running on live cameras. Optimized with ONNX and TensorRT to reach 30–45 FPS on a Jetson Nano, with multi-threaded RTSP ingestion and queues so frames aren't dropped. Counting accuracy reached 99% in my evaluation.</span></p>
+  <ul class="tags"><li>Jetson Nano</li><li>ONNX</li><li>TensorRT</li><li>RTSP</li><li>Python</li></ul>
+</article>
+
+    <article class="card">
+  <div class="card-top">
+    <span class="badge stage-building"><span lang="vi">Đang làm</span><span lang="en">In progress</span></span>
+  </div>
+  <h3><span lang="vi">Chatbot cho phòng khám thú y</span><span lang="en">Chatbot for veterinary clinics</span></h3>
+  <p><span lang="vi">Đang phát triển cùng hai bác sĩ thú y. Chatbot hỗ trợ thông tin và quy trình phòng khám, không thay thế chẩn đoán hay tư vấn y khoa. Bước tiếp theo là cho phép tải ảnh lên để phân loại mức độ khẩn (đa phương thức).</span><span lang="en">In development with two veterinarians. The chatbot supports clinic information and workflows; it does not replace diagnosis or medical advice. Next step: photo upload for urgency triage (multimodal).</span></p>
+  <ul class="tags"><li>LLM</li><li>Multimodal</li><li>Veterinary</li></ul>
+</article>
+
+    <article class="card">
+  <div class="card-top">
+    <span class="badge stage-planning"><span lang="vi">Đang lên kế hoạch</span><span lang="en">Planning</span></span>
+  </div>
+  <h3><span lang="vi">Tự động cắt highlight bóng đá sân phủi</span><span lang="en">Auto-highlights for amateur football</span></h3>
+  <p><span lang="vi">Ý tưởng sản phẩm cho các đội bóng phủi: một điện thoại quay trận đấu, hệ thống phát hiện bóng và cầu thủ rồi cắt các bàn thắng. Đang ở giai đoạn thiết kế MVP và kiểm chứng nhu cầu bằng cách cắt tay thử cho vài đội, chưa có sản phẩm chạy.</span><span lang="en">A product idea for amateur teams: one phone films the match, the system detects ball and players and cuts the goals. Currently at MVP design and demand validation with hand-cut demos for a few teams; no running product yet.</span></p>
+  <ul class="tags"><li>YOLO</li><li>Tracking</li><li>FFmpeg</li></ul>
+</article>
+
+  </div>
+</section>
+
+<section class="sec wrap">
+  <header class="sec-head"><span class="num">03</span><h2><span lang="vi">Công bố</span><span lang="en">Publications</span></h2></header>
+  <div class="rows">
+    <a class="row" href="https://www.researchgate.net/publication/394747573_NHAN_DANG_HINH_ANH_VOI_DU_LIEU_MAT_CAN_BANG_DUA_TREN_HOC_SAU">
+      <span class="row-kind"><span lang="vi">Bài báo tạp chí</span><span lang="en">Journal paper</span></span>
+      <span class="row-main"><b>Nhận dạng hình ảnh với dữ liệu mất cân bằng dựa trên học sâu</b><span><span lang="vi">Bài báo tiếng Việt về nhận dạng ảnh khi các lớp dữ liệu mất cân bằng, dựa trên học sâu. Xem trên ResearchGate.</span><span lang="en">Vietnamese-language paper on image recognition with class-imbalanced data using deep learning. On ResearchGate.</span></span></span>
+      <span class="row-go" aria-hidden="true">↗</span>
     </a>
   </div>
 </section>
 
-<section class="block">
-  <h2 class="label"><span lang="vi">Dự án nổi bật</span><span lang="en">Selected work</span></h2>
-  <div class="index">
-    <article class="entry">
-  <div class="entry-head">
-    <h3><span lang="vi">Đếm người ra/vào trên thiết bị edge</span><span lang="en">People counting on edge devices</span></h3>
-    <span class="stage stage-work"><span lang="vi">Dự án công việc</span><span lang="en">Work project</span></span>
+<section class="sec wrap">
+  <header class="sec-head"><span class="num">04</span><h2><span lang="vi">Hai blog học tập</span><span lang="en">Two learning blogs</span></h2></header>
+  <div class="grid grid-2">
+    <a class="card card-link" href="https://nguyendai202.github.io/ai-product-manager/">
+  <div class="card-top">
+    <span class="badge"><span lang="vi">10 khoá · hơn 100 bài</span><span lang="en">10 courses · 100+ lessons</span></span>
+    <span class="go" aria-hidden="true">↗</span>
   </div>
-  <p><span lang="vi">Chạy mô hình phát hiện và theo dõi người trên camera thật. Tối ưu bằng ONNX và TensorRT để đạt 30–45 FPS trên Jetson Nano, xử lý luồng RTSP bằng đa luồng kèm hàng đợi để không rơi khung hình. Độ chính xác đếm đạt 99% trong đánh giá của mình.</span><span lang="en">Detection and tracking running on live cameras. Optimized with ONNX and TensorRT to reach 30–45 FPS on a Jetson Nano, with multi-threaded RTSP ingestion and queues so frames aren't dropped. Counting accuracy reached 99% in my evaluation.</span></p>
-  <p class="tagline">Jetson Nano · ONNX · TensorRT · RTSP · Python</p>
-</article>
-
-    <article class="entry">
-  <div class="entry-head">
-    <h3><span lang="vi">Chatbot cho phòng khám thú y</span><span lang="en">Chatbot for veterinary clinics</span></h3>
-    <span class="stage stage-building"><span lang="vi">Đang làm</span><span lang="en">In progress</span></span>
-  </div>
-  <p><span lang="vi">Đang phát triển cùng hai bác sĩ thú y. Chatbot hỗ trợ thông tin và quy trình phòng khám, không thay thế chẩn đoán hay tư vấn y khoa. Bước tiếp theo là cho phép tải ảnh lên để phân loại mức độ khẩn (đa phương thức).</span><span lang="en">In development with two veterinarians. The chatbot supports clinic information and workflows; it does not replace diagnosis or medical advice. Next step: photo upload for urgency triage (multimodal).</span></p>
-  <p class="tagline">LLM · Multimodal · Veterinary</p>
-</article>
-
-    <article class="entry">
-  <div class="entry-head">
-    <h3><span lang="vi">Tự động cắt highlight bóng đá sân phủi</span><span lang="en">Auto-highlights for amateur football</span></h3>
-    <span class="stage stage-planning"><span lang="vi">Đang lên kế hoạch</span><span lang="en">Planning</span></span>
-  </div>
-  <p><span lang="vi">Ý tưởng sản phẩm cho các đội bóng phủi: một điện thoại quay trận đấu, hệ thống phát hiện bóng và cầu thủ rồi cắt các bàn thắng. Đang ở giai đoạn thiết kế MVP và kiểm chứng nhu cầu bằng cách cắt tay thử cho vài đội, chưa có sản phẩm chạy.</span><span lang="en">A product idea for amateur teams: one phone films the match, the system detects ball and players and cuts the goals. Currently at MVP design and demand validation with hand-cut demos for a few teams; no running product yet.</span></p>
-  <p class="tagline">YOLO · Tracking · FFmpeg</p>
-</article>
-
-  </div>
-  <p class="more-link"><a href="/projects/"><span lang="vi">Tất cả dự án →</span><span lang="en">All projects →</span></a></p>
-</section>
-
-<section class="block">
-  <h2 class="label"><span lang="vi">Hai blog học tập</span><span lang="en">Two learning blogs</span></h2>
-  <div class="index">
-    <a class="entry link" href="https://nguyendai202.github.io/ai-product-manager/">
-  <div class="entry-head">
-    <h3><span lang="vi">Ghi chú AI Product Manager</span><span lang="en">AI Product Manager Notes</span> <span class="arrow" aria-hidden="true">→</span></h3>
-    <span class="stage"><span lang="vi">10 khoá · hơn 100 bài</span><span lang="en">10 courses · 100+ lessons</span></span>
-  </div>
+  <h3><span lang="vi">Ghi chú AI Product Manager</span><span lang="en">AI Product Manager Notes</span></h3>
   <p><span lang="vi">Nhật ký học chương trình AI Product Manager gồm 10 khoá: ý chính, ví dụ và câu hỏi tự kiểm tra cho từng bài. Sau khi học xong, ghi chú được đóng gói thành skill cho Claude dùng trong dự án thật.</span><span lang="en">A study log of a 10-course AI Product Manager program: key ideas, examples and self-check questions for every lesson. The notes were then packaged into skills for Claude to use on real projects.</span></p>
+  <span class="card-cta"><span lang="vi">Mở blog →</span><span lang="en">Open blog →</span></span>
 </a>
 
-    <a class="entry link" href="https://nguyendai202.github.io/dropship-shopify/">
-  <div class="entry-head">
-    <h3><span lang="vi">Sổ tay Dropship</span><span lang="en">Dropship Notebook</span> <span class="arrow" aria-hidden="true">→</span></h3>
-    <span class="stage"><span lang="vi">8 buổi · có sơ đồ và thuật ngữ</span><span lang="en">8 sessions · diagrams and glossary</span></span>
+    <a class="card card-link" href="https://nguyendai202.github.io/dropship-shopify/">
+  <div class="card-top">
+    <span class="badge"><span lang="vi">8 buổi · có sơ đồ và thuật ngữ</span><span lang="en">8 sessions · diagrams and glossary</span></span>
+    <span class="go" aria-hidden="true">↗</span>
   </div>
+  <h3><span lang="vi">Sổ tay Dropship</span><span lang="en">Dropship Notebook</span></h3>
   <p><span lang="vi">Ghi chú tự diễn đạt lại từ một loạt bài về dropshipping Shopify: quảng cáo Facebook, pixel, ABO và CBO, funnel, upsell. Mỗi buổi có sơ đồ và bảng thuật ngữ ở cuối.</span><span lang="en">Notes in my own words from a Shopify dropshipping series: Facebook ads, pixel, ABO vs CBO, funnels and upsells. Every session ends with diagrams and a glossary.</span></p>
+  <span class="card-cta"><span lang="vi">Mở blog →</span><span lang="en">Open blog →</span></span>
 </a>
 
   </div>
 </section>
 
   </main>
-  <footer class="wrap foot">
-    <span>© 2026 <span lang="vi">Nguyễn Đài</span><span lang="en">Dai Nguyen</span></span>
-    <span><span lang="vi">Trang cá nhân · xây bằng Eleventy trên GitHub Pages</span><span lang="en">Personal site · built with Eleventy on GitHub Pages</span></span>
+
+  <footer class="foot">
+    <div class="wrap">
+      <div class="cta">
+        <p class="eyebrow"><span lang="vi">Liên hệ</span><span lang="en">Get in touch</span></p>
+        <p class="cta-title"><span lang="vi">Cùng làm một sản phẩm AI chạy thật nhé.</span><span lang="en">Let's build an AI product that actually ships.</span></p>
+        <div class="cta-links"><a class="btn btn-solid" href="mailto:nguyendai53100@gmail.com">nguyendai53100@gmail.com</a>
+          <a class="btn" href="https://github.com/nguyendai202">GitHub ↗</a>
+        </div>
+      </div>
+      <div class="foot-bar">
+        <span>© 2026 <span lang="vi">Nguyễn Đài</span><span lang="en">Dai Nguyen</span> · <span lang="vi">Hà Nội, Việt Nam</span><span lang="en">Hanoi, Vietnam</span></span>
+        <span><span lang="vi">Trang cá nhân · xây bằng Eleventy trên GitHub Pages</span><span lang="en">Personal site · built with Eleventy on GitHub Pages</span></span>
+      </div>
+    </div>
   </footer>
 </body>
 </html>

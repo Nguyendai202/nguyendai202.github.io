@@ -3,6 +3,7 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("src/style.css");
   eleventyConfig.addPassthroughCopy("src/lang.js");
   eleventyConfig.addPassthroughCopy("src/favicon.svg");
+  eleventyConfig.addPassthroughCopy("src/blog/img");
 
   // {{ obj | bi | safe }} -> both languages in the DOM; CSS shows the active one.
   eleventyConfig.addFilter("bi", (o) =>
@@ -11,8 +12,17 @@ module.exports = function (eleventyConfig) {
   // Plain text for <title>/<meta>, per language.
   eleventyConfig.addFilter("pick", (o, l) => (typeof o === "string" ? o : o[l]));
 
+  // Dates for the blog.
+  const d = (v) => new Date(v);
+  eleventyConfig.addFilter("isoDate", (v) => d(v).toISOString());
+  eleventyConfig.addFilter("shortDate", (v) => d(v).toISOString().slice(0, 10));
+  eleventyConfig.addFilter("longDate", (v, l) =>
+    d(v).toLocaleDateString(l === "en" ? "en-GB" : "vi-VN", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" })
+  );
+
   return {
     pathPrefix: "/",
+    markdownTemplateEngine: false, // keep {{ }} in code samples literal
     dir: { input: "src", output: "_site", includes: "_includes", data: "_data" },
   };
 };

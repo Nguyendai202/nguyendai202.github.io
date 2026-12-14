@@ -217,6 +217,7 @@ module.exports = {
   strings: {
     nav: {
       projects: { vi: "Dự án", en: "Projects" },
+      blog: { vi: "Blog", en: "Blog" },
       notes: { vi: "Sổ tay", en: "Notes" },
       journey: { vi: "Hành trình", en: "Journey" },
       contact: { vi: "Liên hệ", en: "Contact" },
@@ -259,5 +260,20 @@ module.exports = {
       en: "Figures come from my own evaluations at work; details on the Projects page.",
     },
     skip: { vi: "Bỏ qua điều hướng", en: "Skip to content" },
+    blogTitle: { vi: "Bài viết", en: "Writing" },
+    blogIntro: {
+      vi: "Ghi lại những gì mình làm và học: đưa mô hình AI ra chạy thật, làm sản phẩm, và những bài học trên đường đi.",
+      en: "Notes on what I build and learn: getting AI models into production, building products, and lessons along the way.",
+    },
+    blogEmpty: { vi: "Bài viết đầu tiên sắp lên.", en: "The first post is coming soon." },
+    latestPosts: { vi: "Bài viết mới", en: "Latest writing" },
+    allPosts: { vi: "Tất cả bài viết →", en: "All posts →" },
+    heroEyebrow: { vi: "AI Engineer tại PIXTA · Hà Nội", en: "AI Engineer at PIXTA · Hanoi" },
+    ctaEyebrow: { vi: "Liên hệ", en: "Get in touch" },
+    ctaTitle: {
+      vi: "Cùng làm một sản phẩm AI chạy thật nhé.",
+      en: "Let's build an AI product that actually ships.",
+    },
+    basedIn: { vi: "Hà Nội, Việt Nam", en: "Hanoi, Vietnam" },
   },
 };

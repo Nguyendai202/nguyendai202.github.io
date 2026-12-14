@@ -2,54 +2,74 @@
 layout: layout.njk
 permalink: /
 ---
-<section class="intro">
-  <p class="label">{{ site.role | bi | safe }}</p>
-  <h1>{{ site.title | bi | safe }}</h1>
-  <p class="lead">{{ site.lead | bi | safe }}</p>
-  <p class="links-row">
-    <a href="{{ site.contact.github }}">{{ site.strings.github }}</a>
-    {%- if site.contact.linkedin %}<a href="{{ site.contact.linkedin }}">{{ site.strings.linkedin }}</a>{% endif %}
-    {%- if site.contact.email %}<a href="mailto:{{ site.contact.email }}">{{ site.strings.email }}</a>{% endif %}
-    <a href="{{ site.publications[0].url }}">{{ site.strings.paperLink | bi | safe }}</a>
-  </p>
-  <p class="figures">{% for h in site.highlights %}<span><b>{{ h.value }}</b> {{ h.label | bi | safe }}</span>{% endfor %}</p>
+<section class="hero wrap">
+  <p class="eyebrow"><span class="dot" aria-hidden="true"></span>{{ site.strings.heroEyebrow | bi | safe }}</p>
+  <h1 class="display">{{ site.title | bi | safe }}</h1>
+  <div class="hero-foot">
+    <p class="lead">{{ site.lead | bi | safe }}</p>
+    <div class="hero-actions">
+      <a class="btn btn-solid" href="{{ '/projects/' | url }}">{{ site.strings.seeProjects | bi | safe }} →</a>
+      {%- if site.contact.email %}<a class="btn" href="mailto:{{ site.contact.email }}">{{ site.strings.email }}</a>{% endif %}
+      <a class="btn btn-ghost" href="{{ site.publications[0].url }}">{{ site.strings.paperLink | bi | safe }} ↗</a>
+    </div>
+  </div>
+</section>
+
+<section class="wrap">
+  <dl class="stats">
+    {%- for h in site.highlights %}
+    <div><dt>{{ h.value }}</dt><dd>{{ h.label | bi | safe }}</dd></div>
+    {%- endfor %}
+  </dl>
   <p class="note">{{ site.strings.highlightsNote | bi | safe }}</p>
 </section>
 
-<section class="block">
-  <h2 class="label">{{ site.strings.nowTitle | bi | safe }}</h2>
-  <ul class="plain">
+<section class="sec wrap">
+  <header class="sec-head"><span class="num">01</span><h2>{{ site.strings.nowTitle | bi | safe }}</h2></header>
+  <ol class="now">
     {%- for n in site.now %}
     <li>{{ n | bi | safe }}</li>
     {%- endfor %}
-  </ul>
+  </ol>
 </section>
 
-<section class="block">
-  <h2 class="label">{{ site.strings.publicationsTitle | bi | safe }}</h2>
-  <div class="index">
+<section class="sec wrap">
+  <header class="sec-head"><span class="num">02</span><h2>{{ site.strings.featuredTitle | bi | safe }}</h2>
+    <a class="sec-link" href="{{ '/projects/' | url }}">{{ site.strings.allProjects | bi | safe }}</a></header>
+  <div class="grid">
+    {%- for p in site.projects %}{% if loop.index0 in [0, 3, 4] %}
+    {% include "project-card.njk" %}
+    {%- endif %}{% endfor %}
+  </div>
+</section>
+
+{%- set latest = collections.posts | reverse %}
+{%- if latest.length %}
+<section class="sec wrap">
+  <header class="sec-head"><span class="num">→</span><h2>{{ site.strings.latestPosts | bi | safe }}</h2>
+    <a class="sec-link" href="{{ '/blog/' | url }}">{{ site.strings.allPosts | bi | safe }}</a></header>
+  <div class="rows">
+    {%- for post in latest %}{% if loop.index0 < 3 %}{% include "post-row.njk" %}{% endif %}{% endfor %}
+  </div>
+</section>
+{%- endif %}
+
+<section class="sec wrap">
+  <header class="sec-head"><span class="num">03</span><h2>{{ site.strings.publicationsTitle | bi | safe }}</h2></header>
+  <div class="rows">
     {%- for pub in site.publications %}
-    <a class="entry link" href="{{ pub.url }}">
-      <div class="entry-head"><h3>{{ pub.title }} <span class="arrow" aria-hidden="true">→</span></h3><span class="stage">{{ pub.kind | bi | safe }}</span></div>
-      <p>{{ pub.note | bi | safe }}</p>
+    <a class="row" href="{{ pub.url }}">
+      <span class="row-kind">{{ pub.kind | bi | safe }}</span>
+      <span class="row-main"><b>{{ pub.title }}</b><span>{{ pub.note | bi | safe }}</span></span>
+      <span class="row-go" aria-hidden="true">↗</span>
     </a>
     {%- endfor %}
   </div>
 </section>
 
-<section class="block">
-  <h2 class="label">{{ site.strings.featuredTitle | bi | safe }}</h2>
-  <div class="index">
-    {%- for p in site.projects %}{% if loop.index0 in [0, 3, 4] %}
-    {% include "project-card.njk" %}
-    {%- endif %}{% endfor %}
-  </div>
-  <p class="more-link"><a href="{{ '/projects/' | url }}">{{ site.strings.allProjects | bi | safe }}</a></p>
-</section>
-
-<section class="block">
-  <h2 class="label">{{ site.strings.notesTitle | bi | safe }}</h2>
-  <div class="index">
+<section class="sec wrap">
+  <header class="sec-head"><span class="num">04</span><h2>{{ site.strings.notesTitle | bi | safe }}</h2></header>
+  <div class="grid grid-2">
     {%- for n in site.notes %}
     {% include "note-card.njk" %}
     {%- endfor %}
