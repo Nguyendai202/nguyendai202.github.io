@@ -59,14 +59,14 @@
   <ul class="tags"><li>Kubeflow</li><li>ML ensemble</li><li>HLP evaluation</li><li>GPU</li></ul>
 </article>
 
-    <article class="card">
+    <a class="card card-link" href="/blog/recall-ao-face-detector/" data-href-vi="/blog/recall-ao-face-detector/" data-href-en="/blog/fake-recall-face-detector/">
   <div class="card-top">
-    <span class="badge stage-work">PIXTA</span>
+    <span class="badge stage-work">PIXTA</span><span class="go" aria-hidden="true">↗</span>
   </div>
   <h3><span lang="vi">Phát hiện khuôn mặt trong ảnh và video 4K/8K</span><span lang="en">Face detection in 2K–8K photos and 4K/8K video</span></h3>
-  <p><span lang="vi">Ảnh: làm theo hướng data-centric, huấn luyện DEIMv2, suy luận 2 tầng, lọc theo diện tích bbox giảm tỉ lệ loại nhầm xuống dưới 0,2%, precision 98%. Video: ensemble 2 nhánh (cắt ô ở 4K gốc + toàn khung), hard-negative mining, tự duyệt +8 điểm ở recall 94%. Gộp mặt trùng giữa các khung bằng TransReID kèm bước VLM kiểm tra.</span><span lang="en">Photos: data-centric curation, DEIMv2 with two-stage inference, and a bbox-area filter that cut false rejects below 0.2% at 98% precision. Video: a dual-branch ensemble (native-4K tiles + full frame) with hard-negative mining, +8pp auto-accept at 94% recall. Cross-frame de-duplication with TransReID and a VLM check.</span></p>
-  <ul class="tags"><li>DEIMv2</li><li>SAHI tiling</li><li>TransReID</li><li>VLM</li></ul>
-</article>
+  <p><span lang="vi">Video: tự huấn luyện detector 2 nhánh (cắt ô ở 4K gốc + toàn khung) với mining hard negative/positive và Varifocal Loss, tăng 8 điểm tỉ lệ duyệt đúng item hợp lệ; chọn ngưỡng riêng cho từng nhánh giữ thêm 3,5–5,1 điểm recall. Đếm người xuyên khung hình bằng TransReID kết hợp đặc trưng màu, kèm bước VLM kiểm tra. Ảnh: data-centric, DEIMv2, suy luận 2 tầng, lọc theo diện tích bbox, loại nhầm dưới 0,2% ở precision 98%. Có loạt 4 bài trên blog.</span><span lang="en">Video: a self-trained dual-branch detector (native-4K tiles + full frame) with hard positive/negative mining and Varifocal Loss, +8pp accept recall; per-branch thresholds keep 3.5–5.1 more points of recall. People are counted across frames with TransReID plus a colour feature and a VLM check. Photos: data-centric curation, DEIMv2 with two-stage inference, and a bbox-area filter that cut false rejects below 0.2% at 98% precision. Written up as a 4-part blog series.</span></p>
+  <ul class="tags"><li>DEIMv2</li><li>SAHI tiling</li><li>Varifocal loss</li><li>TransReID</li><li>VLM</li></ul><span class="card-cta"><span lang="vi">Đọc bài viết →</span><span lang="en">Read the post →</span></span>
+</a>
 
     <a class="card card-link" href="/blog/duong-ke-2-pixel/" data-href-vi="/blog/duong-ke-2-pixel/" data-href-en="/blog/two-pixel-line/">
   <div class="card-top">

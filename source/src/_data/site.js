@@ -51,12 +51,13 @@ module.exports = {
     },
     {
       type: "work", stage: "work", org: "PIXTA", featured: true,
+      url: { vi: "/blog/recall-ao-face-detector/", en: "/blog/fake-recall-face-detector/" },
       name: { vi: "Phát hiện khuôn mặt trong ảnh và video 4K/8K", en: "Face detection in 2K–8K photos and 4K/8K video" },
       desc: {
-        vi: "Ảnh: làm theo hướng data-centric, huấn luyện DEIMv2, suy luận 2 tầng, lọc theo diện tích bbox giảm tỉ lệ loại nhầm xuống dưới 0,2%, precision 98%. Video: ensemble 2 nhánh (cắt ô ở 4K gốc + toàn khung), hard-negative mining, tự duyệt +8 điểm ở recall 94%. Gộp mặt trùng giữa các khung bằng TransReID kèm bước VLM kiểm tra.",
-        en: "Photos: data-centric curation, DEIMv2 with two-stage inference, and a bbox-area filter that cut false rejects below 0.2% at 98% precision. Video: a dual-branch ensemble (native-4K tiles + full frame) with hard-negative mining, +8pp auto-accept at 94% recall. Cross-frame de-duplication with TransReID and a VLM check.",
+        vi: "Video: tự huấn luyện detector 2 nhánh (cắt ô ở 4K gốc + toàn khung) với mining hard negative/positive và Varifocal Loss, tăng 8 điểm tỉ lệ duyệt đúng item hợp lệ; chọn ngưỡng riêng cho từng nhánh giữ thêm 3,5–5,1 điểm recall. Đếm người xuyên khung hình bằng TransReID kết hợp đặc trưng màu, kèm bước VLM kiểm tra. Ảnh: data-centric, DEIMv2, suy luận 2 tầng, lọc theo diện tích bbox, loại nhầm dưới 0,2% ở precision 98%. Có loạt 4 bài trên blog.",
+        en: "Video: a self-trained dual-branch detector (native-4K tiles + full frame) with hard positive/negative mining and Varifocal Loss, +8pp accept recall; per-branch thresholds keep 3.5–5.1 more points of recall. People are counted across frames with TransReID plus a colour feature and a VLM check. Photos: data-centric curation, DEIMv2 with two-stage inference, and a bbox-area filter that cut false rejects below 0.2% at 98% precision. Written up as a 4-part blog series.",
       },
-      tags: ["DEIMv2", "SAHI tiling", "TransReID", "VLM"],
+      tags: ["DEIMv2", "SAHI tiling", "Varifocal loss", "TransReID", "VLM"],
     },
     {
       type: "work", stage: "work", org: "PIXTA", featured: true,
