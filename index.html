@@ -98,9 +98,21 @@
 <section class="sec wrap">
   <header class="sec-head"><span class="num">03</span><h2><span lang="vi">Bài viết mới</span><span lang="en">Latest writing</span></h2>
     <a class="sec-link" href="/blog/"><span lang="vi">Tất cả bài viết →</span><span lang="en">All posts →</span></a></header>
-  <div class="rows" lang="vi"><a class="row" href="/blog/duong-ke-2-pixel/">
+  <div class="rows" lang="vi"><a class="row" href="/blog/tu-du-lieu-den-ham-loss/">
   <span class="row-kind"><time datetime="2026-12-15T00:00:00.000Z">2026-12-15</time></span>
-  <span class="row-main"><b>Model to không thấy đường kẻ 2 pixel: Khi ML truyền thống thắng foundation model trong duyệt ảnh</b><span>Giảm báo nhầm 5,5 lần so với một model DINOv3 đang chạy production, chỉ bằng 16 hàng pixel ngoài cùng, lỗi giả lập và gradient boosting, chạy trên CPU.</span>
+  <span class="row-main"><b>Từ dữ liệu đến hàm loss: tám điểm recall của bộ phát hiện khuôn mặt hai nhánh</b><span>Thêm hard negative vào dữ liệu làm recall tụt, đổi hàm loss làm nó tăng trở lại. Phần 2: thiết kế hai nhánh full và tile, dữ liệu huấn luyện, hai quy trình mining hard positive/negative, và vì sao Varifocal Loss thay BCE đem về +8,06 điểm recall accept.</span>
+    <span class="post-meta">VI · computer-vision · object-detection · loss-functions</span></span>
+  <span class="row-go" aria-hidden="true">→</span>
+</a>
+<a class="row" href="/blog/recall-ao-face-detector/">
+  <span class="row-kind"><time datetime="2026-12-15T00:00:00.000Z">2026-12-15</time></span>
+  <span class="row-main"><b>Recall 93,75% là con số ảo: vì sao chúng tôi dựng lại bộ phát hiện khuôn mặt</b><span>Hệ thống duyệt tự động của một sàn nội dung stock báo recall 93,75% khi đếm khuôn mặt, nhưng con số đó được pha loãng bởi hiện tượng pareidolia và một model khác âm thầm bù. Phần 1: hệ thống, mục tiêu, dữ liệu validation và độ tin cậy của nhãn.</span>
+    <span class="post-meta">VI · computer-vision · content-moderation</span></span>
+  <span class="row-go" aria-hidden="true">→</span>
+</a>
+<a class="row" href="/blog/hai-nhanh-hai-nguong/">
+  <span class="row-kind"><time datetime="2026-12-15T00:00:00.000Z">2026-12-15</time></span>
+  <span class="row-main"><b>Hai nhánh, hai ngưỡng: mỗi detector cần một điểm vận hành riêng</b><span>Hai detector tự huấn luyện (tile và full) cho video cần hai ngưỡng khác nhau: chọn riêng giữ thêm 3,5–5,1 điểm recall so với ngưỡng chung. Và khi đã chỉnh đúng, nhánh tile không thêm được recall trên video. Phần 3 của loạt bài.</span>
     <span class="post-meta">VI · computer-vision · content-moderation</span></span>
   <span class="row-go" aria-hidden="true">→</span>
 </a>
@@ -110,6 +122,18 @@
   <span class="row-kind"><time datetime="2026-12-15T00:00:00.000Z">2026-12-15</time></span>
   <span class="row-main"><b>A model that can&#39;t see a 2-pixel line: when classic ML beats a foundation model in image review</b><span>5.5× fewer false alarms than a production DINOv3 model, using only the outermost 16 pixel rows, synthetic defects and gradient boosting, on CPU.</span>
     <span class="post-meta">EN · computer-vision · content-moderation</span></span>
+  <span class="row-go" aria-hidden="true">→</span>
+</a>
+<a class="row" href="/blog/two-branches-two-thresholds/">
+  <span class="row-kind"><time datetime="2026-12-15T00:00:00.000Z">2026-12-15</time></span>
+  <span class="row-main"><b>Two branches, two thresholds: each detector needs its own operating point</b><span>Two self-trained detectors for video, tile and full, need different thresholds: choosing them separately keeps 3.5–5.1 more points of recall than a shared threshold. And once tuned, the tile branch adds no recall on video. Part 3 of the series.</span>
+    <span class="post-meta">EN · computer-vision · content-moderation</span></span>
+  <span class="row-go" aria-hidden="true">→</span>
+</a>
+<a class="row" href="/blog/from-data-to-loss/">
+  <span class="row-kind"><time datetime="2026-12-15T00:00:00.000Z">2026-12-15</time></span>
+  <span class="row-main"><b>From data to loss function: eight points of recall from a two-branch face detector</b><span>Adding hard negatives to the data made recall drop; changing the loss function brought it back up. Part 2: the full and tile branch design, training data, two hard positive/negative mining procedures, and why Varifocal Loss in place of BCE delivered +8.06 points of accept recall.</span>
+    <span class="post-meta">EN · computer-vision · object-detection · loss-functions</span></span>
   <span class="row-go" aria-hidden="true">→</span>
 </a>
 

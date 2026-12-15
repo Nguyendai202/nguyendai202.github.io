@@ -205,5 +205,16 @@ html{scroll-padding-top:128px}
 @media(max-width:600px){.prose td:not(:first-child),.prose th:not(:first-child){white-space:normal}.prose .scroll table{min-width:0;font-size:.85rem}}
 .prose .data-note{font-size:.84rem;color:var(--faint);border-top:1px solid var(--line);padding-top:16px;margin-top:2.4em}
 .prose h2{scroll-margin-top:128px}
-.post-head .display{font-size:clamp(1.8rem,4.2vw,2.6rem);line-height:1.12;letter-spacing:-.03em}
+html[data-lang] .post-head .display{font-size:clamp(1.8rem,4.2vw,2.6rem);line-height:1.12;letter-spacing:-.03em;max-width:none}
 .prose>figure.hero:first-child{border-top:0;padding-top:0}
+
+.prose aside.series{border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:14px 18px;margin:0 0 24px;font-size:.88rem;line-height:1.6}
+.prose aside.series b{display:block;font-size:.74rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.prose aside.series ol{margin:0;padding-left:1.3em}
+.prose aside.series li{margin:2px 0}
+.prose aside.series li.cur{font-weight:600}
+.prose aside.series li.cur span{font-weight:400;color:var(--faint)}
+.prose p.next{border:1px solid var(--line);border-radius:10px;padding:14px 18px;margin:2em 0 0;font-size:.92rem;line-height:1.55;color:var(--muted)}
+.prose p.next span{display:block;font-size:.74rem;letter-spacing:.06em;text-transform:uppercase;color:var(--faint);margin-bottom:2px}
+.prose p.next a{display:block;font-weight:600;font-size:1rem;color:var(--ink);text-decoration:none;margin-bottom:4px}
+.prose p.next a:hover{color:var(--accent)}
