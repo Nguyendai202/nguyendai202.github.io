@@ -24,8 +24,8 @@ module.exports = {
 
   now: [
     {
-      vi: "AI engineer tại PIXTA, đưa các hệ thống ML vào chạy thật cho nền tảng ảnh hơn 400 triệu ảnh: kiểm duyệt nội dung tự động cho ảnh và video 4K/8K (mô hình detection, pipeline chấm điểm ML, VLM) và chatbot RAG chăm sóc khách hàng, từ nghiên cứu đến deploy.",
-      en: "AI engineer at PIXTA, shipping production ML for a 400M+ image stock platform: automated content moderation for photos and 4K/8K video (detection models, ML scoring pipelines, VLMs), plus a customer-support RAG agent, from research to deployment.",
+      vi: "AI engineer tại PIXTA, đưa các hệ thống ML vào chạy thật cho nền tảng ảnh hơn 400 triệu ảnh: kiểm duyệt nội dung tự động cho ảnh và video 4K/8K (mô hình detection, pipeline chấm điểm ML, VLM), từ nghiên cứu đến deploy.",
+      en: "AI engineer at PIXTA, shipping production ML for a 400M+ image stock platform: automated content moderation for photos and 4K/8K video (detection models, ML scoring pipelines, VLMs), from research to deployment.",
     },
     {
       vi: "Chạy thử VetBot v2, chatbot RAG cho thú y mình làm một mình. Đã đánh giá cùng chuyên gia trên 44 ca và thử với 11 người dùng đầu tiên.",
