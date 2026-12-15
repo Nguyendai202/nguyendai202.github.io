@@ -9,8 +9,8 @@
 <meta property="og:title" content="Mỗi ngày một video bán hàng, không phải tự ngồi dựng">
 <meta property="og:description" content="Hai khoá học cho người bán hàng online, từ 799.000đ. Để lại thông tin để được báo khi khoá mở.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://nguyendai202.github.io/khoa-hoc-video-ai/">
-<meta property="og:image" content="https://nguyendai202.github.io/khoa-hoc-video-ai/bia-tet.jpg">
+<meta property="og:url" content="https://khoahocvideoai-vn.netlify.app/">
+<meta property="og:image" content="https://khoahocvideoai-vn.netlify.app/bia-tet.jpg">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 -4 64 64'%3E%3Crect x='13' width='38' height='42' rx='8' fill='%23cf2318'/%3E%3Cpath d='M26 11.5v19L42 21z' fill='%23fff'/%3E%3Crect y='40' width='64' height='16' rx='8' fill='%231c1612'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700&family=Dela+Gothic+One&display=swap">
 <style>
@@ -200,7 +200,8 @@ footer{background:var(--muc);color:#fff;padding:26px max(5vw,18px);font-size:15p
 <section class="band dk" id="dang-ky"><div class="in">
 <div><h2>Bạn có muốn đăng ký không?</h2><p>Mất chưa tới một phút. Chưa muốn đăng ký bạn vẫn có thể trả lời, tôi dùng góp ý đó để sửa khoá học cho đúng nhu cầu.</p></div>
 <div>
-<form id="f" novalidate>
+<form id="f" name="dang-ky" method="POST" data-netlify="true" netlify-honeypot="web" novalidate>
+<input type="hidden" name="form-name" value="dang-ky"><input type="hidden" name="nguon">
 <fieldset><legend>Câu trả lời của bạn</legend>
 <label class="c"><input type="radio" name="muon" value="co" checked>Có, tôi muốn đăng ký</label>
 <label class="c"><input type="radio" name="muon" value="chua">Chưa, tôi chỉ đang tìm hiểu</label></fieldset>
@@ -224,8 +225,9 @@ footer{background:var(--muc);color:#fff;padding:26px max(5vw,18px);font-size:15p
 
 <script>
 {
-/* DÁN LINK APPS SCRIPT (kết thúc bằng /exec) VÀO GIỮA HAI DẤU NHÁY BÊN DƯỚI */
-const ENDPOINT = '';
+// Form do Netlify Forms lưu, nên chỉ gửi được trên trang Netlify
+const TRANG = 'https://khoahocvideoai-vn.netlify.app/', NHAN = location.origin + '/' === TRANG;
+const KHOA = {video:'Làm video AI (799k)', hethong:'Hệ thống tự động (999k)', cahai:'Cả hai khoá'};
 
 const $=s=>document.querySelector(s), f=$('#f');
 
@@ -310,14 +312,16 @@ f.addEventListener('submit',async e=>{
   if(co&&!val('ten')){err('ten','Bạn điền họ tên để tôi tiện xưng hô.');bad.push($('#ten'))}
   if(co&&!/^0[35789]\d{8}$/.test(sdt)){err('sdt',val('sdt')?'Số này chưa đúng, số di động có 10 chữ số và bắt đầu bằng 0.':'Bạn để lại số điện thoại để tôi liên hệ khi mở khoá.');bad.push($('#sdt'))}
   if(bad.length){bad[0].focus();return}
-  if(!ENDPOINT){err('gui','Form chưa mở nhận đăng ký nên thông tin này chưa được lưu. Bạn gửi email tới nguyendai53100@gmail.com giúp tôi nhé.');return}
+  if(!NHAN){
+    err('gui','Form nhận đăng ký nằm ở trang chính, bạn mở link này để gửi giúp nhé: ');
+    const a=document.createElement('a');a.href=TRANG+'#dang-ky';a.target='_blank';a.rel='noopener';a.textContent=TRANG.slice(8,-1);$('#e-gui').append(a);return}
   const b=$('#gui');b.disabled=true;b.textContent='Đang gửi...';
   try{
-    const r=await fetch(ENDPOINT,{method:'POST',body:new URLSearchParams({
-      muon:val('muon'),khoa:val('khoa'),ten:val('ten'),sdt,web:val('web'),
-      kem:!$('#o-kem').hidden&&$('#kem').checked?'co':'',lydo:co?'':val('lydo'),
+    const r=await fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams({
+      'form-name':'dang-ky',muon:co?'Muốn đăng ký':'Chưa đăng ký',khoa:KHOA[val('khoa')],ten:val('ten'),sdt,web:val('web'),
+      kem:!$('#o-kem').hidden&&$('#kem').checked?'Cần setup hoặc 1:1':'',lydo:co?'':val('lydo'),
       nguon:new URLSearchParams(location.search).get('utm_source')||''})});
-    const j=await r.json(); if(!j.ok)throw 0;
+    if(!r.ok)throw 0;
     $('#xong h3').textContent=co?'Đã nhận đăng ký của bạn':'Cảm ơn bạn đã trả lời';
     $('#xong p').textContent=co?'Khi khoá mở, tôi sẽ liên hệ qua số '+sdt+'.':'Khi nào muốn đăng ký, bạn quay lại trang này và để lại số điện thoại nhé.';
     f.hidden=true;$('#xong').hidden=false;$('#xong').focus();
