@@ -60,7 +60,7 @@ module.exports = {
     },
     {
       type: "work", stage: "work", org: "PIXTA", featured: true,
-      url: "/blog/duong-ke-2-pixel/",
+      url: { vi: "/blog/duong-ke-2-pixel/", en: "/blog/two-pixel-line/" },
       name: { vi: "Phát hiện lỗi viền ảnh bằng ML truyền thống", en: "Border-artifact detection with classic ML" },
       desc: {
         vi: "Lỗi là đường kẻ 1–3 px, biến mất khi resize về 224 px nên một model DINOv3 đang chạy production báo nhầm 1,30% ảnh tốt. Mình thay bằng EdgeGBM: chỉ đọc 16 hàng pixel ở mép, huấn luyện trên lỗi giả lập, gradient boosting chạy trên CPU. Báo nhầm giảm 5,5 lần, tỉ lệ tự động duyệt tăng thêm hơn 10%.",

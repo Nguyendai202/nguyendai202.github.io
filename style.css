@@ -155,7 +155,7 @@ html[data-lang="vi"] .display{max-width:17ch}
   .stats dd{font-size:.82rem}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none !important;scroll-behavior:auto !important}}
-.sec-head+.rows{border-top:0;margin-top:-28px}
+.sec-head+.rows,.sec-head+.rows+.rows{border-top:0;margin-top:-28px}
 
 /* ---------- blog ---------- */
 .empty{color:var(--muted);padding:24px 0}

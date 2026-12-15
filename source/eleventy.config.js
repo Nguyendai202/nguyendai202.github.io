@@ -12,6 +12,15 @@ module.exports = function (eleventyConfig) {
   // Plain text for <title>/<meta>, per language.
   eleventyConfig.addFilter("pick", (o, l) => (typeof o === "string" ? o : o[l]));
 
+  // Posts shown for one language: posts written in it, plus posts that have no translation in it.
+  eleventyConfig.addFilter("postsFor", (posts, lang, n) => {
+    const out = posts.filter(
+      (p) => p.data.lang === lang ||
+        !posts.some((q) => q.data.translationKey && q.data.translationKey === p.data.translationKey && q.data.lang === lang)
+    );
+    return n ? out.slice(0, n) : out;
+  });
+
   // Dates for the blog.
   const d = (v) => new Date(v);
   eleventyConfig.addFilter("isoDate", (v) => d(v).toISOString());

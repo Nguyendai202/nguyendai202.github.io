@@ -16,12 +16,29 @@
     });
     var t = document.querySelector("title[data-vi]");
     if (t) document.title = t.getAttribute("data-" + l);
+    document.querySelectorAll("a[data-href-" + l + "]").forEach(function (a) {
+      a.setAttribute("href", a.getAttribute("data-href-" + l));
+    });
   }
-  set(get(), false);
+  // A blog post can have a translation: <link rel="alternate" hreflang="en|vi"> in <head>.
+  function alt(l) {
+    var k = document.querySelector('link[rel="alternate"][hreflang="' + l + '"]');
+    var h = k && k.getAttribute("href");
+    return h && h !== location.pathname ? h : null;
+  }
+  var first = get();
+  set(first, false);
+  var h0 = alt(first);
+  if (h0) { location.replace(h0 + location.search + location.hash); }
   // Buttons and <title> do not exist yet when this runs in <head>; sync again once parsed.
   document.addEventListener("DOMContentLoaded", function () { set(d.getAttribute("data-lang"), false); });
   document.addEventListener("click", function (e) {
     var b = e.target.closest("[data-set-lang]");
-    if (b) set(b.getAttribute("data-set-lang"), true);
+    if (b) {
+      var l = b.getAttribute("data-set-lang");
+      set(l, true);
+      var h = alt(l);
+      if (h) location.href = h + location.hash;
+    }
   });
 })();

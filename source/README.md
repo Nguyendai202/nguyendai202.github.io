@@ -18,3 +18,13 @@ The previous content of this repo (an e-card generator) is still available in gi
 4. Xong thì xoá dòng `draft: true`, chạy `npx eleventy`, copy `_site/` ra thư mục gốc repo, commit và push.
 
 Ảnh của bài đặt trong `src/blog/img/`. Bài mới tự hiện ở trang Blog, mục "Bài viết mới" trên trang chủ và RSS (`/feed.xml`).
+
+## Dịch một bài viết (VI ⇄ EN)
+
+Tạo hai file `.md` trong `src/blog/`, mỗi file một ngôn ngữ (`lang: vi` / `lang: en`), và đặt cùng một giá trị `translationKey` trong front matter (xem `duong-ke-2-pixel.md` và `two-pixel-line.md`). Khi đó:
+
+- nút VI/EN trên trang bài sẽ chuyển sang bản dịch tương ứng;
+- danh sách blog và trang chủ chỉ hiện bản đúng với ngôn ngữ đang chọn;
+- bài chưa có bản dịch vẫn hiện ở cả hai ngôn ngữ, kèm nhãn VI/EN.
+
+Thẻ dự án có thể trỏ tới bài bằng `url: { vi: "/blog/...", en: "/blog/..." }`.

@@ -41,9 +41,11 @@ permalink: /
 <section class="sec wrap">
   <header class="sec-head"><span class="num">03</span><h2>{{ site.strings.latestPosts | bi | safe }}</h2>
     <a class="sec-link" href="{{ '/blog/' | url }}">{{ site.strings.allPosts | bi | safe }}</a></header>
-  <div class="rows">
-    {%- for post in latest %}{% if loop.index0 < 3 %}{% include "post-row.njk" %}{% endif %}{% endfor %}
+  {%- for L in ["vi", "en"] %}
+  <div class="rows" lang="{{ L }}">
+    {%- for post in latest | postsFor(L, 3) %}{% include "post-row.njk" %}{% endfor %}
   </div>
+  {%- endfor %}
 </section>
 {%- endif %}
 

@@ -3,6 +3,7 @@ title: "Model to không thấy đường kẻ 2 pixel: Khi ML truyền thống t
 description: "Giảm báo nhầm 5,5 lần so với một model DINOv3 đang chạy production, chỉ bằng 16 hàng pixel ngoài cùng, lỗi giả lập và gradient boosting, chạy trên CPU."
 date: 2026-12-15
 lang: vi
+translationKey: border-artifact
 tags: [computer-vision, content-moderation]
 ---
 <figure class="hero" aria-label="Minh hoạ: một đường kẻ mảnh ở mép trên bức ảnh, được phóng to qua kính lúp cho thấy 16 hàng pixel ngoài cùng">

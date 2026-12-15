@@ -13,9 +13,11 @@ eleventyExcludeFromCollections: true
 <section class="sec wrap">
   {%- set posts = collections.posts | reverse %}
   {%- if posts.length %}
-  <div class="rows">
-    {%- for post in posts %}{% include "post-row.njk" %}{% endfor %}
+  {%- for L in ["vi", "en"] %}
+  <div class="rows" lang="{{ L }}">
+    {%- for post in posts | postsFor(L) %}{% include "post-row.njk" %}{% endfor %}
   </div>
+  {%- endfor %}
   {%- else %}
   <p class="empty">{{ site.strings.blogEmpty | bi | safe }}</p>
   {%- endif %}
