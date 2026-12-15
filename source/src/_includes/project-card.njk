@@ -1,6 +1,6 @@
 <article class="card">
   <div class="card-top">
-    <span class="badge stage-{{ p.stage }}">{{ site.stages[p.stage] | bi | safe }}</span>
+    <span class="badge stage-{{ p.stage }}">{% if p.org %}{{ p.org }}{% else %}{{ site.stages[p.stage] | bi | safe }}{% endif %}</span>
   </div>
   <h3>{{ p.name | bi | safe }}</h3>
   <p>{{ p.desc | bi | safe }}</p>

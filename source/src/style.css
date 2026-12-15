@@ -182,3 +182,4 @@ html[data-lang="vi"] .display{max-width:17ch}
 .prose th,.prose td{text-align:left;padding:10px 14px 10px 0;border-bottom:1px solid var(--line)}
 .prose th{font:500 .74rem var(--mono);text-transform:uppercase;letter-spacing:.05em;color:var(--faint);border-bottom-color:var(--line-strong)}
 .prose hr{border:0;border-top:1px solid var(--line);margin:2.4em 0}
+.row-static:hover{padding-left:0}.row-static:hover b{color:inherit}

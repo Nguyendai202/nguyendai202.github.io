@@ -14,9 +14,15 @@ titleKey: contactTitle
     {%- if site.contact.email %}
     <a class="row" href="mailto:{{ site.contact.email }}"><span class="row-kind">{{ site.strings.email }}</span><span class="row-main"><b>{{ site.contact.email }}</b></span><span class="row-go" aria-hidden="true">→</span></a>
     {%- endif %}
-    <a class="row" href="{{ site.contact.github }}"><span class="row-kind">{{ site.strings.github }}</span><span class="row-main"><b>github.com/{{ site.handle }}</b></span><span class="row-go" aria-hidden="true">↗</span></a>
+    <a class="row" href="{{ site.contact.github }}"><span class="row-kind">{{ site.strings.github }}</span><span class="row-main"><b>github.com/Nguyendai202</b></span><span class="row-go" aria-hidden="true">↗</span></a>
     {%- if site.contact.linkedin %}
-    <a class="row" href="{{ site.contact.linkedin }}"><span class="row-kind">{{ site.strings.linkedin }}</span><span class="row-main"><b>{{ site.contact.linkedin }}</b></span><span class="row-go" aria-hidden="true">↗</span></a>
+    <a class="row" href="{{ site.contact.linkedin }}"><span class="row-kind">{{ site.strings.linkedin }}</span><span class="row-main"><b>linkedin.com/in/dai-nguyen-7b7825257</b></span><span class="row-go" aria-hidden="true">↗</span></a>
+    {%- endif %}
+    {%- if site.contact.devto %}
+    <a class="row" href="{{ site.contact.devto }}"><span class="row-kind">{{ site.strings.devto }}</span><span class="row-main"><b>dev.to/dainguyen202</b></span><span class="row-go" aria-hidden="true">↗</span></a>
+    {%- endif %}
+    {%- if site.contact.medium %}
+    <a class="row" href="{{ site.contact.medium }}"><span class="row-kind">{{ site.strings.medium }}</span><span class="row-main"><b>medium.com/@nguyendai53100</b></span><span class="row-go" aria-hidden="true">↗</span></a>
     {%- endif %}
   </div>
 </section>

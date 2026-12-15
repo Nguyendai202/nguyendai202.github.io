@@ -11,30 +11,25 @@ module.exports = {
     en: "AI engineer at the intersection of computer vision and language models.",
   },
   lead: {
-    vi: "Mình đưa mô hình ra chạy thật trên camera và thiết bị edge, và đang ghép chúng với LLM để làm các sản phẩm đa phương thức cho thú y.",
-    en: "I take models out of notebooks and run them on real cameras and edge devices, and I'm now pairing them with LLMs to build multimodal products for veterinary care.",
+    vi: "Hơn 3 năm đưa hệ thống ML vào chạy thật: kiểm duyệt nội dung cho nền tảng hơn 400 triệu ảnh, RAG agent trên production, và mô hình thị giác trên Jetson. Mình làm trọn từ nghiên cứu, đánh giá đến deploy và theo dõi.",
+    en: "3+ years shipping ML into production: content moderation for a 400M+ image platform, a live RAG agent, and vision models on Jetson. I own the work end to end, from research and evaluation to deployment and monitoring.",
   },
   description: {
-    vi: "Trang cá nhân của Nguyễn Đại, AI engineer: dự án thị giác máy tính, sản phẩm AI đa phương thức và các blog học tập.",
-    en: "Personal site of Dai Nguyen, AI engineer: computer vision projects, multimodal AI products and learning blogs.",
+    vi: "Trang cá nhân của Nguyễn Đài, AI engineer: hệ thống ML chạy thật cho kiểm duyệt nội dung, RAG agent, thị giác máy tính trên edge, và blog.",
+    en: "Personal site of Dai Nguyen, AI engineer: production ML for content moderation, RAG agents, edge computer vision, and writing.",
   },
 
-  // Numbers taken from the owner's CV. Context for each is on the Projects page.
-  highlights: [
-    { value: "0.98", label: { vi: "điểm F1 trong đánh giá của mình", en: "F1 score in my evaluation" } },
-    { value: "99%", label: { vi: "độ chính xác đếm người trên thiết bị edge", en: "people-counting accuracy on edge devices" } },
-    { value: "30–45", label: { vi: "FPS sau khi tối ưu trên Jetson Nano", en: "FPS after optimizing on Jetson Nano" } },
-    { value: "+9%", label: { vi: "recall tăng nhờ cải tiến mô hình", en: "recall improvement from model changes" } },
-  ],
+  // Kept for reference; no longer shown on the homepage.
+  highlights: [],
 
   now: [
     {
-      vi: "Làm việc tại PIXTA với vai trò AI Engineer, tập trung vào hiểu và phân loại ảnh bằng mô hình đa phương thức.",
-      en: "Working as an AI Engineer at PIXTA, focused on image understanding and classification with multimodal models.",
+      vi: "AI engineer tại PIXTA, đưa các hệ thống ML vào chạy thật cho nền tảng ảnh hơn 400 triệu ảnh: kiểm duyệt nội dung tự động cho ảnh và video 4K/8K (mô hình detection, pipeline chấm điểm ML, VLM) và chatbot RAG chăm sóc khách hàng, từ nghiên cứu đến deploy.",
+      en: "AI engineer at PIXTA, shipping production ML for a 400M+ image stock platform: automated content moderation for photos and 4K/8K video (detection models, ML scoring pipelines, VLMs), plus a customer-support RAG agent, from research to deployment.",
     },
     {
-      vi: "Phát triển chatbot cho thú y cùng hai bác sĩ thú y; bước tiếp theo là cho phép gửi ảnh.",
-      en: "Building a veterinary chatbot with two vets; sending photos is the next step.",
+      vi: "Chạy thử VetBot v2, chatbot RAG cho thú y mình làm một mình. Đã đánh giá cùng chuyên gia trên 44 ca và thử với 11 người dùng đầu tiên.",
+      en: "Piloting VetBot v2, a veterinary RAG chatbot I build solo, evaluated with domain experts on 44 cases and trialled with 11 early users.",
     },
     {
       vi: "Viết blog học tập công khai: AI Product Manager và dropshipping Shopify.",
@@ -42,47 +37,89 @@ module.exports = {
     },
   ],
 
-  // type: work | personal. stage: shipped | building | prototype | planning | parked | learning
+  // type: work | personal. org shows on work cards. featured: shown on the homepage.
+  // Numbers come from the owner's CV (own evaluations at work).
   projects: [
     {
-      type: "work",
-      stage: "work",
-      name: { vi: "Đếm người ra/vào trên thiết bị edge", en: "People counting on edge devices" },
+      type: "work", stage: "work", org: "PIXTA", featured: true,
+      name: { vi: "Auto-Review: kiểm duyệt nội dung tự động", en: "Auto-Review: automated content moderation" },
       desc: {
-        vi: "Chạy mô hình phát hiện và theo dõi người trên camera thật. Tối ưu bằng ONNX và TensorRT để đạt 30–45 FPS trên Jetson Nano, xử lý luồng RTSP bằng đa luồng kèm hàng đợi để không rơi khung hình. Độ chính xác đếm đạt 99% trong đánh giá của mình.",
-        en: "Detection and tracking running on live cameras. Optimized with ONNX and TensorRT to reach 30–45 FPS on a Jetson Nano, with multi-threaded RTSP ingestion and queues so frames aren't dropped. Counting accuracy reached 99% in my evaluation.",
+        vi: "Hệ thống thay thế duyệt tay trên PIXTA Stock. Cùng thiết kế kiến trúc và dựng lại pipeline chấm điểm trên Kubeflow, nâng độ phủ lưu lượng từ 68% lên 85%, với ensemble ML 3 tầng trên hàng triệu bản ghi. Cứu một mô hình bị sụp trên production (tỉ lệ tự duyệt rơi từ ~70% xuống ~20%) về lại ~70% ở precision 87% / recall 82%.",
+        en: "Replaces manual review on PIXTA Stock. Co-designed the architecture and rebuilt the scoring pipeline on Kubeflow, raising traffic coverage from 68% to 85% with a 3-stage ML ensemble over millions of records. Reversed a production model collapse (auto-acceptance ~70% → ~20%) back to ~70% at 87% precision / 82% recall.",
       },
-      tags: ["Jetson Nano", "ONNX", "TensorRT", "RTSP", "Python"],
+      tags: ["Kubeflow", "ML ensemble", "HLP evaluation", "GPU"],
     },
     {
-      type: "work",
-      stage: "work",
-      name: { vi: "Tìm kiếm người và đối tượng trong ảnh", en: "Person and object search in images" },
+      type: "work", stage: "work", org: "PIXTA", featured: true,
+      name: { vi: "Phát hiện khuôn mặt trong ảnh và video 4K/8K", en: "Face detection in 2K–8K photos and 4K/8K video" },
       desc: {
-        vi: "Ghép CLIP để tìm người theo mô tả bằng lời, GroundingDINO với cửa sổ trượt để bắt vật thể nhỏ, và face embedding (ArcFace, Inception ResNetV1) để so khớp khuôn mặt. Phần mình làm là tích hợp, thiết kế pipeline và đánh giá, dùng mô hình đã huấn luyện sẵn.",
-        en: "CLIP for finding people from text descriptions, GroundingDINO with a sliding window to catch small objects, and face embeddings (ArcFace, Inception ResNetV1) for matching. My part is integration, pipeline design and evaluation on top of pretrained models.",
+        vi: "Ảnh: làm theo hướng data-centric, huấn luyện DEIMv2, suy luận 2 tầng, lọc theo diện tích bbox giảm tỉ lệ loại nhầm xuống dưới 0,2%, precision 98%. Video: ensemble 2 nhánh (cắt ô ở 4K gốc + toàn khung), hard-negative mining, tự duyệt +8 điểm ở recall 94%. Gộp mặt trùng giữa các khung bằng TransReID kèm bước VLM kiểm tra.",
+        en: "Photos: data-centric curation, DEIMv2 with two-stage inference, and a bbox-area filter that cut false rejects below 0.2% at 98% precision. Video: a dual-branch ensemble (native-4K tiles + full frame) with hard-negative mining, +8pp auto-accept at 94% recall. Cross-frame de-duplication with TransReID and a VLM check.",
       },
-      tags: ["CLIP", "GroundingDINO", "ArcFace", "Retrieval"],
+      tags: ["DEIMv2", "SAHI tiling", "TransReID", "VLM"],
     },
     {
-      type: "work",
-      stage: "work",
-      name: { vi: "Phân loại ảnh bằng prompt với Gemini", en: "Prompt-based image classification with Gemini" },
+      type: "work", stage: "work", org: "PIXTA", featured: true,
+      name: { vi: "CS Chatbot: RAG agent chăm sóc khách hàng", en: "CS Chatbot: customer-support RAG agent" },
       desc: {
-        vi: "Dùng Gemini với prompt được thiết kế và đo kiểm để phát hiện logo và ảnh do AI tạo. Vòng lặp chỉnh prompt dựa trên lỗi thực tế giúp recall nhóm NG tăng 11%. Đây là prompt engineering và đánh giá, không phải huấn luyện lại mô hình.",
-        en: "Gemini with prompts that are designed and measured to detect logos and AI-generated images. Iterating prompts against real errors lifted recall on the NG class by 11%. This is prompt engineering and evaluation, not model retraining.",
+        vi: "Agent gọi tool (Gemini + Milvus) trên trung tâm trợ giúp tiếng Nhật, đang chạy thật. Bỏ bước LLM định tuyến giúp độ trễ giảm từ ~12 giây xuống 5–6 giây. Multi-query + RRF và embedding có tóm tắt nâng nDCG@4 từ 0,557 lên 0,653. Trên lưu lượng thật, 88% câu trả lời được người duyệt chấp nhận.",
+        en: "A tool-calling agent (Gemini + Milvus) over the Japanese help center, live in production. Removing the routing LLM call cut latency from ~12s to 5–6s. Multi-query + RRF and summary-augmented embeddings raised nDCG@4 from 0.557 to 0.653. On live traffic, 88% of answers passed human review.",
       },
-      tags: ["Gemini", "Prompt design", "Evaluation"],
+      tags: ["RAG", "Gemini", "Milvus", "Langfuse"],
     },
     {
-      type: "personal",
-      stage: "building",
-      name: { vi: "Chatbot cho phòng khám thú y", en: "Chatbot for veterinary clinics" },
+      type: "work", stage: "work", org: "PIXTA",
+      name: { vi: "Phát hiện nhãn hiệu, logo bằng VLM", en: "Trademark and logo detection with a VLM" },
       desc: {
-        vi: "Đang phát triển cùng hai bác sĩ thú y. Chatbot hỗ trợ thông tin và quy trình phòng khám, không thay thế chẩn đoán hay tư vấn y khoa. Bước tiếp theo là cho phép tải ảnh lên để phân loại mức độ khẩn (đa phương thức).",
-        en: "In development with two veterinarians. The chatbot supports clinic information and workflows; it does not replace diagnosis or medical advice. Next step: photo upload for urgency triage (multimodal).",
+        vi: "Nâng cấp module kiểm duyệt thị giác–ngôn ngữ (thay BLIP bằng Gemini API) để nhận diện nhãn hiệu, logo ngay từ nội dung ảnh: recall 80%, hơn bộ phát hiện cũ 11,81 điểm, chi phí suy luận giảm 10%.",
+        en: "Upgraded the vision-language moderation module (BLIP replaced by the Gemini API) to spot trademarks and logos from image content: 80% recall, +11.81pp over the legacy detector, with 10% lower inference cost.",
       },
-      tags: ["LLM", "Multimodal", "Veterinary"],
+      tags: ["Gemini", "VLM", "Evaluation"],
+    },
+    {
+      type: "work", stage: "work", org: "PIXTA",
+      name: { vi: "Phát hiện số đăng ký trên máy bay, tàu thuyền", en: "Registration-number detection on aircraft and vessels" },
+      desc: {
+        vi: "Làm một mình từ đầu đến cuối: Detic phát hiện vật thể theo từ vựng mở, PaddleOCR đọc chữ, rồi kiểm tra định dạng số đăng ký (ICAO, MMSI/IMO/HIN). Tự duyệt +3 điểm ở recall 95%.",
+        en: "Solo, end to end: Detic open-vocabulary detection, PaddleOCR, then a registration-format validator (ICAO tail numbers, MMSI/IMO/HIN vessel codes). +3pp auto-accept at 95% recall.",
+      },
+      tags: ["Detic", "PaddleOCR", "Validation"],
+    },
+    {
+      type: "work", stage: "work", org: "Cxview",
+      name: { vi: "Phát hiện té ngã trên thiết bị edge", en: "Fall detection on edge devices" },
+      desc: {
+        vi: "Thiết kế mô hình GRU + Attention trên keypoint của YOLOv8-Pose, đạt 99,94% trên bộ Le2i, cao hơn một số kết quả đã công bố. Tối ưu bằng ONNX/TensorRT để chạy 30–45 FPS trên Jetson Nano với luồng RTSP đa luồng.",
+        en: "Designed a GRU + Attention model on YOLOv8-Pose keypoints, reaching 99.94% accuracy on Le2i, above several published baselines. Optimized with ONNX/TensorRT to 30–45 FPS on a Jetson Nano with multi-threaded RTSP handling.",
+      },
+      tags: ["YOLOv8-Pose", "TensorRT", "Jetson Nano", "RTSP"],
+    },
+    {
+      type: "work", stage: "work", org: "Cxview",
+      name: { vi: "Bộ mô hình chạy trên camera edge", en: "Multi-model edge deployment suite" },
+      desc: {
+        vi: "Phát hiện cháy (F1 98%) với TensorRT/DeepStream, tìm người theo mô tả bằng CLIP (80%), đếm khách và theo dõi ra/vào bằng YOLOv9 + ByteTrack (99%). Đưa vào chạy thật trên Jetson Nano và tích hợp với backend, frontend.",
+        en: "Fire detection (F1 98%) with TensorRT/DeepStream, CLIP-based person search (80%), and YOLOv9 + ByteTrack customer counting with entry/exit tracking (99%). Shipped on Jetson Nano and integrated with backend and frontend.",
+      },
+      tags: ["DeepStream", "CLIP", "ByteTrack", "Jetson Nano"],
+    },
+    {
+      type: "work", stage: "work", org: "Tan Dan",
+      name: { vi: "Đọc tài liệu, biển số và chấm công khuôn mặt", en: "Document AI, license plates and face attendance" },
+      desc: {
+        vi: "Fine-tune VietOCR và mô hình NER Transformer để trích thông tin tài liệu (F1 98,6%), tự lo toàn bộ dữ liệu. Nhận diện biển số (F1 0,98, xử lý ảnh thiếu sáng) và chấm công bằng khuôn mặt với ArcFace, dùng hằng ngày trong công ty.",
+        en: "Fine-tuned VietOCR and a Transformer NER model for document information extraction (F1 98.6%), owning the full data pipeline. License-plate recognition (F1 0.98, low-light handling) and ArcFace face attendance, used daily at the company.",
+      },
+      tags: ["VietOCR", "NER", "PaddleOCR", "ArcFace"],
+    },
+    {
+      type: "personal", stage: "prototype",
+      name: { vi: "VetBot v2: chatbot RAG cho thú y", en: "VetBot v2: veterinary RAG chatbot" },
+      desc: {
+        vi: "Làm một mình, đang ở giai đoạn chạy thử. Truy xuất lai (dense + TF-IDF, RRF trên Qdrant), luồng hai lượt từ thô đến tinh, hỏi lại để làm rõ trước khi gợi ý, định tuyến GPT-4o-mini / GPT-4o để giảm chi phí. Đánh giá cùng chuyên gia trên 44 ca (mẫu nhỏ), thử với 11 người dùng đầu tiên. Không thay thế chẩn đoán của bác sĩ.",
+        en: "Solo, in pilot. Hybrid retrieval (dense + TF-IDF, RRF on Qdrant), a coarse-to-fine two-pass flow, clarifying questions before suggesting anything, and GPT-4o-mini / GPT-4o routing to cut cost. Reviewed with domain experts on 44 cases (a small sample) and trialled with 11 early users. It does not replace a vet's diagnosis.",
+      },
+      tags: ["RAG", "Qdrant", "LangSmith", "CI/CD"],
     },
     {
       type: "personal",
@@ -158,35 +195,42 @@ module.exports = {
 
   journey: [
     {
-      kind: { vi: "Hiện tại", en: "Now" },
+      kind: { vi: "06/2025 – nay", en: "Jun 2025 – now" },
       title: { vi: "AI Engineer tại PIXTA", en: "AI Engineer at PIXTA" },
       body: {
-        vi: "Làm các hệ thống hiểu ảnh bằng mô hình đa phương thức: tìm kiếm theo mô tả, phát hiện đối tượng và phân loại bằng prompt. Song song, xây các sản phẩm của riêng mình cho thú y và nội dung.",
-        en: "Building image-understanding systems with multimodal models: search by description, object detection and prompt-based classification. On the side, building my own products for veterinary care and content.",
+        vi: "Nền tảng thương mại điện tử ảnh stock với hơn 400 triệu ảnh. Làm hệ thống kiểm duyệt nội dung tự động Auto-Review (detection, pipeline chấm điểm ML trên Kubeflow, VLM) và chatbot RAG chăm sóc khách hàng, từ nghiên cứu đến deploy và theo dõi trên production. Có hướng dẫn một bạn thực tập về phát hiện video do AI tạo.",
+        en: "A stock-photo e-commerce platform with a 400M+ image library. Building the Auto-Review content-moderation system (detection, ML scoring pipelines on Kubeflow, VLMs) and a customer-support RAG agent, from research to deployment and production monitoring. Mentored an intern on AI-generated video detection.",
       },
     },
     {
-      kind: { vi: "Trước đó", en: "Before" },
-      title: { vi: "AI Engineer tại Cxview", en: "AI Engineer at Cxview" },
+      kind: { vi: "06/2024 – 06/2025", en: "Jun 2024 – Jun 2025" },
+      title: { vi: "Computer Vision Engineer tại Cxview", en: "Computer Vision Engineer at Cxview" },
       body: {
-        vi: "Đưa mô hình thị giác ra camera thật: tối ưu cho Jetson Nano, xử lý luồng RTSP và đếm người trên thiết bị edge. ",
-        en: "Putting vision models onto real cameras: Jetson Nano optimization, RTSP stream handling and people counting on the edge.",
+        vi: "Đưa mô hình thị giác ra camera thật trên Jetson Nano: phát hiện té ngã, phát hiện cháy, tìm người bằng CLIP, đếm khách ra/vào.",
+        en: "Putting vision models onto real cameras on Jetson Nano: fall detection, fire detection, CLIP person search, and customer counting.",
+      },
+    },
+    {
+      kind: { vi: "07/2022 – 06/2024", en: "Jul 2022 – Jun 2024" },
+      title: { vi: "AI Engineer bán thời gian tại Tân Dân", en: "Part-time AI Engineer at Tan Dan" },
+      body: {
+        vi: "Vừa học vừa làm: đọc và trích thông tin tài liệu (VietOCR, NER), nhận diện biển số, chấm công bằng khuôn mặt.",
+        en: "Alongside my degree: document OCR and information extraction (VietOCR, NER), license-plate recognition and face attendance.",
       },
     },
     {
       kind: { vi: "Nghiên cứu", en: "Research" },
-      title: { vi: "Bài báo tạp chí và giải nghiên cứu khoa học sinh viên", en: "Journal paper and student research award" },
-      // Fill these in to show the exact titles; empty values fall back to the generic line above.
-      paper: { title: "Nhận dạng hình ảnh với dữ liệu mất cân bằng dựa trên học sâu", url: "https://www.researchgate.net/publication/394747573_NHAN_DANG_HINH_ANH_VOI_DU_LIEU_MAT_CAN_BANG_DUA_TREN_HOC_SAU" },
-      award: { title: "" },
+      title: { vi: "Bài báo tạp chí và các giải nghiên cứu khoa học", en: "Journal paper and research prizes" },
+      paper: { title: "Nhận dạng hình ảnh với dữ liệu mất cân bằng dựa trên học sâu", url: "https://jst.tnu.edu.vn/jst/article/view/12337" },
+      award: { title: "Giải Ba cấp trường & Giải Nhì cấp khoa: Real-Time Multi-Person Fall Detection (2024)" },
       body: {
-        vi: "Có một bài báo đăng trên tạp chí khoa học và một giải thưởng nghiên cứu khoa học sinh viên, từ thời còn học đại học.",
-        en: "A peer-reviewed journal paper and a student research award, both from my university years.",
+        vi: "Thêm các giải Ba cấp khoa về dữ liệu mất cân bằng trong ảnh ung thư da và dự đoán độ ngọt.",
+        en: "Plus faculty third prizes on class imbalance in skin-cancer images and on sugar-content prediction.",
       },
     },
     {
       kind: { vi: "Học vấn", en: "Education" },
-      title: { vi: "Toán – Tin, ĐH Khoa học Tự nhiên (ĐHQGHN)", en: "Mathematics & Informatics, VNU University of Science" },
+      title: { vi: "Cử nhân Toán – Tin, ĐH Khoa học Tự nhiên (ĐHQGHN)", en: "B.S. Mathematics & Computer Science, VNU University of Science" },
       body: {
         vi: "Nền tảng toán và lập trình, nơi bắt đầu con đường làm thị giác máy tính.",
         en: "A foundation in mathematics and programming, where the road into computer vision started.",
@@ -196,22 +240,38 @@ module.exports = {
 
   publications: [
     {
-      // Title is the Vietnamese original, taken from the paper's ResearchGate URL.
       title: "Nhận dạng hình ảnh với dữ liệu mất cân bằng dựa trên học sâu",
-      url: "https://www.researchgate.net/publication/394747573_NHAN_DANG_HINH_ANH_VOI_DU_LIEU_MAT_CAN_BANG_DUA_TREN_HOC_SAU",
+      url: "https://jst.tnu.edu.vn/jst/article/view/12337",
       kind: { vi: "Bài báo tạp chí", en: "Journal paper" },
       note: {
-        vi: "Bài báo tiếng Việt về nhận dạng ảnh khi các lớp dữ liệu mất cân bằng, dựa trên học sâu. Xem trên ResearchGate.",
-        en: "Vietnamese-language paper on image recognition with class-imbalanced data using deep learning. On ResearchGate.",
+        vi: "Bài báo tiếng Việt về nhận dạng ảnh khi các lớp dữ liệu mất cân bằng, dựa trên học sâu.",
+        en: "Vietnamese-language paper on image recognition with class-imbalanced data using deep learning.",
+      },
+    },
+    {
+      title: "Real-Time Multi-Person Fall Detection",
+      kind: { vi: "Giải thưởng 2024", en: "Award 2024" },
+      note: {
+        vi: "Giải Ba cấp trường và Giải Nhì cấp khoa, nghiên cứu khoa học sinh viên.",
+        en: "University third prize and faculty second prize, student research.",
+      },
+    },
+    {
+      title: "Best Content Award",
+      kind: { vi: "Giải thưởng 2025", en: "Award 2025" },
+      note: {
+        vi: "Hội thảo kỹ thuật PIXTA Việt Nam.",
+        en: "PIXTA Vietnam Technical Seminar.",
       },
     },
   ],
 
   contact: {
-    github: "https://github.com/nguyendai202",
-    // Add real values to show them; empty strings are hidden.
+    github: "https://github.com/Nguyendai202",
     email: "nguyendai53100@gmail.com",
-    linkedin: "",
+    linkedin: "https://www.linkedin.com/in/dai-nguyen-7b7825257",
+    devto: "https://dev.to/dainguyen202",
+    medium: "https://medium.com/@nguyendai53100",
   },
 
   strings: {
@@ -225,7 +285,7 @@ module.exports = {
     seeProjects: { vi: "Xem dự án", en: "See projects" },
     readNotes: { vi: "Đọc sổ tay", en: "Read the notes" },
     nowTitle: { vi: "Đang làm gì", en: "What I'm doing now" },
-    publicationsTitle: { vi: "Công bố", en: "Publications" },
+    publicationsTitle: { vi: "Công bố & giải thưởng", en: "Publications & awards" },
     paperLink: { vi: "Bài báo", en: "Paper" },
     featuredTitle: { vi: "Dự án nổi bật", en: "Selected work" },
     notesTitle: { vi: "Hai blog học tập", en: "Two learning blogs" },
@@ -233,8 +293,8 @@ module.exports = {
     open: { vi: "Mở blog →", en: "Open blog →" },
     projectsTitle: { vi: "Dự án", en: "Projects" },
     projectsIntro: {
-      vi: "Mỗi dự án ghi rõ giai đoạn thật của nó. Với phần dùng mô hình có sẵn, mình nói rõ phần việc là tích hợp, thiết kế prompt và đánh giá.",
-      en: "Every project is labeled with its real stage. Where I use pretrained models, I say so: my work is integration, prompt design and evaluation.",
+      vi: "Dự án công việc ghi rõ công ty; dự án riêng ghi rõ giai đoạn thật. Các số liệu lấy từ đánh giá của chính mình trong công việc.",
+      en: "Work projects name the company; side projects show their real stage. Figures come from my own evaluations at work.",
     },
     workGroup: { vi: "Công việc", en: "Work" },
     personalGroup: { vi: "Dự án riêng", en: "Side projects" },
@@ -246,12 +306,14 @@ module.exports = {
     journeyTitle: { vi: "Hành trình", en: "Journey" },
     contactTitle: { vi: "Liên hệ", en: "Contact" },
     contactIntro: {
-      vi: "Nếu bạn làm về thị giác máy tính, sản phẩm AI hoặc công nghệ cho thú y, mình rất muốn trao đổi.",
-      en: "If you work on computer vision, AI products or veterinary tech, I'd love to talk.",
+      vi: "Nếu bạn làm về thị giác máy tính, hệ thống ML trên production, LLM/RAG hoặc sản phẩm AI, mình rất muốn trao đổi.",
+      en: "If you work on computer vision, production ML, LLM/RAG or AI products, I'd love to talk.",
     },
     github: "GitHub",
     email: "Email",
     linkedin: "LinkedIn",
+    devto: "dev.to",
+    medium: "Medium",
     paperLabel: { vi: "Bài báo", en: "Paper" },
     awardLabel: { vi: "Giải thưởng", en: "Award" },
     footer: { vi: "Trang cá nhân · xây bằng Eleventy trên GitHub Pages", en: "Personal site · built with Eleventy on GitHub Pages" },

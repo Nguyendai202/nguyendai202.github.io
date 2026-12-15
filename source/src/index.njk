@@ -28,7 +28,7 @@ permalink: /
   <header class="sec-head"><span class="num">02</span><h2>{{ site.strings.featuredTitle | bi | safe }}</h2>
     <a class="sec-link" href="{{ '/projects/' | url }}">{{ site.strings.allProjects | bi | safe }}</a></header>
   <div class="grid">
-    {%- for p in site.projects %}{% if loop.index0 in [0, 3, 4] %}
+    {%- for p in site.projects %}{% if p.featured %}
     {% include "project-card.njk" %}
     {%- endif %}{% endfor %}
   </div>
@@ -49,11 +49,11 @@ permalink: /
   <header class="sec-head"><span class="num">03</span><h2>{{ site.strings.publicationsTitle | bi | safe }}</h2></header>
   <div class="rows">
     {%- for pub in site.publications %}
-    <a class="row" href="{{ pub.url }}">
+    {%- if pub.url %}<a class="row" href="{{ pub.url }}">{% else %}<div class="row row-static">{% endif %}
       <span class="row-kind">{{ pub.kind | bi | safe }}</span>
       <span class="row-main"><b>{{ pub.title }}</b><span>{{ pub.note | bi | safe }}</span></span>
-      <span class="row-go" aria-hidden="true">↗</span>
-    </a>
+      <span class="row-go" aria-hidden="true">{% if pub.url %}↗{% endif %}</span>
+    {% if pub.url %}</a>{% else %}</div>{% endif %}
     {%- endfor %}
   </div>
 </section>
