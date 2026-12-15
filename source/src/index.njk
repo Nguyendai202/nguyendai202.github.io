@@ -15,15 +15,6 @@ permalink: /
   </div>
 </section>
 
-<section class="wrap">
-  <dl class="stats">
-    {%- for h in site.highlights %}
-    <div><dt>{{ h.value }}</dt><dd>{{ h.label | bi | safe }}</dd></div>
-    {%- endfor %}
-  </dl>
-  <p class="note">{{ site.strings.highlightsNote | bi | safe }}</p>
-</section>
-
 <section class="sec wrap">
   <header class="sec-head"><span class="num">01</span><h2>{{ site.strings.nowTitle | bi | safe }}</h2></header>
   <ol class="now">

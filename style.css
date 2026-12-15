@@ -56,7 +56,7 @@ html[data-lang="vi"] .display{max-width:17ch}
 .btn-ghost:hover{border-color:var(--line)}
 
 /* ---------- hero ---------- */
-.hero{padding-top:96px;padding-bottom:64px}
+.hero{padding-top:96px;padding-bottom:16px}
 .hero-foot{display:grid;grid-template-columns:1.3fr 1fr;gap:48px;align-items:end;margin-top:40px}
 .hero-actions{display:flex;flex-wrap:wrap;gap:10px;justify-content:flex-end}
 
