@@ -1,8 +1,10 @@
-<article class="card">
+{%- if p.url %}<a class="card card-link" href="{{ p.url | url }}">{% else %}<article class="card">{% endif %}
   <div class="card-top">
     <span class="badge stage-{{ p.stage }}">{% if p.org %}{{ p.org }}{% else %}{{ site.stages[p.stage] | bi | safe }}{% endif %}</span>
+    {%- if p.url %}<span class="go" aria-hidden="true">↗</span>{% endif %}
   </div>
   <h3>{{ p.name | bi | safe }}</h3>
   <p>{{ p.desc | bi | safe }}</p>
   <ul class="tags">{% for t in p.tags %}<li>{{ t }}</li>{% endfor %}</ul>
-</article>
+  {%- if p.url %}<span class="card-cta">{{ site.strings.readPost | bi | safe }}</span>{% endif %}
+{% if p.url %}</a>{% else %}</article>{% endif %}

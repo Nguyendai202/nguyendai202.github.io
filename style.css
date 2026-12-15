@@ -183,3 +183,27 @@ html[data-lang="vi"] .display{max-width:17ch}
 .prose th{font:500 .74rem var(--mono);text-transform:uppercase;letter-spacing:.05em;color:var(--faint);border-bottom-color:var(--line-strong)}
 .prose hr{border:0;border-top:1px solid var(--line);margin:2.4em 0}
 .row-static:hover{padding-left:0}.row-static:hover b{color:inherit}
+
+/* ---------- blog: figures, hero, table of contents ---------- */
+html{scroll-padding-top:128px}
+.prose figure{margin:32px 0}
+.prose figure img{display:block;width:100%;height:auto;background:#fff;padding:10px;border:1px solid var(--line);border-radius:10px}
+.prose figcaption{font-size:.86rem;line-height:1.55;color:var(--muted);margin-top:10px}
+@media(min-width:1080px){.prose figure:has(img[src*="/ex_"]){margin-inline:-130px}.prose figure:has(img[src*="/ex_"]) figcaption{max-width:760px;margin-inline:auto}}
+.prose figure.hero{margin:0 0 8px;padding:18px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.prose figure.hero svg{display:block;width:100%;height:auto}
+.prose .legend{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px 28px;font-size:.84rem;line-height:1.5;color:var(--muted);margin-top:12px}
+.prose .legend b{color:var(--ink);font-weight:600}.prose .legend .r b{color:#e4002b}
+@media(max-width:600px){.prose .legend{grid-template-columns:minmax(0,1fr)}}
+.prose nav.toc{display:flex;gap:6px 20px;overflow-x:auto;padding:12px 0;margin:0 0 8px;border-bottom:1px solid var(--line);background:var(--bg);font-size:.82rem;white-space:nowrap}
+.prose nav.toc a{text-decoration:none;color:var(--muted);flex:none}
+.prose nav.toc a:hover{color:var(--accent)}
+@media(min-width:900px){.prose nav.toc{position:sticky;top:68px;z-index:5}}
+.prose .scroll{overflow-x:auto}
+.prose .scroll table{display:table;min-width:480px}
+.prose td:not(:first-child),.prose th:not(:first-child){white-space:nowrap}
+@media(max-width:600px){.prose td:not(:first-child),.prose th:not(:first-child){white-space:normal}.prose .scroll table{min-width:0;font-size:.85rem}}
+.prose .data-note{font-size:.84rem;color:var(--faint);border-top:1px solid var(--line);padding-top:16px;margin-top:2.4em}
+.prose h2{scroll-margin-top:128px}
+.post-head .display{font-size:clamp(1.8rem,4.2vw,2.6rem);line-height:1.12;letter-spacing:-.03em}
+.prose>figure.hero:first-child{border-top:0;padding-top:0}

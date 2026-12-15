@@ -84,20 +84,32 @@
   <ul class="tags"><li>DEIMv2</li><li>SAHI tiling</li><li>TransReID</li><li>VLM</li></ul>
 </article>
 
-    <article class="card">
+    <a class="card card-link" href="/blog/duong-ke-2-pixel/">
   <div class="card-top">
-    <span class="badge stage-work">PIXTA</span>
+    <span class="badge stage-work">PIXTA</span><span class="go" aria-hidden="true">↗</span>
   </div>
-  <h3><span lang="vi">Phát hiện nhãn hiệu, logo bằng VLM</span><span lang="en">Trademark and logo detection with a VLM</span></h3>
-  <p><span lang="vi">Nâng cấp module kiểm duyệt thị giác–ngôn ngữ (thay BLIP bằng Gemini API) để nhận diện nhãn hiệu, logo ngay từ nội dung ảnh: recall 80%, hơn bộ phát hiện cũ 11,81 điểm, chi phí suy luận giảm 10%.</span><span lang="en">Upgraded the vision-language moderation module (BLIP replaced by the Gemini API) to spot trademarks and logos from image content: 80% recall, +11.81pp over the legacy detector, with 10% lower inference cost.</span></p>
-  <ul class="tags"><li>Gemini</li><li>VLM</li><li>Evaluation</li></ul>
-</article>
+  <h3><span lang="vi">Phát hiện lỗi viền ảnh bằng ML truyền thống</span><span lang="en">Border-artifact detection with classic ML</span></h3>
+  <p><span lang="vi">Lỗi là đường kẻ 1–3 px, biến mất khi resize về 224 px nên một model DINOv3 đang chạy production báo nhầm 1,30% ảnh tốt. Mình thay bằng EdgeGBM: chỉ đọc 16 hàng pixel ở mép, huấn luyện trên lỗi giả lập, gradient boosting chạy trên CPU. Báo nhầm giảm 5,5 lần, tỉ lệ tự động duyệt tăng thêm hơn 10%.</span><span lang="en">The defect is a 1–3 px line that vanishes when resized to 224 px, so a production DINOv3 model falsely flagged 1.30% of good photos. I replaced it with EdgeGBM: it reads only the outer 16 pixel rows, trains on synthetic defects, and runs gradient boosting on CPU. False alarms dropped 5.5×, auto-approval rose by over 10%.</span></p>
+  <ul class="tags"><li>Gradient boosting</li><li>Synthetic data</li><li>Cross-fitting</li><li>CPU</li></ul><span class="card-cta"><span lang="vi">Đọc bài viết →</span><span lang="en">Read the post →</span></span>
+</a>
+
+  </div>
+</section>
+<section class="sec wrap">
+  <header class="sec-head"><span class="num">03</span><h2><span lang="vi">Bài viết mới</span><span lang="en">Latest writing</span></h2>
+    <a class="sec-link" href="/blog/"><span lang="vi">Tất cả bài viết →</span><span lang="en">All posts →</span></a></header>
+  <div class="rows"><a class="row" href="/blog/duong-ke-2-pixel/">
+  <span class="row-kind"><time datetime="2026-12-15T00:00:00.000Z">2026-12-15</time></span>
+  <span class="row-main"><b>Model to không thấy đường kẻ 2 pixel: Khi ML truyền thống thắng foundation model trong duyệt ảnh</b><span>Giảm báo nhầm 5,5 lần so với một model DINOv3 đang chạy production, chỉ bằng 16 hàng pixel ngoài cùng, lỗi giả lập và gradient boosting, chạy trên CPU.</span>
+    <span class="post-meta">VI · computer-vision · content-moderation</span></span>
+  <span class="row-go" aria-hidden="true">→</span>
+</a>
 
   </div>
 </section>
 
 <section class="sec wrap">
-  <header class="sec-head"><span class="num">03</span><h2><span lang="vi">Công bố & giải thưởng</span><span lang="en">Publications & awards</span></h2></header>
+  <header class="sec-head"><span class="num">04</span><h2><span lang="vi">Công bố & giải thưởng</span><span lang="en">Publications & awards</span></h2></header>
   <div class="rows"><a class="row" href="https://jst.tnu.edu.vn/jst/article/view/12337">
       <span class="row-kind"><span lang="vi">Bài báo tạp chí</span><span lang="en">Journal paper</span></span>
       <span class="row-main"><b>Nhận dạng hình ảnh với dữ liệu mất cân bằng dựa trên học sâu</b><span><span lang="vi">Bài báo tiếng Việt về nhận dạng ảnh khi các lớp dữ liệu mất cân bằng, dựa trên học sâu.</span><span lang="en">Vietnamese-language paper on image recognition with class-imbalanced data using deep learning.</span></span></span>
@@ -115,7 +127,7 @@
 </section>
 
 <section class="sec wrap">
-  <header class="sec-head"><span class="num">04</span><h2><span lang="vi">Hai blog học tập</span><span lang="en">Two learning blogs</span></h2></header>
+  <header class="sec-head"><span class="num">05</span><h2><span lang="vi">Hai blog học tập</span><span lang="en">Two learning blogs</span></h2></header>
   <div class="grid grid-2">
     <a class="card card-link" href="https://nguyendai202.github.io/ai-product-manager/">
   <div class="card-top">

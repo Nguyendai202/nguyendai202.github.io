@@ -35,9 +35,11 @@ permalink: /
 </section>
 
 {%- set latest = collections.posts | reverse %}
+{%- set pubNum = "04" if latest.length else "03" %}
+{%- set notesNum = "05" if latest.length else "04" %}
 {%- if latest.length %}
 <section class="sec wrap">
-  <header class="sec-head"><span class="num">→</span><h2>{{ site.strings.latestPosts | bi | safe }}</h2>
+  <header class="sec-head"><span class="num">03</span><h2>{{ site.strings.latestPosts | bi | safe }}</h2>
     <a class="sec-link" href="{{ '/blog/' | url }}">{{ site.strings.allPosts | bi | safe }}</a></header>
   <div class="rows">
     {%- for post in latest %}{% if loop.index0 < 3 %}{% include "post-row.njk" %}{% endif %}{% endfor %}
@@ -46,7 +48,7 @@ permalink: /
 {%- endif %}
 
 <section class="sec wrap">
-  <header class="sec-head"><span class="num">03</span><h2>{{ site.strings.publicationsTitle | bi | safe }}</h2></header>
+  <header class="sec-head"><span class="num">{{ pubNum }}</span><h2>{{ site.strings.publicationsTitle | bi | safe }}</h2></header>
   <div class="rows">
     {%- for pub in site.publications %}
     {%- if pub.url %}<a class="row" href="{{ pub.url }}">{% else %}<div class="row row-static">{% endif %}
@@ -59,7 +61,7 @@ permalink: /
 </section>
 
 <section class="sec wrap">
-  <header class="sec-head"><span class="num">04</span><h2>{{ site.strings.notesTitle | bi | safe }}</h2></header>
+  <header class="sec-head"><span class="num">{{ notesNum }}</span><h2>{{ site.strings.notesTitle | bi | safe }}</h2></header>
   <div class="grid grid-2">
     {%- for n in site.notes %}
     {% include "note-card.njk" %}

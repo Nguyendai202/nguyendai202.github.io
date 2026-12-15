@@ -60,6 +60,16 @@ module.exports = {
     },
     {
       type: "work", stage: "work", org: "PIXTA", featured: true,
+      url: "/blog/duong-ke-2-pixel/",
+      name: { vi: "Phát hiện lỗi viền ảnh bằng ML truyền thống", en: "Border-artifact detection with classic ML" },
+      desc: {
+        vi: "Lỗi là đường kẻ 1–3 px, biến mất khi resize về 224 px nên một model DINOv3 đang chạy production báo nhầm 1,30% ảnh tốt. Mình thay bằng EdgeGBM: chỉ đọc 16 hàng pixel ở mép, huấn luyện trên lỗi giả lập, gradient boosting chạy trên CPU. Báo nhầm giảm 5,5 lần, tỉ lệ tự động duyệt tăng thêm hơn 10%.",
+        en: "The defect is a 1–3 px line that vanishes when resized to 224 px, so a production DINOv3 model falsely flagged 1.30% of good photos. I replaced it with EdgeGBM: it reads only the outer 16 pixel rows, trains on synthetic defects, and runs gradient boosting on CPU. False alarms dropped 5.5×, auto-approval rose by over 10%.",
+      },
+      tags: ["Gradient boosting", "Synthetic data", "Cross-fitting", "CPU"],
+    },
+    {
+      type: "work", stage: "work", org: "PIXTA",
       name: { vi: "Phát hiện nhãn hiệu, logo bằng VLM", en: "Trademark and logo detection with a VLM" },
       desc: {
         vi: "Nâng cấp module kiểm duyệt thị giác–ngôn ngữ (thay BLIP bằng Gemini API) để nhận diện nhãn hiệu, logo ngay từ nội dung ảnh: recall 80%, hơn bộ phát hiện cũ 11,81 điểm, chi phí suy luận giảm 10%.",
@@ -313,6 +323,7 @@ module.exports = {
       en: "Figures come from my own evaluations at work; details on the Projects page.",
     },
     skip: { vi: "Bỏ qua điều hướng", en: "Skip to content" },
+    readPost: { vi: "Đọc bài viết →", en: "Read the post →" },
     blogTitle: { vi: "Bài viết", en: "Writing" },
     blogIntro: {
       vi: "Ghi lại những gì mình làm và học: đưa mô hình AI ra chạy thật, làm sản phẩm, và những bài học trên đường đi.",
