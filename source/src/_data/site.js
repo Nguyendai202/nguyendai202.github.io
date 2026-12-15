@@ -60,15 +60,6 @@ module.exports = {
     },
     {
       type: "work", stage: "work", org: "PIXTA", featured: true,
-      name: { vi: "CS Chatbot: RAG agent chăm sóc khách hàng", en: "CS Chatbot: customer-support RAG agent" },
-      desc: {
-        vi: "Agent gọi tool (Gemini + Milvus) trên trung tâm trợ giúp tiếng Nhật, đang chạy thật. Bỏ bước LLM định tuyến giúp độ trễ giảm từ ~12 giây xuống 5–6 giây. Multi-query + RRF và embedding có tóm tắt nâng nDCG@4 từ 0,557 lên 0,653. Trên lưu lượng thật, 88% câu trả lời được người duyệt chấp nhận.",
-        en: "A tool-calling agent (Gemini + Milvus) over the Japanese help center, live in production. Removing the routing LLM call cut latency from ~12s to 5–6s. Multi-query + RRF and summary-augmented embeddings raised nDCG@4 from 0.557 to 0.653. On live traffic, 88% of answers passed human review.",
-      },
-      tags: ["RAG", "Gemini", "Milvus", "Langfuse"],
-    },
-    {
-      type: "work", stage: "work", org: "PIXTA",
       name: { vi: "Phát hiện nhãn hiệu, logo bằng VLM", en: "Trademark and logo detection with a VLM" },
       desc: {
         vi: "Nâng cấp module kiểm duyệt thị giác–ngôn ngữ (thay BLIP bằng Gemini API) để nhận diện nhãn hiệu, logo ngay từ nội dung ảnh: recall 80%, hơn bộ phát hiện cũ 11,81 điểm, chi phí suy luận giảm 10%.",
