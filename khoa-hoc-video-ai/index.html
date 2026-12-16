@@ -213,7 +213,7 @@ footer{background:var(--muc);color:#fff;padding:26px max(5vw,18px);font-size:15p
 @media(max-width:820px){.dk .in{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band dk" id="dang-ky"><div class="in">
-<div><h2>Bạn có quan tâm không?</h2><p>Mất chưa tới một phút, chưa phải đóng tiền. Câu trả lời của bạn giúp tôi làm khoá học đúng với điều bạn đang cần.</p></div>
+<div><h2>Bạn có quan tâm không?</h2><p>Mất chưa tới một phút, chưa phải đóng tiền. Câu trả lời của bạn giúp tôi làm khoá học đúng với điều bạn đang cần.</p><p style="margin-top:16px">Muốn hỏi trước? <a href="https://zalo.me/g/lgqwsr848" target="_blank" rel="noopener"><b>Vào nhóm Zalo</b></a></p></div>
 <div>
 <form id="f" name="dang-ky" method="POST" data-netlify="true" netlify-honeypot="web" novalidate>
 <input type="hidden" name="form-name" value="dang-ky"><input type="hidden" name="nguon">
@@ -233,11 +233,11 @@ footer{background:var(--muc);color:#fff;padding:26px max(5vw,18px);font-size:15p
 <div class="bay" aria-hidden="true"><label>Website<input name="web" tabindex="-1" autocomplete="off"></label></div>
 <button class="btn" id="gui">Tôi quan tâm</button>
 <div class="loi" id="e-gui" role="alert" style="margin-top:12px"></div>
-<p class="note">Thông tin chỉ dùng để liên hệ về khoá học, không chia sẻ cho bên khác. Muốn xoá, bạn báo khi tôi liên hệ, tôi sẽ xoá ngay.</p>
+<p class="note">Thông tin chỉ dùng để liên hệ về khoá học, không chia sẻ cho bên khác. Muốn xoá, bạn nhắn quản trị nhóm Zalo.</p>
 </form>
-<div id="xong" tabindex="-1" hidden><h3></h3><p></p></div>
+<div id="xong" tabindex="-1" hidden><h3></h3><p></p><a class="btn" href="https://zalo.me/g/lgqwsr848" target="_blank" rel="noopener" style="margin-top:20px;width:100%">Vào nhóm Zalo của khoá học</a></div>
 </div></div></section>
-<footer><div class="in">Khoá học tự đăng bài và chatbot bán hàng</div></footer>
+<footer><div class="in">Khoá học tự đăng bài và chatbot bán hàng. Liên hệ: <a href="https://zalo.me/g/lgqwsr848" target="_blank" rel="noopener">nhóm Zalo</a></div></footer>
 
 <script>
 {
@@ -353,7 +353,7 @@ f.addEventListener('submit',async e=>{
       nguon:new URLSearchParams(location.search).get('utm_source')||''})});
     if(!r.ok)throw 0;
     $('#xong h3').textContent=co?'Cảm ơn bạn, tôi đã nhận được':'Cảm ơn bạn đã trả lời';
-    $('#xong p').textContent=co?'Khi khoá mở, tôi sẽ liên hệ qua số '+sdt+'.':'Khi nào quan tâm, bạn quay lại trang này và để lại số điện thoại nhé.';
+    $('#xong p').textContent=co?'Khi khoá mở, tôi sẽ liên hệ qua số '+sdt+'. Trong lúc chờ, bạn vào nhóm Zalo để hỏi đáp và nhận thông báo sớm.':'Bạn có thể vào nhóm Zalo để hỏi thêm và xem thông tin khoá học.';
     f.hidden=true;$('#xong').hidden=false;$('#xong').focus();
     if(co&&window.fbq)fbq('track','Lead');
   }catch{err('gui','Chưa gửi được. Bạn kiểm tra mạng rồi bấm gửi lại, thông tin đã điền vẫn còn.')}
