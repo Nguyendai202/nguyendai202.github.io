@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Khoá học video AI bán hàng</title>
-<meta name="claude:search" content="Landing page tiếng Việt giới thiệu hai khoá học làm video AI và xây hệ thống video tự động cho người bán hàng online, có giá, hai video mẫu kèm các bước làm, nội dung dự kiến, hỏi đáp và form đăng ký quan tâm. Nền vàng, chữ đen đậm, băng chuyền video minh hoạ.">
-<meta name="description" content="Hai khoá học cho người bán hàng online: làm video bằng AI (799.000đ) và xây hệ thống tự tạo, tự đăng video mỗi ngày lên Facebook, TikTok, YouTube (999.000đ).">
-<meta property="og:title" content="Mỗi ngày một video bán hàng, không phải tự ngồi dựng">
-<meta property="og:description" content="Hai khoá học cho người bán hàng online, từ 799.000đ. Để lại thông tin để được báo khi khoá mở.">
+<title>Tự đăng bài và chatbot bán hàng</title>
+<meta name="claude:search" content="Landing page tiếng Việt giới thiệu khoá học dựng hệ thống tự đăng bài hàng ngày và chatbot tư vấn khách cho người bán hàng online, kèm một khoá làm video AI. Có sơ đồ các bước, khung chat thử, video mẫu, giá, hỏi đáp và form đăng ký quan tâm. Nền vàng, chữ đen đậm.">
+<meta name="description" content="Khoá học cho người đã biết làm video AI: dựng hệ thống tự đăng bài hàng ngày lên Facebook, TikTok, YouTube, kèm chatbot tư vấn khách nhắn tin. 999.000đ.">
+<meta property="og:title" content="Bài tự đăng mỗi ngày, chatbot tư vấn khách thay bạn">
+<meta property="og:description" content="Dành cho người đã biết làm video AI và muốn bước tiếp. Để lại thông tin để được báo khi khoá mở.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://khoahocvideoai-vn.netlify.app/">
 <meta property="og:image" content="https://khoahocvideoai-vn.netlify.app/bia-tet.jpg">
@@ -46,89 +46,14 @@ nav div{display:flex;gap:22px}nav a{display:inline-flex;align-items:center;min-h
 @media(max-width:760px){.lead{grid-template-columns:minmax(0,1fr)}nav .x{display:none}.clip{width:146px;margin-right:16px}}
 </style>
 <header class="band hero"><div class="in">
-<nav><a class="logo" href="#" aria-label="Về đầu trang"><svg viewBox="0 0 64 56" width="55" height="48" aria-hidden="true"><rect x="13" y="0" width="38" height="42" rx="8" fill="#cf2318"/><path d="M26 11.5v19L42 21z" fill="#fff"/><rect y="40" width="64" height="16" rx="8" fill="#1c1612"/><g fill="#ffcf1a"><circle cx="12" cy="48" r="3.5"/><circle cx="32" cy="48" r="3.5"/><circle cx="52" cy="48" r="3.5"/></g></svg></a><div><a class="x" href="#mau">Video mẫu</a><a class="x" href="#khoa">Hai khoá học</a><a class="x" href="#hoi-dap">Hỏi đáp</a><a href="#dang-ky">Đăng ký</a></div></nav>
+<nav><a class="logo" href="#" aria-label="Về đầu trang"><svg viewBox="0 0 64 56" width="55" height="48" aria-hidden="true"><rect x="13" y="0" width="38" height="42" rx="8" fill="#cf2318"/><path d="M26 11.5v19L42 21z" fill="#fff"/><rect y="40" width="64" height="16" rx="8" fill="#1c1612"/><g fill="#ffcf1a"><circle cx="12" cy="48" r="3.5"/><circle cx="32" cy="48" r="3.5"/><circle cx="52" cy="48" r="3.5"/></g></svg></a><div><a class="x" href="#he">Hệ thống</a><a class="x" href="#bot">Chatbot</a><a class="x" href="#khoa">Khoá học</a><a class="x" href="#hoi-dap">Hỏi đáp</a><a href="#dang-ky">Đăng ký</a></div></nav>
 <div class="lead">
-<h1>Mỗi ngày một video bán hàng, không phải tự ngồi dựng</h1>
-<div><p>Hai khoá học qua video cho người bán hàng online: làm video bằng AI, và xây hệ thống tự tạo rồi đăng video hàng ngày lên Facebook, TikTok, YouTube.</p>
+<h1>Bài tự đăng mỗi ngày, chatbot tư vấn khách thay bạn</h1>
+<div><p>Bạn đã biết làm video AI. Khoá học này dạy bước tiếp theo: dựng hệ thống tự đăng hàng ngày lên Facebook, TikTok, YouTube và chatbot trả lời khách nhắn tin.</p>
 <a class="btn" href="#dang-ky">Để lại thông tin</a></div>
 </div></div>
-<div class="belt" role="img" aria-label="Minh hoạ: băng chuyền đưa ra mỗi ngày một video sản phẩm"><div class="track" id="track"></div><div class="roll"></div></div>
+<div class="belt" role="img" aria-label="Minh hoạ: băng chuyền đăng mỗi ngày một video sản phẩm"><div class="track" id="track"></div><div class="roll"></div></div>
 </header>
-
-<style>
-.mau{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:32px 64px;align-items:start}
-.mau h2{margin-bottom:24px}
-.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
-.tabs button{min-height:46px;padding:8px 18px;border:2px solid var(--muc);border-radius:6px;background:#fff;color:var(--muc);font:500 16px "Be Vietnam Pro",system-ui,sans-serif;cursor:pointer}
-.tabs [aria-pressed=true]{background:var(--muc);color:#fff}
-.qt{margin:0;padding:0;list-style:none}
-.qt>li{border-left:6px solid var(--muc);padding:0 0 26px 20px}.qt>li:last-child{padding-bottom:0}.qt>li.ban{border-color:var(--do)}
-.qt b{font-size:18px}.qt em{font-style:normal;font-weight:700;font-size:15px;margin-left:8px;white-space:nowrap}.qt .ban em{color:var(--do)}
-.qt img{display:block;margin-top:12px;border-radius:6px;height:auto}
-.qt blockquote{margin:10px 0 0;padding:14px 18px;background:var(--nhat);border-radius:8px}
-.kb{margin-top:10px}.kb button{display:grid;grid-template-columns:5.6em 1fr;gap:10px;width:100%;min-height:46px;padding:10px 12px;border:0;border-top:1px solid var(--ke);background:none;color:inherit;font:16px/1.45 "Be Vietnam Pro",system-ui,sans-serif;text-align:left;cursor:pointer}
-.kb button:not([aria-current=true]):hover{background:#1c16120d}.kb [aria-current=true]{background:var(--vang)}.kb span{font-weight:700}
-.may{justify-self:center;width:min(300px,78vw);position:sticky;top:24px}
-.khung{position:relative;aspect-ratio:9/16;border:9px solid var(--muc);border-radius:34px;overflow:hidden;background:var(--muc)}
-.khung video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.khung :focus-visible{outline-color:var(--vang)}
-.tien{position:absolute;left:0;right:0;bottom:0;height:7px;background:#0005}.tien i{display:block;height:100%;width:0;background:var(--do)}
-.khung button{position:absolute;top:10px;min-height:44px;border:0;border-radius:22px;background:#1c1612cc;color:#fff;font:500 14px "Be Vietnam Pro",system-ui,sans-serif;cursor:pointer}
-#tieng{left:10px;padding:0 14px}#phat{right:10px;width:44px;display:grid;place-items:center}#phat svg{width:20px;height:20px}
-.may>p{font-size:15px;text-align:center;margin-top:12px}
-@media(max-width:820px){.mau{grid-template-columns:minmax(0,1fr)}.may{position:static;order:-1}}
-</style>
-<section class="band" id="mau"><div class="in">
-<h2 style="margin-bottom:24px">Video mẫu và cách làm ra từng video</h2>
-<div class="tabs" id="tabs" role="group" aria-label="Chọn video mẫu"></div>
-<div class="mau">
-<ol class="qt" id="qt"></ol>
-<div class="may">
-<div class="khung" id="khung"><video id="vid" muted loop playsinline preload="metadata"></video>
-<div class="tien"><i id="tien"></i></div><button id="tieng" type="button">Bật tiếng</button><button id="phat" type="button"></button></div>
-<p id="ghi"></p>
-</div></div>
-</div></section>
-
-<style>
-.two{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:32px}
-.kh{display:flex;flex-direction:column;gap:18px;padding:clamp(22px,3vw,36px);border:2px solid var(--muc);border-radius:10px}
-.kh.b{background:var(--muc);color:#fff}
-.gia{font:400 clamp(34px,4.6vw,48px)/1.1 "Dela Gothic One",sans-serif}.kh.b .gia{color:var(--vang)}
-.kh li{padding:10px 0;border-top:1px solid var(--ke)}.kh.b li{border-color:#ffffff3a}
-.kh .btn{margin-top:auto}.kh small,.note{font-size:15px}
-.kh.b :focus-visible{outline-color:var(--vang)}
-@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="band" id="khoa"><div class="in">
-<h2>Chọn khoá hợp với việc bạn đang cần</h2>
-<div class="two">
-<article class="kh">
-<h3>Làm video bán hàng bằng AI</h3>
-<p>Dành cho người chưa biết dựng video. Học xong bạn tự làm được từng video cho sản phẩm của mình.</p>
-<div class="gia">799.000đ</div>
-<ul>
-<li>Viết yêu cầu để AI ra kịch bản đúng sản phẩm</li>
-<li>Tạo hình, cảnh quay và giọng đọc tiếng Việt</li>
-<li>Ghép video dọc, thêm phụ đề và nhạc</li>
-<li>Làm lại theo phong cách của một video mẫu</li>
-</ul>
-<small>Nội dung dự kiến, có thể bổ sung theo góp ý của người đăng ký.</small>
-<a class="btn" href="#dang-ky" data-k="video">Tôi quan tâm khoá này</a>
-</article>
-<article class="kh b">
-<h3>Xây hệ thống video tự động mỗi ngày</h3>
-<p>Dành cho nhà bán hàng muốn ra video đều đặn, kéo khách về liên tục và xây dần nguồn thu nhập thụ động.</p>
-<div class="gia">999.000đ</div>
-<ul>
-<li>Dựng bảng điều khiển: mỗi dòng là một video</li>
-<li>Nối các bước viết, tạo hình, lồng tiếng, ghép video</li>
-<li>Lên lịch đăng Facebook, TikTok, YouTube</li>
-<li>Tính chi phí mỗi video và xử lý khi một bước hỏng</li>
-</ul>
-<small>Nội dung dự kiến. Cần hỗ trợ setup hoặc kèm 1:1 thì trao đổi riêng.</small>
-<a class="btn" href="#dang-ky" data-k="hethong">Tôi quan tâm khoá này</a>
-</article>
-</div></div></section>
 
 <style>
 .he{background:var(--nhat)}
@@ -142,21 +67,111 @@ nav div{display:flex;gap:22px}nav a{display:inline-flex;align-items:center;min-h
 .note{margin-top:10px}
 @media(max-width:820px){.chay{grid-template-columns:minmax(0,1fr)}.chay li{border-top:0;border-left:6px solid var(--muc);padding:0 0 20px 18px}.bang div{grid-template-columns:4.2em 1fr 6.4em;font-size:15px;padding:11px 12px;gap:8px}.bang div>:nth-child(3){display:none}}
 </style>
-<section class="band he"><div class="in">
-<h2>Bạn điền một dòng, hệ thống làm phần còn lại</h2>
+<section class="band he" id="he"><div class="in">
+<h2>Video có rồi, phần đăng để hệ thống lo</h2>
 <ol class="chay">
-<li class="ban"><b>Điền sản phẩm</b>Tên, ảnh, điểm bán chính vào bảng.<i>Bạn làm</i></li>
-<li><b>Viết kịch bản</b>AI viết theo thông tin bạn đã điền.</li>
-<li><b>Dựng video</b>Tạo hình, giọng đọc, phụ đề rồi ghép lại.</li>
-<li class="ban"><b>Duyệt</b>Xem lại trước khi lên sóng, sai thì yêu cầu làm lại.<i>Bạn làm</i></li>
-<li><b>Đăng theo lịch</b>Lên Facebook, TikTok, YouTube.</li>
+<li class="ban"><b>Đưa video vào kho</b>Video bạn đã làm, kèm tên sản phẩm và link mua.<i>Bạn làm</i></li>
+<li><b>Viết nội dung</b>AI viết tiêu đề, mô tả, hashtag riêng cho từng kênh.</li>
+<li class="ban"><b>Duyệt</b>Xem lại một lượt, sai thì yêu cầu viết lại.<i>Bạn làm</i></li>
+<li><b>Đăng theo lịch</b>Mỗi ngày đúng giờ lên các kênh đã chọn.</li>
+<li><b>Báo kết quả</b>Đăng xong hay bị lỗi đều nhắn về điện thoại bạn.</li>
 </ol>
 <div class="bang"><div><span>Ngày</span><span>Sản phẩm</span><span>Kênh đăng</span><span>Trạng thái</span></div>
 <div><span>Thứ 2</span><span>Nến thơm quế</span><span>Facebook, TikTok</span><em>Đã đăng</em></div>
 <div><span>Thứ 3</span><span>Áo thun trơn</span><span>TikTok, YouTube</span><em>Đã lên lịch</em></div>
 <div><span>Thứ 4</span><span>Bình giữ nhiệt</span><span>Cả ba kênh</span><em class="cho">Chờ bạn duyệt</em></div>
-<div><span>Thứ 5</span><span>Chậu cây để bàn</span><span>Cả ba kênh</span><em>Đang dựng</em></div></div>
+<div><span>Thứ 5</span><span>Chậu cây để bàn</span><span>Cả ba kênh</span><em>Đang viết nội dung</em></div></div>
 <p class="note">Bảng minh hoạ cách hệ thống hoạt động, không phải số liệu thật.</p>
+</div></section>
+
+<style>
+.bot{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:36px 64px;align-items:center}
+.bot h2{margin-bottom:14px}.bot ul{margin-top:24px}.bot li{padding:14px 0;border-top:2px solid var(--muc)}.bot li b{display:block;font-size:18px}
+.chat{border:2px solid var(--muc);border-radius:14px;overflow:hidden;background:#fff;display:flex;flex-direction:column}
+.chat>b{background:var(--muc);color:#fff;padding:14px 18px}
+#log{height:330px;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:10px}
+#log p{max-width:86%;padding:10px 14px;border-radius:14px;font-size:16px;line-height:1.45}
+#log p:first-child{margin-top:auto}
+#log .k{align-self:flex-end;background:var(--vang);border-bottom-right-radius:3px}#log .m{align-self:flex-start;background:#f0ece6;border-bottom-left-radius:3px}
+#log .b{align-self:center;max-width:100%;background:none;color:var(--do);font-weight:700;font-size:15px;text-align:center;padding:4px}
+#hoi{display:flex;flex-wrap:wrap;gap:8px;padding:14px 16px;border-top:1px solid var(--ke)}
+#hoi button{min-height:44px;padding:8px 14px;border:2px solid var(--muc);border-radius:22px;background:#fff;color:var(--muc);font:500 15px "Be Vietnam Pro",system-ui,sans-serif;cursor:pointer}
+#hoi button:hover{background:var(--nhat)}
+@media(max-width:820px){.bot{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="bot"><div class="in bot">
+<div><h2>Khách nhắn lúc nửa đêm vẫn có người trả lời</h2>
+<p>Video kéo khách về, nhưng trả lời chậm thì khách đi mất. Chatbot lo phần hỏi đáp lặp lại, còn bạn chỉ vào khi cần.</p>
+<ul>
+<li><b>Trả lời theo thông tin của shop</b>Giá, chất liệu, phí ship, đổi trả lấy từ bảng bạn điền, không tự bịa.</li>
+<li><b>Xin số điện thoại khi khách muốn mua</b>Lưu lại và nhắn ngay về Telegram của bạn.</li>
+<li><b>Chuyển cho bạn khi gặp ca khó</b>Khách khiếu nại hoặc hỏi điều chưa có trong bảng thì gọi người thật.</li>
+</ul></div>
+<div><div class="chat"><b>Shop Nến Quế (chatbot)</b><div id="log" role="log" aria-label="Hội thoại minh hoạ" tabindex="0"></div><div id="hoi" role="group" aria-label="Câu hỏi thử"></div></div>
+<p class="note">Bấm câu hỏi để thử. Hội thoại viết sẵn để minh hoạ, shop và giá là ví dụ.</p></div>
+</div></section>
+
+<style>
+.gia{font:400 clamp(38px,5vw,56px)/1.1 "Dela Gothic One",sans-serif;color:var(--vang)}
+.chinh{background:var(--muc);color:#fff;border-radius:10px;padding:clamp(24px,4vw,48px);margin-top:32px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:28px 56px}
+.chinh h3{font-size:clamp(23px,2.6vw,30px);margin-bottom:14px}.chinh .gia{margin:22px 0}.chinh li{padding:11px 0;border-top:1px solid #ffffff3a}.chinh small{display:block;margin-top:14px;font-size:15px}
+.chinh :focus-visible{outline-color:var(--vang)}
+.phu2{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 32px;border:2px solid var(--muc);border-radius:10px;padding:24px clamp(20px,3vw,36px);margin-top:20px}
+.phu2>div{flex:1 1 320px}.phu2 h3{margin-bottom:6px}.phu2 .btn{background:var(--muc)}.phu2 .btn:hover{background:#3d332b}.note{font-size:15px}
+@media(max-width:820px){.chinh{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="khoa" style="padding-top:0"><div class="in">
+<h2>Khoá học dựng trọn hệ thống</h2>
+<article class="chinh">
+<div><h3>Tự đăng bài mỗi ngày và chatbot tư vấn khách</h3>
+<p>Dành cho người đã biết làm video AI, muốn đăng đều, không bỏ lỡ khách nhắn tin và xây dần nguồn thu nhập thụ động.</p>
+<div class="gia">999.000đ</div>
+<a class="btn" href="#dang-ky" data-k="hethong">Tôi quan tâm khoá này</a></div>
+<div><ul>
+<li>Dựng kho video và lịch đăng cho từng kênh</li>
+<li>Để AI viết tiêu đề, mô tả, hashtag theo sản phẩm</li>
+<li>Nối và tự đăng lên Facebook, TikTok, YouTube</li>
+<li>Dựng chatbot trả lời theo thông tin shop của bạn</li>
+<li>Lấy số điện thoại khách, báo về Telegram</li>
+<li>Tính chi phí mỗi tháng và xử lý khi một bước hỏng</li>
+</ul><small>Nội dung dự kiến, có thể bổ sung theo góp ý của người đăng ký.</small></div>
+</article>
+<div class="phu2"><div><h3>Chưa biết làm video AI?</h3><p>Học trước khoá làm video bán hàng bằng AI, 799.000đ: viết kịch bản, tạo hình, giọng đọc, ghép video dọc có phụ đề.</p></div><a class="btn" href="#dang-ky" data-k="video">Tôi quan tâm khoá video</a></div>
+</div></section>
+
+<style>
+.mau{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:32px 64px;align-items:start}
+.mau h2{margin-bottom:24px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
+.tabs button{min-height:46px;padding:8px 18px;border:2px solid var(--muc);border-radius:6px;background:#fff;color:var(--muc);font:500 16px "Be Vietnam Pro",system-ui,sans-serif;cursor:pointer}
+.tabs [aria-pressed=true]{background:var(--muc);color:#fff}
+.qt{margin:0;padding:0;list-style:none}
+.qt>li{border-left:6px solid var(--muc);padding:0 0 26px 20px}.qt>li:last-child{padding-bottom:0}.qt>li.ban{border-color:var(--do)}
+.qt b{font-size:18px}.qt em{font-style:normal;font-weight:700;font-size:15px;margin-left:8px;white-space:nowrap}.qt .ban em{color:var(--do)}
+.qt img{display:block;margin-top:12px;border-radius:6px;height:auto}
+.qt blockquote{margin:10px 0 0;padding:14px 18px;background:#fff;border-radius:8px}
+.kb{margin-top:10px}.kb button{display:grid;grid-template-columns:5.6em 1fr;gap:10px;width:100%;min-height:46px;padding:10px 12px;border:0;border-top:1px solid var(--ke);background:none;color:inherit;font:16px/1.45 "Be Vietnam Pro",system-ui,sans-serif;text-align:left;cursor:pointer}
+.kb button:not([aria-current=true]):hover{background:#1c16120d}.kb [aria-current=true]{background:var(--vang)}.kb span{font-weight:700}
+.may{justify-self:center;width:min(300px,78vw);position:sticky;top:24px}
+.khung{position:relative;aspect-ratio:9/16;border:9px solid var(--muc);border-radius:34px;overflow:hidden;background:var(--muc)}
+.khung video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.khung :focus-visible{outline-color:var(--vang)}
+.tien{position:absolute;left:0;right:0;bottom:0;height:7px;background:#0005}.tien i{display:block;height:100%;width:0;background:var(--do)}
+.khung button{position:absolute;top:10px;min-height:44px;border:0;border-radius:22px;background:#1c1612cc;color:#fff;font:500 14px "Be Vietnam Pro",system-ui,sans-serif;cursor:pointer}
+#tieng{left:10px;padding:0 14px}#phat{right:10px;width:44px;display:grid;place-items:center}#phat svg{width:20px;height:20px}
+.may>p{font-size:15px;text-align:center;margin-top:12px}
+@media(max-width:820px){.mau{grid-template-columns:minmax(0,1fr)}.may{position:static;order:-1}}
+</style>
+<section class="band" id="mau" style="background:var(--nhat)"><div class="in">
+<h2 style="margin-bottom:14px">Loại video hệ thống sẽ đăng</h2>
+<p style="margin-bottom:24px">Hai video mẫu làm bằng AI, kèm từng bước làm ra chúng.</p>
+<div class="tabs" id="tabs" role="group" aria-label="Chọn video mẫu"></div>
+<div class="mau">
+<ol class="qt" id="qt"></ol>
+<div class="may">
+<div class="khung" id="khung"><video id="vid" muted loop playsinline preload="metadata"></video>
+<div class="tien"><i id="tien"></i></div><button id="tieng" type="button">Bật tiếng</button><button id="phat" type="button"></button></div>
+<p id="ghi"></p>
+</div></div>
 </div></section>
 
 <style>
@@ -165,7 +180,7 @@ nav div{display:flex;gap:22px}nav a{display:inline-flex;align-items:center;min-h
 @media(max-width:820px){.doi{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band kem"><div class="in doi">
-<div><h2>Không có thời gian tự dựng?</h2><p>Với khoá hệ thống tự động, tôi nhận hỗ trợ setup hoặc kèm 1:1 cho shop của bạn. Chi phí tuỳ khối lượng nên trao đổi riêng, không nằm trong giá 999.000đ.</p><a class="btn" href="#dang-ky" data-k="hethong" data-kem="1">Tôi cần setup hoặc 1:1</a></div>
+<div><h2>Không có thời gian tự dựng?</h2><p>Tôi nhận setup giúp hệ thống đăng bài và chatbot, hoặc kèm 1:1 theo đúng shop của bạn. Chi phí tuỳ khối lượng nên trao đổi riêng, không nằm trong giá 999.000đ.</p><a class="btn" href="#dang-ky" data-k="hethong" data-kem="1">Tôi cần setup hoặc 1:1</a></div>
 <div><h2>Người dạy</h2><p>Tôi là Nguyễn Đài, kỹ sư AI chuyên về hình ảnh và video. Tôi cũng tự bán hàng online, nên khoá học đi từ việc của người bán chứ không từ kỹ thuật.</p><p><a href="https://www.linkedin.com/in/dai-nguyen-7b7825257" target="_blank" rel="noopener">Xem thêm về tôi</a></p></div>
 </div></section>
 
@@ -176,9 +191,11 @@ summary{cursor:pointer;font-weight:700;font-size:18px;padding:16px 0;min-height:
 </style>
 <section class="band" id="hoi-dap"><div class="in hd"><h2>Hỏi đáp</h2><div>
 <details open><summary>Bây giờ có phải đóng tiền không?</summary><p>Không. Khoá học chưa mở bán. Bạn để lại thông tin để tôi biết có bao nhiêu người cần, khi mở khoá tôi sẽ liên hệ và bạn quyết định sau.</p></details>
-<details><summary>Tôi không biết code, có học được không?</summary><p>Được. Cả hai khoá hướng tới người không biết code. Khoá hệ thống có nhiều bước nối công cụ hơn, nên nếu bạn chưa từng làm video bằng AI thì nên bắt đầu từ khoá 799.000đ.</p></details>
-<details><summary>Ngoài học phí còn tốn gì nữa không?</summary><p>Có. Các công cụ AI tạo hình, giọng đọc và video thường tính phí riêng theo lượt dùng hoặc theo tháng. Chi phí nhiều hay ít tuỳ số lượng video bạn muốn tạo, từ khoảng 500.000đ. Khoá hệ thống có phần tính chi phí cho từng video để bạn biết trước.</p></details>
-<details><summary>Có cam kết thu nhập không?</summary><p>Không. Hệ thống giúp bạn ra video đều và bớt việc tay chân. Doanh thu còn tuỳ sản phẩm, giá, nội dung và cách bạn chăm khách.</p></details>
+<details><summary>Tôi không biết code, có học được không?</summary><p>Được. Khoá học hướng tới người không biết code, chủ yếu là nối các công cụ với nhau. Nếu bạn chưa từng làm video bằng AI thì nên học khoá 799.000đ trước.</p></details>
+<details><summary>Có tự đăng được lên mọi kênh không?</summary><p>Tuỳ quy định từng nền tảng. Ví dụ TikTok chỉ cho ứng dụng đã được họ duyệt tự đăng công khai, nếu chưa thì video được đẩy về mục nháp để bạn bấm đăng. Khoá học chỉ rõ kênh nào tự động hoàn toàn, kênh nào cần bạn bấm một lần.</p></details>
+<details><summary>Chatbot chạy được ở đâu?</summary><p>Khoá học bắt đầu với Facebook Messenger. Các kênh khác như Zalo OA, TikTok tuỳ loại tài khoản và quyền nền tảng cấp cho bạn. Chatbot trả lời khách đã nhắn cho shop trước, không dùng để nhắn hàng loạt cho người lạ.</p></details>
+<details><summary>Ngoài học phí còn tốn gì nữa không?</summary><p>Có. Các công cụ AI tạo hình, giọng đọc và video thường tính phí riêng theo lượt dùng hoặc theo tháng. Chi phí nhiều hay ít tuỳ số lượng video bạn muốn tạo, từ khoảng 500.000đ. Chatbot có thêm phí AI theo số tin nhắn. Khoá học có phần tính chi phí để bạn biết trước.</p></details>
+<details><summary>Có cam kết thu nhập không?</summary><p>Không. Hệ thống giúp bạn đăng bài đều, trả lời khách nhanh và bớt việc tay chân. Doanh thu còn tuỳ sản phẩm, giá, nội dung và cách bạn chăm khách.</p></details>
 <details><summary>Học theo hình thức nào, có được hỗ trợ không?</summary><p>Học qua video. Khi có từ 10 học viên trở lên, lớp có thêm buổi Zoom hàng tuần. Dù lớp đông hay ít, mọi thắc mắc đều được phản hồi nhiệt tình trong vòng 24 giờ. Riêng khoá hệ thống có thêm lựa chọn hỗ trợ setup hoặc kèm 1:1, trao đổi riêng.</p></details>
 </div></div></section>
 
@@ -206,14 +223,15 @@ footer{background:var(--muc);color:#fff;padding:26px max(5vw,18px);font-size:15p
 <label class="c"><input type="radio" name="muon" value="co" checked>Có, tôi muốn đăng ký</label>
 <label class="c"><input type="radio" name="muon" value="chua">Chưa, tôi chỉ đang tìm hiểu</label></fieldset>
 <fieldset><legend>Khoá bạn quan tâm</legend>
+<label class="c"><input type="radio" name="khoa" value="hethong" checked>Tự đăng bài và chatbot, 999.000đ</label>
 <label class="c"><input type="radio" name="khoa" value="video">Làm video bằng AI, 799.000đ</label>
-<label class="c"><input type="radio" name="khoa" value="hethong">Hệ thống video tự động, 999.000đ</label>
 <label class="c"><input type="radio" name="khoa" value="cahai">Cả hai khoá</label>
 <div class="loi" id="e-khoa" role="alert"></div></fieldset>
+<div class="o" id="o-can"><label for="can">Bạn đang vướng ở đâu nhất? (không bắt buộc)</label><select id="can" name="can"><option value="">Chọn một ý</option><option>Làm được video nhưng không đăng đều</option><option>Đăng rồi mà ít người xem</option><option>Có người xem nhưng không ra đơn</option><option>Khách nhắn, trả lời không kịp</option><option>Không biết video nào hiệu quả</option><option>Tốn nhiều tiền công cụ AI</option><option>Sợ bị khoá kênh, giảm tương tác</option></select></div>
 <label class="c" id="o-kem" style="margin-bottom:22px" hidden><input type="checkbox" name="kem" id="kem">Tôi cần hỗ trợ setup hoặc kèm 1:1, hãy nhắn riêng cho tôi</label>
 <div class="o"><label for="ten">Họ tên <span id="ten-tt"></span></label><input id="ten" name="ten" autocomplete="name" maxlength="80"><div class="loi" id="e-ten" role="alert"></div></div>
 <div class="o" id="o-sdt"><label for="sdt">Số điện thoại (có Zalo càng tốt)</label><input id="sdt" name="sdt" type="tel" inputmode="tel" autocomplete="tel" maxlength="20"><div class="loi" id="e-sdt" role="alert"></div></div>
-<div class="o" id="o-lydo" hidden><label for="lydo">Vì sao bạn chưa đăng ký? (không bắt buộc)</label><select id="lydo" name="lydo"><option value="">Chọn một lý do</option><option>Giá chưa phù hợp</option><option>Chưa rõ nội dung</option><option>Muốn xem video mẫu trước</option><option>Chưa có thời gian học</option><option>Sợ khó, không theo được</option><option>Lý do khác</option></select></div>
+<div class="o" id="o-lydo" hidden><label for="lydo">Vì sao bạn chưa đăng ký? (không bắt buộc)</label><select id="lydo" name="lydo"><option value="">Chọn một lý do</option><option>Giá chưa phù hợp</option><option>Chưa rõ nội dung</option><option>Muốn xem hệ thống chạy thử trước</option><option>Chưa có thời gian học</option><option>Sợ khó, không theo được</option><option>Lý do khác</option></select></div>
 <div class="bay" aria-hidden="true"><label>Website<input name="web" tabindex="-1" autocomplete="off"></label></div>
 <button class="btn" id="gui">Gửi đăng ký</button>
 <div class="loi" id="e-gui" role="alert" style="margin-top:12px"></div>
@@ -227,7 +245,7 @@ footer{background:var(--muc);color:#fff;padding:26px max(5vw,18px);font-size:15p
 {
 // Form do Netlify Forms lưu, nên chỉ gửi được trên trang Netlify
 const TRANG = 'https://khoahocvideoai-vn.netlify.app/', NHAN = location.origin + '/' === TRANG;
-const KHOA = {video:'Làm video AI (799k)', hethong:'Hệ thống tự động (999k)', cahai:'Cả hai khoá'};
+const KHOA = {video:'Làm video AI (799k)', hethong:'Tự đăng bài + chatbot (999k)', cahai:'Cả hai khoá'};
 
 const $=s=>document.querySelector(s), f=$('#f');
 
@@ -286,10 +304,24 @@ new IntersectionObserver(e=>{thay=e[0].isIntersecting;phim()}).observe($('#khung
 chon(0);nut();
 }
 
+// Chatbot minh hoạ: câu trả lời viết sẵn, không gọi AI
+{
+const H=[
+['Giá bao nhiêu shop?',['m','Dạ nến quế hũ 200g giá 149.000đ, mua 2 hũ được miễn phí ship ạ. Bạn mua để dùng hay làm quà tặng?']],
+['Cháy được bao lâu?',['m','Dạ một hũ cháy khoảng 40 giờ. Mỗi lần bạn thắp 2-3 tiếng là thơm cả phòng ạ.']],
+['Mình lấy 2 hũ nhé',['m','Dạ 2 hũ là 298.000đ, miễn phí ship. Bạn cho mình xin số điện thoại và địa chỉ để lên đơn nhé.'],['b','Đã báo về Telegram của bạn']],
+['Hàng giao bị vỡ',['m','Dạ shop xin lỗi bạn. Bạn gửi giúp ảnh hũ nến, mình chuyển ngay cho chủ shop xử lý ạ.'],['b','Đã chuyển cho người thật']]];
+const log=$('#log'), them=(c,t)=>{const p=document.createElement('p');p.className=c;p.textContent=t;log.append(p);log.scrollTop=log.scrollHeight};
+$('#hoi').innerHTML=H.map((h,i)=>`<button type="button" data-h="${i}">${h[0]}</button>`).join('');
+const hoi=i=>{them('k',H[i][0]);H[i].slice(1).forEach(([c,t])=>them(c,t))};
+$('#hoi').addEventListener('click',e=>{const b=e.target.closest('button');if(b)hoi(+b.dataset.h)});
+hoi(0);hoi(2);
+}
+
 const val=n=>(f.elements[n].value||'').trim();
 function sync(){
   const co=val('muon')==='co', ht=['hethong','cahai'].includes(val('khoa'));
-  $('#o-sdt').hidden=!co; $('#o-lydo').hidden=co; $('#o-kem').hidden=!(co&&ht);
+  $('#o-sdt').hidden=!co; $('#o-lydo').hidden=co; $('#o-kem').hidden=!(co&&ht); 
   $('#ten-tt').textContent=co?'':'(không bắt buộc)';
   $('#gui').textContent=co?'Gửi đăng ký':'Gửi câu trả lời';
 }
@@ -319,7 +351,7 @@ f.addEventListener('submit',async e=>{
   try{
     const r=await fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams({
       'form-name':'dang-ky',muon:co?'Muốn đăng ký':'Chưa đăng ký',khoa:KHOA[val('khoa')],ten:val('ten'),sdt,web:val('web'),
-      kem:!$('#o-kem').hidden&&$('#kem').checked?'Cần setup hoặc 1:1':'',lydo:co?'':val('lydo'),
+      kem:!$('#o-kem').hidden&&$('#kem').checked?'Cần setup hoặc 1:1':'',lydo:co?'':val('lydo'),can:$('#o-can').hidden?'':val('can'),
       nguon:new URLSearchParams(location.search).get('utm_source')||''})});
     if(!r.ok)throw 0;
     $('#xong h3').textContent=co?'Đã nhận đăng ký của bạn':'Cảm ơn bạn đã trả lời';
